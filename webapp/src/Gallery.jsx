@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import DetailOverlay from './DetailOverlay.jsx'
+import { thumb } from './thumb.js'
 
 const MIN_TILE = 60
 const MAX_TILE = 320
@@ -72,7 +73,7 @@ export default function Gallery({ sculptures }) {
             onClick={() => setSelectedIndex(i)}
             title={s.title || 'Namnlös'}
           >
-            <img src={s.image} alt={s.title || 'Skulptur'} loading="lazy" />
+            <img src={thumb(s, tile <= 160 ? 320 : 640)} alt={s.title || 'Skulptur'} loading="lazy" />
             {tile >= 130 && (
               <span className="gallery-tile-label">{s.title || 'Namnlös'}</span>
             )}

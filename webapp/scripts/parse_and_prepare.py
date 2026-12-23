@@ -122,6 +122,11 @@ def parse_filename(stem: str):
 
 
 def main():
+    # This was the one-time import. Ids are now permanent and human readable
+    # (photos/arc.jpg); running it again would bring back the old s0001 numbers.
+    if any(DEST_DIR.glob("*.jpg")):
+        raise SystemExit("Photos are already imported; refusing to overwrite the ids.")
+
     entries = []
     files = sorted(SRC.iterdir())
     idx = 0

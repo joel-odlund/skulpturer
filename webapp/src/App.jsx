@@ -7,6 +7,7 @@ import sculptures from './data/sculptures.json'
 import Gallery from './Gallery.jsx'
 import Book from './Book.jsx'
 import DetailOverlay from './DetailOverlay.jsx'
+import { thumb } from './thumb.js'
 import './App.css'
 
 const GOTHENBURG_CENTER = [57.7089, 11.9746]
@@ -18,11 +19,11 @@ function photoIcon(item) {
   if (cached) return cached
   const icon = L.divIcon({
     className: 'sculpture-pin',
-    html: `<span class="sculpture-pin-photo"><img src="${item.image}" alt="" loading="lazy" /></span>`,
+    html: `<span class="sculpture-pin-photo"><img src="${thumb(item, 320)}" alt="" loading="lazy" /></span>`,
     iconSize: [42, 42],
     iconAnchor: [21, 21],
     popupAnchor: [0, -21],
-    thumbSrc: item.image,
+    thumbSrc: thumb(item, 320),
   })
   iconCache.set(item.id, icon)
   return icon
@@ -138,7 +139,7 @@ function MapView() {
               >
                 <Tooltip direction="top" offset={[0, -22]} opacity={1}>
                   <div className="pin-tooltip">
-                    <img src={s.image} alt="" />
+                    <img src={thumb(s, 640)} alt="" />
                     <div className="pin-tooltip-body">
                       <strong>{s.title || 'Namnlös'}</strong>
                       <div className="pin-tooltip-meta">
@@ -164,7 +165,7 @@ function MapView() {
             <ul>
               {unplaced.map((s, i) => (
                 <li key={s.id} onClick={() => openIn('unplaced', i)}>
-                  <img src={s.image} alt="" />
+                  <img src={thumb(s, 320)} alt="" />
                   <div>
                     <strong>{s.title || 'Namnlös'}</strong>
                     <div className="muted">

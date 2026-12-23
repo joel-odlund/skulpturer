@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import DetailOverlay from './DetailOverlay.jsx'
+import { thumb } from './thumb.js'
 
 const PAGE_SIZE = 9
 
@@ -7,7 +8,7 @@ function BookCard({ item, onOpen }) {
   return (
     <button className="book-card" onClick={onOpen}>
       <div className="book-card-image">
-        <img src={item.image} alt={item.title || 'Skulptur'} loading="lazy" />
+        <img src={thumb(item, 640)} alt={item.title || 'Skulptur'} loading="lazy" />
       </div>
       <div className="book-card-info">
         <h3>{item.title || 'Namnlös'}</h3>

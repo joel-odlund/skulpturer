@@ -1,7 +1,7 @@
 [
   {
-    "id": "s0001",
-    "image": "photos/s0001.jpg",
+    "id": "arc",
+    "image": "photos/arc.jpg",
     "title": "Arc",
     "artist": "Claes Hake",
     "year": "1995",
@@ -9,8 +9,8 @@
     "raw": " \"Arc\", av Claes Hake, 1995. Klippan."
   },
   {
-    "id": "s0002",
-    "image": "photos/s0002.jpg",
+    "id": "alligatorn",
+    "image": "photos/alligatorn.jpg",
     "title": "Alligatorn",
     "artist": "Chalmers betongkurs",
     "year": null,
@@ -18,8 +18,8 @@
     "raw": "\"\"Alligatorn\", vid stora dammen, Slottssskogen. Skulpturen är ett projekt av Chalmers betongkurs."
   },
   {
-    "id": "s0003",
-    "image": "photos/s0003.jpg",
+    "id": "0121-1110-116045-jaehyo-lee",
+    "image": "photos/0121-1110-116045-jaehyo-lee.jpg",
     "title": "0121-1110=116045",
     "artist": "Jaehyo Lee",
     "year": null,
@@ -27,8 +27,8 @@
     "raw": "\"0121-1110=116045\", av Jaehyo Lee, Korea. Botaniska Trädgården."
   },
   {
-    "id": "s0004",
-    "image": "photos/s0004.jpg",
+    "id": "a-line",
+    "image": "photos/a-line.jpg",
     "title": "A Line",
     "artist": "Judith Hopf",
     "year": "2018",
@@ -36,8 +36,8 @@
     "raw": "\"A Line\", av Judith Hopf, 2018. Scandinavium, Valhallagatan 2-4."
   },
   {
-    "id": "s0005",
-    "image": "photos/s0005.jpg",
+    "id": "a-bright-memory-from-times-past",
+    "image": "photos/a-bright-memory-from-times-past.jpg",
     "title": "A bright memory from times past",
     "artist": "Patrik Bengtsson",
     "year": null,
@@ -45,8 +45,8 @@
     "raw": "\"A bright memory from times past\", av Patrik Bengtsson. Sannaskolan, Majorna."
   },
   {
-    "id": "s0006",
-    "image": "photos/s0006.jpg",
+    "id": "abstraktion",
+    "image": "photos/abstraktion.jpg",
     "title": "Abstraktion",
     "artist": "Bengt Arne Linderos",
     "year": "1971",
@@ -54,8 +54,8 @@
     "raw": "\"Abstraktion\", av Bengt Arne Linderos,, 1971. Acaciagården 21, Gårdsten. "
   },
   {
-    "id": "s0007",
-    "image": "photos/s0007.jpg",
+    "id": "abstraktioner",
+    "image": "photos/abstraktioner.jpg",
     "title": "Abstraktioner",
     "artist": "Jan Steen",
     "year": "1968",
@@ -63,8 +63,8 @@
     "raw": "\"Abstraktioner\", av Jan Steen, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0008",
-    "image": "photos/s0008.jpg",
+    "id": "acceleration",
+    "image": "photos/acceleration.jpg",
     "title": "Acceleration",
     "artist": "Ida Isaksson-Sillén",
     "year": "2000",
@@ -72,8 +72,8 @@
     "raw": "\"Acceleration\" av Ida Isaksson-Sillén, 2000. Vasaparken. "
   },
   {
-    "id": "s0009",
-    "image": "photos/s0009.jpg",
+    "id": "aktivisten",
+    "image": "photos/aktivisten.jpg",
     "title": "Aktivisten",
     "artist": "Johan Malmström",
     "year": "2021",
@@ -81,8 +81,8 @@
     "raw": "\"Aktivisten\" Ingrid Segerstedt Wiberg, av Johan Malmström, 2021. Haga Kyrkoplan."
   },
   {
-    "id": "s0010",
-    "image": "photos/s0010.jpg",
+    "id": "alkemi",
+    "image": "photos/alkemi.jpg",
     "title": "Alkemi",
     "artist": "Lars-Erik Ström",
     "year": "1970",
@@ -90,8 +90,8 @@
     "raw": "\"Alkemi\", av Lars-Erik Ström, 1970. Kemigården, Chalmers."
   },
   {
-    "id": "s0011",
-    "image": "photos/s0011.jpg",
+    "id": "alltid-uppat",
+    "image": "photos/alltid-uppat.jpg",
     "title": "Alltid uppåt",
     "artist": "Henrik Torner",
     "year": "1999",
@@ -99,8 +99,8 @@
     "raw": "\"Alltid uppåt\", av Henrik Torner, 1999. Gatenhielmska Trädgården. Bangatan 1-9."
   },
   {
-    "id": "s0012",
-    "image": "photos/s0012.jpg",
+    "id": "amazon-i-strid-med-panter",
+    "image": "photos/amazon-i-strid-med-panter.jpg",
     "title": "Amazon i strid med panter",
     "artist": "August Kiss",
     "year": "1850",
@@ -108,8 +108,8 @@
     "raw": "\"Amazon i strid med panter\", av August Kiss, 1850. Kopia av original i Berlin. Trädgårdsföreningen."
   },
   {
-    "id": "s0013",
-    "image": "photos/s0013.jpg",
+    "id": "apollon-och-asklepios",
+    "image": "photos/apollon-och-asklepios.jpg",
     "title": "Apollon och Asklepios",
     "artist": "Stig Blomgren",
     "year": "1959",
@@ -117,8 +117,8 @@
     "raw": "\"Apollon och Asklepios\", av Stig Blomgren, 1959. Blå Stråket 7. Sahlgrenska sjukhuset."
   },
   {
-    "id": "s0014",
-    "image": "photos/s0014.jpg",
+    "id": "arbetarhustru",
+    "image": "photos/arbetarhustru.jpg",
     "title": "Arbetarhustru",
     "artist": "Elma Oijens",
     "year": "1980",
@@ -126,8 +126,8 @@
     "raw": "\"Arbetarhustru\", av Elma Oijens, 1980. Landala Torg."
   },
   {
-    "id": "s0015",
-    "image": "photos/s0015.jpg",
+    "id": "arkipelag",
+    "image": "photos/arkipelag.jpg",
     "title": "Arkipelag",
     "artist": "Claes Hake",
     "year": null,
@@ -135,8 +135,8 @@
     "raw": "\"Arkipelag\", av Claes Hake, Lindholmen."
   },
   {
-    "id": "s0016",
-    "image": "photos/s0016.jpg",
+    "id": "asa-karlavagnen",
+    "image": "photos/asa-karlavagnen.jpg",
     "title": "Asa  Karlavagnen",
     "artist": "Walter Bengtsson",
     "year": "1969",
@@ -144,8 +144,8 @@
     "raw": "\"Asa  Karlavagnen\", av Walter Bengtsson, 1969. Lövgårdsvägen-Vaniljgatan. "
   },
   {
-    "id": "s0017",
-    "image": "photos/s0017.jpg",
+    "id": "atlant",
+    "image": "photos/atlant.jpg",
     "title": "Atlant",
     "artist": "Ivar Johansson",
     "year": "1934",
@@ -153,8 +153,8 @@
     "raw": "\"Atlant\", av Ivar Johansson, 1934. Stadsteatern."
   },
   {
-    "id": "s0018",
-    "image": "photos/s0018.jpg",
+    "id": "att-se-sig-sjalv-i-andra",
+    "image": "photos/att-se-sig-sjalv-i-andra.jpg",
     "title": "Att se sig själv i andra",
     "artist": "Emma Ströde",
     "year": "2021",
@@ -162,8 +162,8 @@
     "raw": "\"Att se sig själv i andra\", av Emma Ströde, 2021. Sven Hultins Gata 6, Chalmers."
   },
   {
-    "id": "s0019",
-    "image": "photos/s0019.jpg",
+    "id": "agget",
+    "image": "photos/agget.jpg",
     "title": "Ägget",
     "artist": "Egon-Möller Nielsen",
     "year": "1951",
@@ -171,8 +171,8 @@
     "raw": "\"Ägget\", av Egon-Möller Nielsen, 1951. Kungsparken."
   },
   {
-    "id": "s0020",
-    "image": "photos/s0020.jpg",
+    "id": "applet",
+    "image": "photos/applet.jpg",
     "title": "Äpplet",
     "artist": "Alberto Tumba",
     "year": "2021",
@@ -180,8 +180,8 @@
     "raw": "\"Äpplet\", av Alberto Tumba, 2021. Chalmers."
   },
   {
-    "id": "s0021",
-    "image": "photos/s0021.jpg",
+    "id": "asa",
+    "image": "photos/asa.jpg",
     "title": "Åsa",
     "artist": "Britta Nehrman",
     "year": "1947",
@@ -189,8 +189,8 @@
     "raw": "\"Åsa\", av Britta Nehrman, 1947. Gröna Stråket, Sahlgrenska."
   },
   {
-    "id": "s0022",
-    "image": "photos/s0022.jpg",
+    "id": "babianen-och-krakan",
+    "image": "photos/babianen-och-krakan.jpg",
     "title": "Babianen och kråkan",
     "artist": "Sture Collin",
     "year": "1998",
@@ -198,8 +198,8 @@
     "raw": "\"Babianen och kråkan\", av Sture Collin, 1998. Dr. Allards Gata 5. Guldheden."
   },
   {
-    "id": "s0023",
-    "image": "photos/s0023.jpg",
+    "id": "barn-ar-guld",
+    "image": "photos/barn-ar-guld.jpg",
     "title": "Barn är guld",
     "artist": "Lillemor Peterson",
     "year": "2012",
@@ -207,8 +207,8 @@
     "raw": "\"Barn är guld\", av Lillemor Peterson, 2012. Förskola, Södra Victoriagatan 45, Landala."
   },
   {
-    "id": "s0024",
-    "image": "photos/s0024.jpg",
+    "id": "baltespannare-johan-peter-molin-baltesspannarparken",
+    "image": "photos/baltespannare-johan-peter-molin-baltesspannarparken.jpg",
     "title": "Bältespännare",
     "artist": "Johan Peter Molin",
     "year": "1914",
@@ -216,8 +216,8 @@
     "raw": "\"Bältespännare\" av Johan Peter Molin, 1914. Bältesspännarparken:Kungsportsavenyn"
   },
   {
-    "id": "s0025",
-    "image": "photos/s0025.jpg",
+    "id": "baltespannare-johan-peter-molin-baltespannarparken",
+    "image": "photos/baltespannare-johan-peter-molin-baltespannarparken.jpg",
     "title": "Bältespännare",
     "artist": "Johan Peter Molin",
     "year": "1914",
@@ -225,8 +225,8 @@
     "raw": "\"Bältespännare\",av Johan Peter Molin, 1914. Bältespännarparken:Kungsportsavenyn."
   },
   {
-    "id": "s0026",
-    "image": "photos/s0026.jpg",
+    "id": "bavern",
+    "image": "photos/bavern.jpg",
     "title": "Bävern",
     "artist": "Malin Nilsson",
     "year": null,
@@ -234,8 +234,8 @@
     "raw": "\"Bävern\", av Malin Nilsson, Bengts Motorsågskonst. Förskolan, Annedalsskolan."
   },
   {
-    "id": "s0027",
-    "image": "photos/s0027.jpg",
+    "id": "baten",
+    "image": "photos/baten.jpg",
     "title": "Båten",
     "artist": "Baengt Dimming",
     "year": null,
@@ -243,8 +243,8 @@
     "raw": "\"Båten\", av Baengt Dimming, början av 70-talet. Verket var tidigare klädd i koppar som stals och nu ersatts med kortén. Masthuggsliden 5."
   },
   {
-    "id": "s0028",
-    "image": "photos/s0028.jpg",
+    "id": "beda-och-svanen",
+    "image": "photos/beda-och-svanen.jpg",
     "title": "Beda och Svanen",
     "artist": "Walter Bengtsson",
     "year": "1969",
@@ -252,8 +252,8 @@
     "raw": "\"Beda och Svanen\"\", av Walter Bengtsson, 1969. Lövgärdesgatan-Fänkålsgatan. "
   },
   {
-    "id": "s0029",
-    "image": "photos/s0029.jpg",
+    "id": "berattelser-fran-de-sju-haven-galjonsfigur",
+    "image": "photos/berattelser-fran-de-sju-haven-galjonsfigur.jpg",
     "title": "Berättelser från de sju haven - Galjonsfigur",
     "artist": "Jill Lindström",
     "year": "2003",
@@ -261,8 +261,8 @@
     "raw": "\"Berättelser från de sju haven - Galjonsfigur\", av Jill Lindström. 2003. Östra Sannegårdskajen."
   },
   {
-    "id": "s0030",
-    "image": "photos/s0030.jpg",
+    "id": "berattelser-fran-de-sju-haven-sjohaster",
+    "image": "photos/berattelser-fran-de-sju-haven-sjohaster.jpg",
     "title": "Berättelser från de sju haven - Sjöhäster",
     "artist": "Jill Lindström",
     "year": "2003",
@@ -270,8 +270,8 @@
     "raw": "\"Berättelser från de sju haven - Sjöhäster\", av Jill Lindström, 2003. Östra Sannegårdskajen."
   },
   {
-    "id": "s0031",
-    "image": "photos/s0031.jpg",
+    "id": "berattelser-fran-de-sju-haven-skeppskatt",
+    "image": "photos/berattelser-fran-de-sju-haven-skeppskatt.jpg",
     "title": "Berättelser från de sju haven - Skeppskatt",
     "artist": "Jill Lindström",
     "year": "2003",
@@ -279,8 +279,8 @@
     "raw": "\"Berättelser från de sju haven - Skeppskatt\", av Jill Lindström, 2003. Östra Sannegårdskajen."
   },
   {
-    "id": "s0032",
-    "image": "photos/s0032.jpg",
+    "id": "berattelser-fran-det-sju-haven",
+    "image": "photos/berattelser-fran-det-sju-haven.jpg",
     "title": "Berättelser från det sju haven",
     "artist": "Jill Lindström",
     "year": "2003",
@@ -288,8 +288,8 @@
     "raw": "\"Berättelser från det sju haven\", av Jill Lindström, 2003. Sannegårdshamnen."
   },
   {
-    "id": "s0033",
-    "image": "photos/s0033.jpg",
+    "id": "bergslagsurnan",
+    "image": "photos/bergslagsurnan.jpg",
     "title": "Bergslagsurnan",
     "artist": "Erik Grate",
     "year": "1922",
@@ -297,8 +297,8 @@
     "raw": "\"Bergslagsurnan\", av Erik Grate, 1922. Allmänna Vägen 49, Majorna."
   },
   {
-    "id": "s0034",
-    "image": "photos/s0034.jpg",
+    "id": "berguv",
+    "image": "photos/berguv.jpg",
     "title": "Berguv",
     "artist": "Pål Svensson",
     "year": null,
@@ -306,8 +306,8 @@
     "raw": "\"Berguv\", av Pål Svensson, Klippträdgården, Botaniska Trädgården."
   },
   {
-    "id": "s0035",
-    "image": "photos/s0035.jpg",
+    "id": "betande-far",
+    "image": "photos/betande-far.jpg",
     "title": "Betande får",
     "artist": "Lars Peterson",
     "year": "1968",
@@ -315,8 +315,8 @@
     "raw": "\"Betande får\", av Lars Peterson, 1968. Hammarkullen."
   },
   {
-    "id": "s0036",
-    "image": "photos/s0036.jpg",
+    "id": "betongrelief",
+    "image": "photos/betongrelief.jpg",
     "title": "Betongrelief",
     "artist": "Bror Persson",
     "year": "1968",
@@ -324,8 +324,8 @@
     "raw": "\"Betongrelief\", av Bror Persson, 1968.Kobbegårds-vägen 11, Askim."
   },
   {
-    "id": "s0037",
-    "image": "photos/s0037.jpg",
+    "id": "betongreliefer",
+    "image": "photos/betongreliefer.jpg",
     "title": "Betongreliefer",
     "artist": "Bengt Lundin",
     "year": "1979",
@@ -333,8 +333,8 @@
     "raw": "\"Betongreliefer\", av Bengt Lundin, 1979. Kaneltordet 3, Gårdsten. "
   },
   {
-    "id": "s0038",
-    "image": "photos/s0038.jpg",
+    "id": "bil",
+    "image": "photos/bil.jpg",
     "title": "Bil",
     "artist": "Lars Hansson",
     "year": null,
@@ -342,8 +342,8 @@
     "raw": "\"Bil\", av Lars Hansson, Söderlingska Parken. Majorna."
   },
   {
-    "id": "s0039",
-    "image": "photos/s0039.jpg",
+    "id": "bjornen-malin-nilsson",
+    "image": "photos/bjornen-malin-nilsson.jpg",
     "title": "Björnen",
     "artist": "Malin Nilsson",
     "year": null,
@@ -351,8 +351,8 @@
     "raw": "\"Björnen\", av Malin Nilsson, Bengts Motorsågskonst. Förskolan, Annedalsskolan."
   },
   {
-    "id": "s0040",
-    "image": "photos/s0040.jpg",
+    "id": "bjornen-per-agelii",
+    "image": "photos/bjornen-per-agelii.jpg",
     "title": "Björnen",
     "artist": "Per Agelii",
     "year": "1998",
@@ -360,8 +360,8 @@
     "raw": "\"Björnen\", av Per Agelii, 1998. Grevegårdsvägen 40-60, Tynnered."
   },
   {
-    "id": "s0041",
-    "image": "photos/s0041.jpg",
+    "id": "bjornis",
+    "image": "photos/bjornis.jpg",
     "title": "Björnis",
     "artist": "Peter Skallström",
     "year": null,
@@ -369,8 +369,8 @@
     "raw": "\"Björnis\", av Peter Skallström, ACMI Studios Husarum. Brygga vid Klippand."
   },
   {
-    "id": "s0042",
-    "image": "photos/s0042.jpg",
+    "id": "bladformer",
+    "image": "photos/bladformer.jpg",
     "title": "Bladformer",
     "artist": "Bertil Malmstedt",
     "year": "1970",
@@ -378,8 +378,8 @@
     "raw": "\"Bladformer\", av Bertil Malmstedt, 1970. Acasiagården 18, Gårdsten. "
   },
   {
-    "id": "s0043",
-    "image": "photos/s0043.jpg",
+    "id": "blixt-och-dunder",
+    "image": "photos/blixt-och-dunder.jpg",
     "title": "Blixt och Dunder",
     "artist": "Anne Lagergren",
     "year": "1993",
@@ -387,8 +387,8 @@
     "raw": "\"Blixt och Dunder\", av Anne Lagergren, 1993. Bernhards Gränd 16, Biskopsgården."
   },
   {
-    "id": "s0044",
-    "image": "photos/s0044.jpg",
+    "id": "blomsterflickan",
+    "image": "photos/blomsterflickan.jpg",
     "title": "Blomsterflickan",
     "artist": "Gerhard Henning",
     "year": null,
@@ -396,8 +396,8 @@
     "raw": "\"Blomsterflickan\", av Gerhard Henning, Liseberg."
   },
   {
-    "id": "s0045",
-    "image": "photos/s0045.jpg",
+    "id": "blue-peter",
+    "image": "photos/blue-peter.jpg",
     "title": "Blue Peter",
     "artist": "Eric Langert",
     "year": "2013",
@@ -405,8 +405,8 @@
     "raw": "\"Blue Peter\", av Eric Langert, 2013. Eriksberg."
   },
   {
-    "id": "s0046",
-    "image": "photos/s0046.jpg",
+    "id": "boj",
+    "image": "photos/boj.jpg",
     "title": "Boj",
     "artist": "Pål Svensson",
     "year": "1993",
@@ -414,8 +414,8 @@
     "raw": "\"Boj\", av Pål Svensson, 1993. Eriksberg."
   },
   {
-    "id": "s0047",
-    "image": "photos/s0047.jpg",
+    "id": "boll",
+    "image": "photos/boll.jpg",
     "title": "Boll",
     "artist": "Berit Lindfeldt",
     "year": "2007",
@@ -423,8 +423,8 @@
     "raw": "\"Boll\", av Berit Lindfeldt, 2007. Kungsladugårds-skolan, Majorna."
   },
   {
-    "id": "s0048",
-    "image": "photos/s0048.jpg",
+    "id": "bollande-flickor",
+    "image": "photos/bollande-flickor.jpg",
     "title": "Bollande flickor",
     "artist": "Stig Blomberg",
     "year": "1951",
@@ -432,8 +432,8 @@
     "raw": "\"Bollande flickor\", av Stig Blomberg, 1951. Slottssskogvallen."
   },
   {
-    "id": "s0049",
-    "image": "photos/s0049.jpg",
+    "id": "boljande-former",
+    "image": "photos/boljande-former.jpg",
     "title": "Böljande former",
     "artist": "Olle Langert",
     "year": "1970",
@@ -441,8 +441,8 @@
     "raw": "\"Böljande former\", av Olle Langert, 1970. Poppelgården 16-10, Gårdsten. "
   },
   {
-    "id": "s0050",
-    "image": "photos/s0050.jpg",
+    "id": "bronsaldern",
+    "image": "photos/bronsaldern.jpg",
     "title": "Bronsåldern",
     "artist": "Yngve Steen",
     "year": "1968",
@@ -450,8 +450,8 @@
     "raw": "\"Bronsåldern\", av Yngve Steen, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0051",
-    "image": "photos/s0051.jpg",
+    "id": "bryggpale",
+    "image": "photos/bryggpale.jpg",
     "title": "Bryggpåle",
     "artist": "Torsten Jurell",
     "year": "1994",
@@ -459,8 +459,8 @@
     "raw": "\"Bryggpåle\", av Torsten Jurell, 1994. Eriksberg."
   },
   {
-    "id": "s0052",
-    "image": "photos/s0052.jpg",
+    "id": "budbarare",
+    "image": "photos/budbarare.jpg",
     "title": "Budbärare",
     "artist": "Kajsa Mattas",
     "year": "1992",
@@ -468,8 +468,8 @@
     "raw": "\"Budbärare\"av Kajsa Mattas, 1992. Framnäsgatan 35, Krokslätt."
   },
   {
-    "id": "s0053",
-    "image": "photos/s0053.jpg",
+    "id": "budbarare-flygare",
+    "image": "photos/budbarare-flygare.jpg",
     "title": "Budbärare:Flygare",
     "artist": "Pecka Söderberg",
     "year": null,
@@ -477,8 +477,8 @@
     "raw": "\"Budbärare:Flygare\", av Pecka Söderberg. Konstepidemin."
   },
   {
-    "id": "s0054",
-    "image": "photos/s0054.jpg",
+    "id": "byggladans-aventyr",
+    "image": "photos/byggladans-aventyr.jpg",
     "title": "Bygglådans Äventyr",
     "artist": "Jörgen Lindgren",
     "year": "1989",
@@ -486,8 +486,8 @@
     "raw": "\"Bygglådans Äventyr\", av Jörgen Lindgren, 1989. Husargatan 24, Haga."
   },
   {
-    "id": "s0055",
-    "image": "photos/s0055.jpg",
+    "id": "c-m-bellman",
+    "image": "photos/c-m-bellman.jpg",
     "title": "C.M. Bellman",
     "artist": "Arvid Nyström",
     "year": "1911",
@@ -495,8 +495,8 @@
     "raw": "\"C.M. Bellman\", av Arvid Nyström, 1911. Trädgårdsföreningen."
   },
   {
-    "id": "s0056",
-    "image": "photos/s0056.jpg",
+    "id": "carl-von-linne",
+    "image": "photos/carl-von-linne.jpg",
     "title": "Carl von Linne´",
     "artist": "Walter Runeberg",
     "year": "1925",
@@ -504,8 +504,8 @@
     "raw": "\"Carl von Linne´\", av Walter Runeberg, 1925. Botaniska Trädgården."
   },
   {
-    "id": "s0057",
-    "image": "photos/s0057.jpg",
+    "id": "charles-lindley",
+    "image": "photos/charles-lindley.jpg",
     "title": "Charles Lindley",
     "artist": "Ture Jörgensen",
     "year": "1952",
@@ -513,8 +513,8 @@
     "raw": "\"Charles Lindley\", av Ture Jörgensen, 1952. Olof Palmes Plats, Järntorgsgatan 14. Charles Lindley grundade fackföreningen Svenska Transportarbetarför-bundet och var en av grundarna av Internationells Transportfedera-tionen. "
   },
   {
-    "id": "s0058",
-    "image": "photos/s0058.jpg",
+    "id": "courage",
+    "image": "photos/courage.jpg",
     "title": "Courage",
     "artist": "Bengt Olsson",
     "year": "2002",
@@ -522,8 +522,8 @@
     "raw": "\"Courage\", av Bengt Olsson, 2002. Stenar, vatten och ljus. Krokslätts fabriker, Mölndal."
   },
   {
-    "id": "s0059",
-    "image": "photos/s0059.jpg",
+    "id": "dan-andersson",
+    "image": "photos/dan-andersson.jpg",
     "title": "Dan Andersson",
     "artist": "Britt-Marie Jern",
     "year": "1980",
@@ -531,8 +531,8 @@
     "raw": "\"Dan Andersson\", av Britt-Marie Jern, 1980. Järntorget."
   },
   {
-    "id": "s0060",
-    "image": "photos/s0060.jpg",
+    "id": "dansande-flicka",
+    "image": "photos/dansande-flicka.jpg",
     "title": "Dansande flicka",
     "artist": "Torsten Renqkvist",
     "year": "1993",
@@ -540,8 +540,8 @@
     "raw": "\"Dansande flicka\", av Torsten Renqkvist, 1993. Väderilsgatan 50, Biskopsgården."
   },
   {
-    "id": "s0061",
-    "image": "photos/s0061.jpg",
+    "id": "dansande-flickor-tre-jantor",
+    "image": "photos/dansande-flickor-tre-jantor.jpg",
     "title": "Dansande flickor:Tre jäntor",
     "artist": "Eva Berggren",
     "year": "1980",
@@ -549,8 +549,8 @@
     "raw": "\"Dansande flickor:Tre jäntor\", av Eva Berggren, 1980. Slottsskogsgatan 49a, Majorna. "
   },
   {
-    "id": "s0062",
-    "image": "photos/s0062.jpg",
+    "id": "dansande-par",
+    "image": "photos/dansande-par.jpg",
     "title": "Dansande par",
     "artist": "Chalmers studenter och kursledare",
     "year": null,
@@ -558,8 +558,8 @@
     "raw": "\"Dansande par\", av Chalmers studenter och kursledare, i samarbete med Bostadsbolaget. Hammarkulletorget."
   },
   {
-    "id": "s0063",
-    "image": "photos/s0063.jpg",
+    "id": "dansande-ungdomar",
+    "image": "photos/dansande-ungdomar.jpg",
     "title": "Dansande ungdomar",
     "artist": "Lars Lindekrantz",
     "year": "1993",
@@ -567,8 +567,8 @@
     "raw": "\"Dansande ungdomar\", av Lars Lindekrantz, 1993. Jordhyttegatan 2, Majorna."
   },
   {
-    "id": "s0064",
-    "image": "photos/s0064.jpg",
+    "id": "danserskor",
+    "image": "photos/danserskor.jpg",
     "title": "Danserskor",
     "artist": "Carl Milles",
     "year": "1952",
@@ -576,8 +576,8 @@
     "raw": "\"Danserskor\", av Carl Milles, 1952. Götaplatsen."
   },
   {
-    "id": "s0065",
-    "image": "photos/s0065.jpg",
+    "id": "dansoren",
+    "image": "photos/dansoren.jpg",
     "title": "Dansören",
     "artist": "Rino Bozajic",
     "year": "1991",
@@ -585,8 +585,8 @@
     "raw": "\"Dansören\", av Rino Bozajic, 1991. Dr. Wengbergs Gata 16-21, Guldheden."
   },
   {
-    "id": "s0066",
-    "image": "photos/s0066.jpg",
+    "id": "de-fem-varldsdelarna",
+    "image": "photos/de-fem-varldsdelarna.jpg",
     "title": "De fem världsdelarna",
     "artist": "Tore Strindberg",
     "year": "1927",
@@ -594,8 +594,8 @@
     "raw": "\"De fem världsdelarna\", av Tore Strindberg, 1927. Järntorget."
   },
   {
-    "id": "s0067",
-    "image": "photos/s0067.jpg",
+    "id": "de-fyra-vindarnas-plats",
+    "image": "photos/de-fyra-vindarnas-plats.jpg",
     "title": "De fyra vindarnas plats",
     "artist": "Lucas Arons",
     "year": "2010",
@@ -603,8 +603,8 @@
     "raw": "\"De fyra vindarnas plats\", av Lucas Arons, 2010. Rönnerdahls Gata 1-3, Eriksberg."
   },
   {
-    "id": "s0068",
-    "image": "photos/s0068.jpg",
+    "id": "de-svarta",
+    "image": "photos/de-svarta.jpg",
     "title": "De svarta",
     "artist": "Stina Ekman",
     "year": "1995",
@@ -612,8 +612,8 @@
     "raw": "\"De svarta\", av Stina Ekman.1995. Trädgårdsföreningen."
   },
   {
-    "id": "s0069",
-    "image": "photos/s0069.jpg",
+    "id": "de-tre-vingarna",
+    "image": "photos/de-tre-vingarna.jpg",
     "title": "De tre vingarna",
     "artist": "Alexander Calder",
     "year": "2013",
@@ -621,8 +621,8 @@
     "raw": "\"De tre vingarna\", av Alexander Calder, 2013. Angereds Stadspark. "
   },
   {
-    "id": "s0070",
-    "image": "photos/s0070.jpg",
+    "id": "delaware-monumentet",
+    "image": "photos/delaware-monumentet.jpg",
     "title": "Delaware-monumentet",
     "artist": "Carl Milles",
     "year": "1958",
@@ -630,8 +630,8 @@
     "raw": "\"Delaware-monumentet\", av Carl Milles, 1958. Stenpiren. Replika av original i Christina State Park i Wilmington, Delaware."
   },
   {
-    "id": "s0071",
-    "image": "photos/s0071.jpg",
+    "id": "den-hemlighetsfulla-porten",
+    "image": "photos/den-hemlighetsfulla-porten.jpg",
     "title": "Den hemlighetsfulla porten",
     "artist": "Pål Svensson",
     "year": "1996",
@@ -639,8 +639,8 @@
     "raw": "\"Den hemlighetsfulla porten\", av Pål Svensson, 1996. Trädgårdsföreningen."
   },
   {
-    "id": "s0072",
-    "image": "photos/s0072.jpg",
+    "id": "den-siste-atenaren",
+    "image": "photos/den-siste-atenaren.jpg",
     "title": "Den siste atenaren",
     "artist": "Ninnan Santesson",
     "year": "1930",
@@ -648,8 +648,8 @@
     "raw": "\"Den siste atenaren\", Victor Rydberg, av Ninnan Santesson, 1930. Victor Rydbergsgatan 7."
   },
   {
-    "id": "s0073",
-    "image": "photos/s0073.jpg",
+    "id": "det-som-haller-mig-kvar-bar-mig-vidare",
+    "image": "photos/det-som-haller-mig-kvar-bar-mig-vidare.jpg",
     "title": "Det som håller mig kvar, bär mig vidare",
     "artist": "Klara Kristalova",
     "year": "2017",
@@ -657,8 +657,8 @@
     "raw": "\"Det som håller mig kvar, bär mig vidare\", av Klara Kristalova. 2017. Slottsskogen, lilla dammen."
   },
   {
-    "id": "s0074",
-    "image": "photos/s0074.jpg",
+    "id": "di-edersekvensen",
+    "image": "photos/di-edersekvensen.jpg",
     "title": "Di-Edersekvensen",
     "artist": "Gert Marcus",
     "year": "1994",
@@ -666,8 +666,8 @@
     "raw": "\"Di-Edersekvensen\" (Två Sidor), av Gert Marcus, 1994. Lindholmen."
   },
   {
-    "id": "s0075",
-    "image": "photos/s0075.jpg",
+    "id": "dialog",
+    "image": "photos/dialog.jpg",
     "title": "Dialog",
     "artist": "Bengt Arne Linderos",
     "year": "1970",
@@ -675,8 +675,8 @@
     "raw": "\"Dialog\", av Bengt Arne Linderos, 1970. Oxelgården 33, Gårdsten. "
   },
   {
-    "id": "s0076",
-    "image": "photos/s0076.jpg",
+    "id": "dimman-gusten-lindberg",
+    "image": "photos/dimman-gusten-lindberg.jpg",
     "title": "Dimman",
     "artist": "Gusten Lindberg",
     "year": "1914",
@@ -684,8 +684,8 @@
     "raw": "\"Dimman\", av Gusten Lindberg, 1914. Trädgårdsföreningen."
   },
   {
-    "id": "s0077",
-    "image": "photos/s0077.jpg",
+    "id": "dimman-rolf-denman",
+    "image": "photos/dimman-rolf-denman.jpg",
     "title": "Dimman",
     "artist": "Rolf Denman",
     "year": "1966",
@@ -693,8 +693,8 @@
     "raw": "\"Dimman\", av Rolf Denman, 1966. Fiolgatan 4, V. Frölunda."
   },
   {
-    "id": "s0078",
-    "image": "photos/s0078.jpg",
+    "id": "diskussion",
+    "image": "photos/diskussion.jpg",
     "title": "Diskussion",
     "artist": "Nanna Johansen Ullman",
     "year": "1957",
@@ -702,8 +702,8 @@
     "raw": "\"Diskussion\", av Nanna Johansen Ullman, 1957. Skårs Allé, Örgryte."
   },
   {
-    "id": "s0079",
-    "image": "photos/s0079.jpg",
+    "id": "dold-av-sitt-eget-ljus",
+    "image": "photos/dold-av-sitt-eget-ljus.jpg",
     "title": "Dold av sitt eget ljus",
     "artist": "Staffan Nihén",
     "year": "1995",
@@ -711,8 +711,8 @@
     "raw": "\"Dold av sitt eget ljus\", av Staffan Nihén, 1995. Wieselgrensgatan 11. Kvillebäcken."
   },
   {
-    "id": "s0080",
-    "image": "photos/s0080.jpg",
+    "id": "domarring",
+    "image": "photos/domarring.jpg",
     "title": "Domarring",
     "artist": "Lars Petersson",
     "year": "1968",
@@ -720,8 +720,8 @@
     "raw": "\"Domarring\", av Lars Petersson, 1968. Bondegärdet 49, Hjällbo."
   },
   {
-    "id": "s0081",
-    "image": "photos/s0081.jpg",
+    "id": "dotty",
+    "image": "photos/dotty.jpg",
     "title": "Dotty",
     "artist": "Johan Palzow",
     "year": "2021",
@@ -729,8 +729,8 @@
     "raw": "\"Dotty\", av Johan Palzow, 2021. Adventsvägen 8, Kortedala."
   },
   {
-    "id": "s0082",
-    "image": "photos/s0082.jpg",
+    "id": "dreamers-glacial-bodies",
+    "image": "photos/dreamers-glacial-bodies.jpg",
     "title": "Dreamers - Glacial Bodies",
     "artist": "Chiara Bugatti",
     "year": "2024",
@@ -738,8 +738,8 @@
     "raw": "\"Dreamers - Glacial Bodies\", av Chiara Bugatti, 2024. Aluminium och ljus. Lars Israel Wahlmans väg 31. Slottskogsvallen."
   },
   {
-    "id": "s0083",
-    "image": "photos/s0083.jpg",
+    "id": "drottning-kristina",
+    "image": "photos/drottning-kristina.jpg",
     "title": "Drottning Kristina",
     "artist": "Per Josephson",
     "year": "2024",
@@ -747,8 +747,8 @@
     "raw": "\"Drottning Kristina\", av Per Josephson, 2024. Kungshöjd, Rosenlund."
   },
   {
-    "id": "s0084",
-    "image": "photos/s0084.jpg",
+    "id": "drom",
+    "image": "photos/drom.jpg",
     "title": "Dröm",
     "artist": "Jaume Plensa",
     "year": "2012",
@@ -756,8 +756,8 @@
     "raw": "\"Dröm\", av Jaume Plensa, 2012. Drottningtorget."
   },
   {
-    "id": "s0085",
-    "image": "photos/s0085.jpg",
+    "id": "du-ser-en-fjaril",
+    "image": "photos/du-ser-en-fjaril.jpg",
     "title": "Du ser en fjäril",
     "artist": "Sofia Sundberg",
     "year": "2024",
@@ -765,8 +765,8 @@
     "raw": "\"Du ser en fjäril\", av Sofia Sundberg, 2024. Gitarrgatans Förskola, Gitarrgatan 5, V. Fröunda."
   },
   {
-    "id": "s0086",
-    "image": "photos/s0086.jpg",
+    "id": "duo",
+    "image": "photos/duo.jpg",
     "title": "Duo",
     "artist": "Bertil Malmstedt",
     "year": "1971",
@@ -774,8 +774,8 @@
     "raw": "\"Duo\", av Bertil Malmstedt, 1971. Akaciagården 13, Angered. "
   },
   {
-    "id": "s0087",
-    "image": "photos/s0087.jpg",
+    "id": "duvopelare",
+    "image": "photos/duvopelare.jpg",
     "title": "Duvopelare",
     "artist": "Olle Langert",
     "year": "1972",
@@ -783,8 +783,8 @@
     "raw": "\"Duvopelare\", av Olle Langert, 1972. Syrengården 52, Gårdsten. "
   },
   {
-    "id": "s0088",
-    "image": "photos/s0088.jpg",
+    "id": "ekorren",
+    "image": "photos/ekorren.jpg",
     "title": "Ekorren",
     "artist": "Malin Nilsson",
     "year": null,
@@ -792,8 +792,8 @@
     "raw": "\"Ekorren\", av Malin Nilsson, \"Bengts Motorsågskonst.\" Förskolan, Annedalsskolan."
   },
   {
-    "id": "s0089",
-    "image": "photos/s0089.jpg",
+    "id": "elementarandar",
+    "image": "photos/elementarandar.jpg",
     "title": "Elementarandar",
     "artist": "Acke Jansson",
     "year": "1974",
@@ -801,8 +801,8 @@
     "raw": "\"Elementarandar\", av Acke Jansson, 1974. Sven Hultins Gata 6, Chalmers."
   },
   {
-    "id": "s0090",
-    "image": "photos/s0090.jpg",
+    "id": "elementens-kamp",
+    "image": "photos/elementens-kamp.jpg",
     "title": "Elementens kamp",
     "artist": "Anders Jönsson",
     "year": "1930",
@@ -810,8 +810,8 @@
     "raw": "\"Elementens kamp\", av Anders Jönsson. 1930. Kyrkoparken, Redbergsplatsen."
   },
   {
-    "id": "s0091",
-    "image": "photos/s0091.jpg",
+    "id": "ellips",
+    "image": "photos/ellips.jpg",
     "title": "Ellips",
     "artist": "Per Petersson",
     "year": "1988",
@@ -819,8 +819,8 @@
     "raw": "\"Ellips\" av Per Petersson,1988. Tankegången. Lindholmen."
   },
   {
-    "id": "s0092",
-    "image": "photos/s0092.jpg",
+    "id": "ellipser",
+    "image": "photos/ellipser.jpg",
     "title": "Ellipser",
     "artist": "Nils Johansson",
     "year": "1970",
@@ -828,8 +828,8 @@
     "raw": "\"Ellipser\", av Nils Johansson, 1970.Kastenjegården 3, Gårdsten. "
   },
   {
-    "id": "s0093",
-    "image": "photos/s0093.jpg",
+    "id": "emil-och-emilia",
+    "image": "photos/emil-och-emilia.jpg",
     "title": "Emil och Emilia",
     "artist": "Rolf Allan",
     "year": "2014",
@@ -837,8 +837,8 @@
     "raw": "\"Emil och Emilia\", av Rolf Allan, 2014, Chalmers."
   },
   {
-    "id": "s0094",
-    "image": "photos/s0094.jpg",
+    "id": "en-generation-i-haga-peter-hybinette-landsvagsgatan",
+    "image": "photos/en-generation-i-haga-peter-hybinette-landsvagsgatan.jpg",
     "title": "En generation i Haga",
     "artist": "Peter Hybinette",
     "year": "1964",
@@ -846,8 +846,8 @@
     "raw": "\"En generation i Haga\", av Peter Hybinette, 1964. Landsvägsgatan 35, Haga."
   },
   {
-    "id": "s0095",
-    "image": "photos/s0095.jpg",
+    "id": "en-generation-i-haga-peter-hybinette",
+    "image": "photos/en-generation-i-haga-peter-hybinette.jpg",
     "title": "En generation i Haga",
     "artist": "Peter Hybinette",
     "year": null,
@@ -855,8 +855,8 @@
     "raw": "\"En generation i Haga\", av Peter Hybinette. Haga."
   },
   {
-    "id": "s0096",
-    "image": "photos/s0096.jpg",
+    "id": "en-joker-i-leken",
+    "image": "photos/en-joker-i-leken.jpg",
     "title": "En joker i leken",
     "artist": "Leif Ericsson",
     "year": "1994",
@@ -864,8 +864,8 @@
     "raw": "\"En joker i leken\", av Leif Ericsson. 1994. Sörhallskajen 31, Eriksberg."
   },
   {
-    "id": "s0097",
-    "image": "photos/s0097.jpg",
+    "id": "en-orolig-kompis",
+    "image": "photos/en-orolig-kompis.jpg",
     "title": "En orolig kompis",
     "artist": "Max Ockborn",
     "year": "2022",
@@ -873,8 +873,8 @@
     "raw": "\"En orolig kompis\", av Max Ockborn, 2022. Selma Lagerlöfs Torg, Hisings Backa."
   },
   {
-    "id": "s0098",
-    "image": "photos/s0098.jpg",
+    "id": "en-rost-fran-havet",
+    "image": "photos/en-rost-fran-havet.jpg",
     "title": "En röst från havet",
     "artist": "Magnus Persson",
     "year": "1996",
@@ -882,8 +882,8 @@
     "raw": "\"En röst från havet\", av Magnus Persson, 1996. Eketrägatan 15. Kyrkbyn."
   },
   {
-    "id": "s0099",
-    "image": "photos/s0099.jpg",
+    "id": "ensam",
+    "image": "photos/ensam.jpg",
     "title": "Ensam",
     "artist": "Margareta Ryndel",
     "year": null,
@@ -891,8 +891,8 @@
     "raw": "\"Ensam\", av Margareta Ryndel. Torpagatan 24-26,Vidkärr."
   },
   {
-    "id": "s0100",
-    "image": "photos/s0100.jpg",
+    "id": "entresymboler-batar",
+    "image": "photos/entresymboler-batar.jpg",
     "title": "Entrésymboler, båtar",
     "artist": "Bengt Lundin",
     "year": "1968",
@@ -900,8 +900,8 @@
     "raw": "\"Entrésymboler, båtar\", av Bengt Lundin, 1968. Skolspåret 63, 65, 67. Hjällbo."
   },
   {
-    "id": "s0101",
-    "image": "photos/s0101.jpg",
+    "id": "erik-dahlberg-dod-januari-fastningsarkitekt",
+    "image": "photos/erik-dahlberg-dod-januari-fastningsarkitekt.jpg",
     "title": "Erik Dahlberg",
     "artist": null,
     "year": "1625",
@@ -909,8 +909,8 @@
     "raw": "\"Erik Dahlberg\", greve, född 10 oktober 1625, död 16 januari 1703. Fästningsarkitekt, militär, tecknare. Erik Dahlbergsgatan 2-4. "
   },
   {
-    "id": "s0102",
-    "image": "photos/s0102.jpg",
+    "id": "ett-levande-hus",
+    "image": "photos/ett-levande-hus.jpg",
     "title": "Ett levande hus",
     "artist": "Anna Ulin",
     "year": "2009",
@@ -918,8 +918,8 @@
     "raw": "\"Ett levande hus\", av Anna Ulin, 2009. Förskola vid Levgrensvägen 3. Katrinelund."
   },
   {
-    "id": "s0103",
-    "image": "photos/s0103.jpg",
+    "id": "ett-segelfartyg-sover-i-hamnen",
+    "image": "photos/ett-segelfartyg-sover-i-hamnen.jpg",
     "title": "Ett segelfartyg sover i hamnen",
     "artist": "Bianca Maria Barmen",
     "year": "2003",
@@ -927,8 +927,8 @@
     "raw": "\"Ett segelfartyg sover i hamnen\", av Bianca Maria Barmen, 2003. Stigbergstorget."
   },
   {
-    "id": "s0104",
-    "image": "photos/s0104.jpg",
+    "id": "ett-tarningskast",
+    "image": "photos/ett-tarningskast.jpg",
     "title": "Ett tärningskast",
     "artist": "Bengt Inge Lundjvist",
     "year": "1981",
@@ -936,8 +936,8 @@
     "raw": "\"Ett tärningskast\", av Bengt Inge Lundjvist, 1981. Birger Jarlsgatan 3, Majorna."
   },
   {
-    "id": "s0105",
-    "image": "photos/s0105.jpg",
+    "id": "evert-taube-astrid-bergman-taube",
+    "image": "photos/evert-taube-astrid-bergman-taube.jpg",
     "title": "Evert Taube",
     "artist": "Astrid Bergman Taube",
     "year": "1940",
@@ -945,8 +945,8 @@
     "raw": "\"Evert Taube\", av Astrid Bergman Taube, 1940. Liseberg."
   },
   {
-    "id": "s0106",
-    "image": "photos/s0106.jpg",
+    "id": "evert-taube-graham-stacy",
+    "image": "photos/evert-taube-graham-stacy.jpg",
     "title": "Evert Taube",
     "artist": "Graham Stacy",
     "year": "1990",
@@ -954,8 +954,8 @@
     "raw": "\"Evert Taube\", av Graham Stacy, 1990. Taubegatan 3, Majorna."
   },
   {
-    "id": "s0107",
-    "image": "photos/s0107.jpg",
+    "id": "fabler",
+    "image": "photos/fabler.jpg",
     "title": "Fabler",
     "artist": "Ragnhild Alexandersson",
     "year": null,
@@ -963,8 +963,8 @@
     "raw": "\"Fabler\" (älghuvuden vid 13 entrédörrar) av Ragnhild Alexandersson. Annas Gård, Högsbohöjd."
   },
   {
-    "id": "s0108",
-    "image": "photos/s0108.jpg",
+    "id": "faesbiaergha",
+    "image": "photos/faesbiaergha.jpg",
     "title": "Faesbiaergha",
     "artist": "Roland Andersson",
     "year": "1989",
@@ -972,8 +972,8 @@
     "raw": "\"Faesbiaergha\", (Fässberg), av Roland Andersson, 1989-1991. Stadshusplan, Mölndal."
   },
   {
-    "id": "s0109",
-    "image": "photos/s0109.jpg",
+    "id": "familjen",
+    "image": "photos/familjen.jpg",
     "title": "Familjen",
     "artist": "Unni Brekke Widenfalk",
     "year": "1993",
@@ -981,8 +981,8 @@
     "raw": "\"Familjen\", av Unni Brekke Widenfalk, 1993. Bymolnsgatan 7, Biskopsgården.."
   },
   {
-    "id": "s0110",
-    "image": "photos/s0110.jpg",
+    "id": "fagelbad",
+    "image": "photos/fagelbad.jpg",
     "title": "Fågelbad",
     "artist": "Kent Karlsson",
     "year": "1996",
@@ -990,8 +990,8 @@
     "raw": "\"Fågelbad\", av Kent Karlsson, 1996. Annas Gård 1. Högsbohöjd."
   },
   {
-    "id": "s0111",
-    "image": "photos/s0111.jpg",
+    "id": "fagelberget",
+    "image": "photos/fagelberget.jpg",
     "title": "Fågelberget",
     "artist": "Bertil Malmstedt",
     "year": null,
@@ -999,8 +999,8 @@
     "raw": "\"Fågelberget\", av Bertil Malmstedt. Julianas Gård 1, Högsbohöjd"
   },
   {
-    "id": "s0112",
-    "image": "photos/s0112.jpg",
+    "id": "figur-paprikagatan",
+    "image": "photos/figur-paprikagatan.jpg",
     "title": "Figur",
     "artist": null,
     "year": null,
@@ -1008,8 +1008,8 @@
     "raw": "\"Figur\", Paprikagatan, Lövgärdet."
   },
   {
-    "id": "s0113",
-    "image": "photos/s0113.jpg",
+    "id": "figurer-i-vind",
+    "image": "photos/figurer-i-vind.jpg",
     "title": "Figurer i vind",
     "artist": "Gudrun Eduards",
     "year": "1971",
@@ -1017,8 +1017,8 @@
     "raw": "\"Figurer i vind\", av Gudrun Eduards, 1971. Ekgården 44, Gårdsten."
   },
   {
-    "id": "s0114",
-    "image": "photos/s0114.jpg",
+    "id": "figurer-lars-peterson-hammarkullen-park",
+    "image": "photos/figurer-lars-peterson-hammarkullen-park.jpg",
     "title": "Figurer",
     "artist": "Lars Peterson",
     "year": "1968",
@@ -1026,8 +1026,8 @@
     "raw": "\"Figurer\", av Lars Peterson, 1968, Hammarkullen Park. "
   },
   {
-    "id": "s0115",
-    "image": "photos/s0115.jpg",
+    "id": "figurer-lars-peterson-askim-askakersplan",
+    "image": "photos/figurer-lars-peterson-askim-askakersplan.jpg",
     "title": "Figurer",
     "artist": "Lars Peterson",
     "year": null,
@@ -1035,8 +1035,8 @@
     "raw": "\"Figurer\", av Lars Peterson. Askim. Askåkersplan 2."
   },
   {
-    "id": "s0116",
-    "image": "photos/s0116.jpg",
+    "id": "figurer-lars-petersson",
+    "image": "photos/figurer-lars-petersson.jpg",
     "title": "Figurer",
     "artist": "Lars Petersson",
     "year": "2001",
@@ -1044,8 +1044,8 @@
     "raw": "\"Figurer\", av Lars Petersson, 2001. Bollplansgatan 1, Hjällbo."
   },
   {
-    "id": "s0117",
-    "image": "photos/s0117.jpg",
+    "id": "fina-fisken",
+    "image": "photos/fina-fisken.jpg",
     "title": "Fina fisken",
     "artist": "Palle Pernevi",
     "year": "1961",
@@ -1053,8 +1053,8 @@
     "raw": "\"Fina fisken\", av Palle Pernevi, 1961. Doktor Fries Torg, Guldheden."
   },
   {
-    "id": "s0118",
-    "image": "photos/s0118.jpg",
+    "id": "fiolmannen",
+    "image": "photos/fiolmannen.jpg",
     "title": "Fiolmannen",
     "artist": "Claes Hake",
     "year": null,
@@ -1062,8 +1062,8 @@
     "raw": "\"Fiolmannen\", av Claes Hake. Traktören, Köpmansgatan 20."
   },
   {
-    "id": "s0119",
-    "image": "photos/s0119.jpg",
+    "id": "fisk",
+    "image": "photos/fisk.jpg",
     "title": "Fisk",
     "artist": "Ivana Machackova",
     "year": "2008",
@@ -1071,8 +1071,8 @@
     "raw": "\"Fisk\", av Ivana Machackova, 2008. Eriksberg."
   },
   {
-    "id": "s0120",
-    "image": "photos/s0120.jpg",
+    "id": "flickan-och-sjotrollen",
+    "image": "photos/flickan-och-sjotrollen.jpg",
     "title": "Flickan och sjötrollen",
     "artist": "Ivar Johansson",
     "year": "1919",
@@ -1080,8 +1080,8 @@
     "raw": "\"Flickan och sjötrollen\", av Ivar Johansson, 1919. Kungsparken"
   },
   {
-    "id": "s0121",
-    "image": "photos/s0121.jpg",
+    "id": "flora-och-fauna",
+    "image": "photos/flora-och-fauna.jpg",
     "title": "Flora och Fauna",
     "artist": "Sara Nilsson",
     "year": "2016",
@@ -1089,8 +1089,8 @@
     "raw": "\"Flora och Fauna\", av Sara Nilsson, 2016. Västerhedsskolan, Högsbohöjd."
   },
   {
-    "id": "s0122",
-    "image": "photos/s0122.jpg",
+    "id": "flytande-former-for-sisjodal-luca-frei-sisjobackens-vag-sisjon",
+    "image": "photos/flytande-former-for-sisjodal-luca-frei-sisjobackens-vag-sisjon.jpg",
     "title": "Flytande former för Sisjödal",
     "artist": "Luca Frei",
     "year": "2023",
@@ -1098,8 +1098,8 @@
     "raw": "\"Flytande former för Sisjödal\", av Luca Frei, 2023. Sisjöbäckens väg 12-14. Sisjön."
   },
   {
-    "id": "s0123",
-    "image": "photos/s0123.jpg",
+    "id": "flytande-former-for-sisjodal-luca-frei-sisjobackens-vag",
+    "image": "photos/flytande-former-for-sisjodal-luca-frei-sisjobackens-vag.jpg",
     "title": "Flytande former för Sisjödal",
     "artist": "Luca Frei",
     "year": "2023",
@@ -1107,8 +1107,8 @@
     "raw": "\"Flytande former för Sisjödal\", av Luca Frei, 2023. Sisjöbäckens väg 12-16."
   },
   {
-    "id": "s0124",
-    "image": "photos/s0124.jpg",
+    "id": "folkvisan",
+    "image": "photos/folkvisan.jpg",
     "title": "Folkvisan",
     "artist": "Erik Grate",
     "year": null,
@@ -1116,8 +1116,8 @@
     "raw": "\"Folkvisan\", av Erik Grate. Liseberg."
   },
   {
-    "id": "s0125",
-    "image": "photos/s0125.jpg",
+    "id": "forsta-varsolen",
+    "image": "photos/forsta-varsolen.jpg",
     "title": "Första vårsolen",
     "artist": "Margareta Ryndel",
     "year": "1976",
@@ -1125,8 +1125,8 @@
     "raw": "\"Första vårsolen\", av Margareta Ryndel, 1976. Amund Grefvegatan 9, Landala"
   },
   {
-    "id": "s0126",
-    "image": "photos/s0126.jpg",
+    "id": "fran-klar-himmel",
+    "image": "photos/fran-klar-himmel.jpg",
     "title": "Från klar himmel",
     "artist": "Jill Lindström och Peter Kruse",
     "year": "1997",
@@ -1134,8 +1134,8 @@
     "raw": "\"Från klar himmel\", av Jill Lindström och Peter Kruse. Konstepidemin, 1997."
   },
   {
-    "id": "s0127",
-    "image": "photos/s0127.jpg",
+    "id": "fredsgudinnan",
+    "image": "photos/fredsgudinnan.jpg",
     "title": "Fredsgudinnan",
     "artist": "Bertil Gustafsson",
     "year": "2018",
@@ -1143,8 +1143,8 @@
     "raw": "\"Fredsgudinnan\", av Bertil Gustafsson, 2018. Röda Sten-Klippan."
   },
   {
-    "id": "s0128",
-    "image": "photos/s0128.jpg",
+    "id": "full-rulle",
+    "image": "photos/full-rulle.jpg",
     "title": "Full rulle",
     "artist": "Bror Pehrsson",
     "year": "1970",
@@ -1152,8 +1152,8 @@
     "raw": "\"Full rulle\", av Bror Pehrsson, 1970. Kastenjegården, Gårdsten. "
   },
   {
-    "id": "s0129",
-    "image": "photos/s0129.jpg",
+    "id": "fyrplint",
+    "image": "photos/fyrplint.jpg",
     "title": "Fyrplint",
     "artist": "Ralph Lundqvist",
     "year": "1971",
@@ -1161,8 +1161,8 @@
     "raw": "\"Fyrplint\", av Ralph Lundqvist, 1971. Lindgården 31, Gårdsten. "
   },
   {
-    "id": "s0130",
-    "image": "photos/s0130.jpg",
+    "id": "gar-du-ofta-hit-eller",
+    "image": "photos/gar-du-ofta-hit-eller.jpg",
     "title": "Går du ofta hit, eller?",
     "artist": "Yvonne Larsson",
     "year": "2019",
@@ -1170,8 +1170,8 @@
     "raw": "\"Går du ofta hit, eller?\", av Yvonne Larsson, 2019. Stadsbiblioteket."
   },
   {
-    "id": "s0131",
-    "image": "photos/s0131.jpg",
+    "id": "gemenskap",
+    "image": "photos/gemenskap.jpg",
     "title": "Gemenskap",
     "artist": "Ralph Lundquist",
     "year": "2018",
@@ -1179,8 +1179,8 @@
     "raw": "\"Gemenskap\", av Ralph Lundquist, 2018. Slottsskogen."
   },
   {
-    "id": "s0132",
-    "image": "photos/s0132.jpg",
+    "id": "genius",
+    "image": "photos/genius.jpg",
     "title": "Genius",
     "artist": "Carl Milles",
     "year": "1940",
@@ -1188,8 +1188,8 @@
     "raw": "\"Genius\", av Carl Milles, 1940. Sankt Sigfrids Plan, Örsgryte."
   },
   {
-    "id": "s0133",
-    "image": "photos/s0133.jpg",
+    "id": "genomkampat",
+    "image": "photos/genomkampat.jpg",
     "title": "Genomkämpat",
     "artist": "konstprofessor Stephan Walters",
     "year": "1925",
@@ -1197,8 +1197,8 @@
     "raw": "\"Genomkämpat\", kopia efter original i Berlin av konstprofessor Stephan Walters, 1925. Örgryte gamla kyrka."
   },
   {
-    "id": "s0134",
-    "image": "photos/s0134.jpg",
+    "id": "gitarrspelaren",
+    "image": "photos/gitarrspelaren.jpg",
     "title": "Gitarrspelaren",
     "artist": "Gun-Maria Pettersson",
     "year": "1993",
@@ -1206,8 +1206,8 @@
     "raw": "\"Gitarrspelaren\", av Gun-Maria Pettersson, 1993. Norra Fjädermolnsgatan 24, Biskopsgården."
   },
   {
-    "id": "s0135",
-    "image": "photos/s0135.jpg",
+    "id": "glaserad-gronska",
+    "image": "photos/glaserad-gronska.jpg",
     "title": "Glaserad grönska!",
     "artist": "Åsa Greaker",
     "year": "2016",
@@ -1215,8 +1215,8 @@
     "raw": "\"Glaserad grönska!\", av Åsa Greaker, 2016. Egnahemsgatan 7, Landala."
   },
   {
-    "id": "s0136",
-    "image": "photos/s0136.jpg",
+    "id": "glantan",
+    "image": "photos/glantan.jpg",
     "title": "Gläntan",
     "artist": "Conny Karlsson Lundgren",
     "year": "2023",
@@ -1224,8 +1224,8 @@
     "raw": "\"Gläntan\", av Conny Karlsson Lundgren, 2023. Esperantoplatsen."
   },
   {
-    "id": "s0137",
-    "image": "photos/s0137.jpg",
+    "id": "gosse-med-orn",
+    "image": "photos/gosse-med-orn.jpg",
     "title": "Gosse med örn",
     "artist": "Carl Milles",
     "year": "1916",
@@ -1233,8 +1233,8 @@
     "raw": "\"Gosse med örn\", av Carl Milles, 1916. Donerad till staden av Caroline Wijk. Pelare med skulptur är placerad vid Konstmuseet."
   },
   {
-    "id": "s0138",
-    "image": "photos/s0138.jpg",
+    "id": "gothenburg-2017",
+    "image": "photos/gothenburg-2017.jpg",
     "title": "Gothenburg 2017",
     "artist": "Pål Svensson",
     "year": "2017",
@@ -1242,8 +1242,8 @@
     "raw": "\"Gothenburg 2017\". Installation av Pål Svensson. Vid stora dammen, Slottsskogen."
   },
   {
-    "id": "s0139",
-    "image": "photos/s0139.jpg",
+    "id": "goteborgs-forsta-sol-och-vindtrad",
+    "image": "photos/goteborgs-forsta-sol-och-vindtrad.jpg",
     "title": "Göteborgs första sol och vindträd",
     "artist": null,
     "year": null,
@@ -1251,8 +1251,8 @@
     "raw": "\"Göteborgs första sol och vindträd\". Hjällbogärdet 4-6. Trädet samlar in energi genom 20 små solpaneler på bladen."
   },
   {
-    "id": "s0140",
-    "image": "photos/s0140.jpg",
+    "id": "granit",
+    "image": "photos/granit.jpg",
     "title": "Granit",
     "artist": "Claes Hake",
     "year": "1990",
@@ -1260,8 +1260,8 @@
     "raw": "\"Granit\", av Claes Hake, 1990. Sjöporten 4, Eriksberg."
   },
   {
-    "id": "s0141",
-    "image": "photos/s0141.jpg",
+    "id": "granslos-tanke",
+    "image": "photos/granslos-tanke.jpg",
     "title": "Gränslös tanke",
     "artist": "Eino Hanski",
     "year": "1997",
@@ -1269,8 +1269,8 @@
     "raw": "\"Gränslös tanke\", av Eino Hanski, 1997. Kunskapscentrum, Eriksberg."
   },
   {
-    "id": "s0142",
-    "image": "photos/s0142.jpg",
+    "id": "gratande-flicka",
+    "image": "photos/gratande-flicka.jpg",
     "title": "Gråtande flicka",
     "artist": "Laura Ford",
     "year": "2009",
@@ -1278,8 +1278,8 @@
     "raw": "\"Gråtande flicka\" av Laura Ford, England. 2009. Centralstationen."
   },
   {
-    "id": "s0143",
-    "image": "photos/s0143.jpg",
+    "id": "grodan-och-grashoppan",
+    "image": "photos/grodan-och-grashoppan.jpg",
     "title": "Grodan och gräshoppan",
     "artist": "Sture Collin",
     "year": "1998",
@@ -1287,8 +1287,8 @@
     "raw": "\"Grodan och gräshoppan\", av Sture Collin, 1998. Syster Annas Gata 1, Guldheden."
   },
   {
-    "id": "s0144",
-    "image": "photos/s0144.jpg",
+    "id": "grymt-bra-lage",
+    "image": "photos/grymt-bra-lage.jpg",
     "title": "Grymt bra läge",
     "artist": "Peter Skallström",
     "year": "2019",
@@ -1296,8 +1296,8 @@
     "raw": "\"Grymt bra läge\", av Peter Skallström, 2019. Lilla Bommen 4b."
   },
   {
-    "id": "s0145",
-    "image": "photos/s0145.jpg",
+    "id": "gunnar-gren",
+    "image": "photos/gunnar-gren.jpg",
     "title": "Gunnar Gren",
     "artist": "Jan Steen",
     "year": "1993",
@@ -1305,8 +1305,8 @@
     "raw": "\"Gunnar Gren\", av Jan Steen, 1993. Entrén, Gamla Ullevi."
   },
   {
-    "id": "s0146",
-    "image": "photos/s0146.jpg",
+    "id": "gustav-iii",
+    "image": "photos/gustav-iii.jpg",
     "title": "Gustav III",
     "artist": "Johan Tobias Sergel",
     "year": "1926",
@@ -1314,8 +1314,8 @@
     "raw": "\"Gustav III\", av Johan Tobias Sergel, 1926. Näckrosdammen."
   },
   {
-    "id": "s0147",
-    "image": "photos/s0147.jpg",
+    "id": "gyckelspel",
+    "image": "photos/gyckelspel.jpg",
     "title": "Gyckelspel",
     "artist": "Jörgen HM Byström",
     "year": "1981",
@@ -1323,8 +1323,8 @@
     "raw": "\"Gyckelspel\", av Jörgen HM Byström, 1981. Sahlgrenska sjukhus, Vita Stråket nr 11."
   },
   {
-    "id": "s0148",
-    "image": "photos/s0148.jpg",
+    "id": "hagaboljor",
+    "image": "photos/hagaboljor.jpg",
     "title": "Hagaböljor",
     "artist": "Signe Johannesson och Erik Rören",
     "year": null,
@@ -1332,8 +1332,8 @@
     "raw": "\"Hagaböljor\", av Signe Johannesson och Erik Rören, i samverkan med årskurs 2-6 i Hagaskolan."
   },
   {
-    "id": "s0149",
-    "image": "photos/s0149.jpg",
+    "id": "hagas-historia",
+    "image": "photos/hagas-historia.jpg",
     "title": "Hagas historia",
     "artist": "Thord Tamming",
     "year": "1996",
@@ -1341,8 +1341,8 @@
     "raw": "\"Hagas historia\", av Thord Tamming, 1996. Haga Nygata 19."
   },
   {
-    "id": "s0150",
-    "image": "photos/s0150.jpg",
+    "id": "haven-a-safe-place",
+    "image": "photos/haven-a-safe-place.jpg",
     "title": "Haven, a safe place",
     "artist": "Stuart Ian Frost",
     "year": "2016",
@@ -1350,8 +1350,8 @@
     "raw": "\"Haven, a safe place\", av Stuart Ian Frost, 2016. Klippträdgården, Botaniska Trädgården."
   },
   {
-    "id": "s0151",
-    "image": "photos/s0151.jpg",
+    "id": "havets-port",
+    "image": "photos/havets-port.jpg",
     "title": "Havets port",
     "artist": "Ivana Machackova",
     "year": "2008",
@@ -1359,8 +1359,8 @@
     "raw": "\"Havets port\", av Ivana Machackova, 2008. Styrfarten 23, Eriksberg."
   },
   {
-    "id": "s0152",
-    "image": "photos/s0152.jpg",
+    "id": "havre-och-betong",
+    "image": "photos/havre-och-betong.jpg",
     "title": "Havre och betong",
     "artist": "Ivar Lindekrantz",
     "year": "1956",
@@ -1368,8 +1368,8 @@
     "raw": "\"Havre och betong\", av Ivar Lindekrantz, 1956. Dr. Allards Gata. Södra Guldheden."
   },
   {
-    "id": "s0153",
-    "image": "photos/s0153.jpg",
+    "id": "havskatt",
+    "image": "photos/havskatt.jpg",
     "title": "Havskatt",
     "artist": null,
     "year": "1990",
@@ -1377,8 +1377,8 @@
     "raw": "\"Havskatt\", Jonas Lindmark, 1990. Hotell Novotel, Klippan."
   },
   {
-    "id": "s0154",
-    "image": "photos/s0154.jpg",
+    "id": "har-bor-vi",
+    "image": "photos/har-bor-vi.jpg",
     "title": "Här bor vi",
     "artist": "Margareta Ryndel",
     "year": null,
@@ -1386,8 +1386,8 @@
     "raw": "\"Här bor vi\", av Margareta Ryndel, Södra Fjädermolnsgatan 2, Länsmansgården."
   },
   {
-    "id": "s0155",
-    "image": "photos/s0155.jpg",
+    "id": "har",
+    "image": "photos/har.jpg",
     "title": "Här",
     "artist": "Ebba Matz",
     "year": null,
@@ -1395,8 +1395,8 @@
     "raw": "\"Här\" av Ebba Matz. Wavrinskys Plats, Guldheden."
   },
   {
-    "id": "s0156",
-    "image": "photos/s0156.jpg",
+    "id": "hasten",
+    "image": "photos/hasten.jpg",
     "title": "Hästen",
     "artist": "Leo Pettersson",
     "year": "2003",
@@ -1404,8 +1404,8 @@
     "raw": "\"Hästen\", av Leo Pettersson, 2003. Beväringsgatan 13, Kviberg."
   },
   {
-    "id": "s0157",
-    "image": "photos/s0157.jpg",
+    "id": "hasthagen",
+    "image": "photos/hasthagen.jpg",
     "title": "Hästhagen",
     "artist": "Jens Mattiasson",
     "year": "1996",
@@ -1413,8 +1413,8 @@
     "raw": "\"Hästhagen\", av Jens Mattiasson, 1996. Kaptensgatan 14, Majorna."
   },
   {
-    "id": "s0158",
-    "image": "photos/s0158.jpg",
+    "id": "hasthuvud",
+    "image": "photos/hasthuvud.jpg",
     "title": "Hästhuvud",
     "artist": "Ida Isaksson-Sillén",
     "year": "1997",
@@ -1422,8 +1422,8 @@
     "raw": "\"Hästhuvud\", av Ida Isaksson-Sillén, 1997. Fredrikas Gård 11, Högsbohöjd."
   },
   {
-    "id": "s0159",
-    "image": "photos/s0159.jpg",
+    "id": "herbarium-for-lakevetenskapen",
+    "image": "photos/herbarium-for-lakevetenskapen.jpg",
     "title": "Herbarium för Läkevetenskapen",
     "artist": "Anja Margrethe Bache",
     "year": "2023",
@@ -1431,8 +1431,8 @@
     "raw": "\"Herbarium för Läkevetenskapen\", av Anja Margrethe Bache, 2023. Högsbo Sjukhus, Lilla Kapplandsgatan 4-6, Högsbo."
   },
   {
-    "id": "s0160",
-    "image": "photos/s0160.jpg",
+    "id": "hising-island",
+    "image": "photos/hising-island.jpg",
     "title": "Hising Island",
     "artist": "Berit Lindfeldt",
     "year": "1985",
@@ -1440,8 +1440,8 @@
     "raw": "\"Hising Island\", av Berit Lindfeldt, 1985. Herkulesgatan 1, Kvillebäcken."
   },
   {
-    "id": "s0161",
-    "image": "photos/s0161.jpg",
+    "id": "hjortdjur",
+    "image": "photos/hjortdjur.jpg",
     "title": "Hjortdjur",
     "artist": "Arvid Knöppel",
     "year": "1969",
@@ -1449,8 +1449,8 @@
     "raw": "\"Hjortdjur\", av Arvid Knöppel, 1969. Kungsparken."
   },
   {
-    "id": "s0162",
-    "image": "photos/s0162.jpg",
+    "id": "hoppsan",
+    "image": "photos/hoppsan.jpg",
     "title": "Hoppsan",
     "artist": "Eva Berggren",
     "year": "1989",
@@ -1458,8 +1458,8 @@
     "raw": "\"Hoppsan\", av Eva Berggren, 1989. Lillövägen,Lilla Amundön, Hovås."
   },
   {
-    "id": "s0163",
-    "image": "photos/s0163.jpg",
+    "id": "hur-gick-det-sen",
+    "image": "photos/hur-gick-det-sen.jpg",
     "title": "Hur gick det sen?",
     "artist": "Björn Carnemalm",
     "year": "2018",
@@ -1467,8 +1467,8 @@
     "raw": "\"Hur gick det sen?\", av Björn Carnemalm, 2018. Ulla Jacobssons Plats, Mölndal."
   },
   {
-    "id": "s0164",
-    "image": "photos/s0164.jpg",
+    "id": "i-arbete-for-arbete-1",
+    "image": "photos/i-arbete-for-arbete-1.jpg",
     "title": "I arbete för arbete",
     "artist": "Sam Westerholm",
     "year": "1996",
@@ -1476,8 +1476,8 @@
     "raw": "\"I arbete för arbete\" av Sam Westerholm, 1996. Olof Palmes Plats."
   },
   {
-    "id": "s0165",
-    "image": "photos/s0165.jpg",
+    "id": "i-arbete-for-arbete-2",
+    "image": "photos/i-arbete-for-arbete-2.jpg",
     "title": "I arbete för arbete",
     "artist": "Sam Westerholm",
     "year": "1986",
@@ -1485,8 +1485,8 @@
     "raw": "\"I arbete för arbete\", av Sam Westerholm, 1986. Olof Palmes Plats."
   },
   {
-    "id": "s0166",
-    "image": "photos/s0166.jpg",
+    "id": "ikarosborn",
+    "image": "photos/ikarosborn.jpg",
     "title": "Ikarosborn",
     "artist": "Walter Bengtsson",
     "year": "1969",
@@ -1494,8 +1494,8 @@
     "raw": "\"Ikarosborn\", av Walter Bengtsson, 1969. Lövgärdesvägen-Paprikagatan. "
   },
   {
-    "id": "s0167",
-    "image": "photos/s0167.jpg",
+    "id": "information",
+    "image": "photos/information.jpg",
     "title": "Information",
     "artist": "Bertil Lengstrand",
     "year": "1993",
@@ -1503,8 +1503,8 @@
     "raw": "\"Information\", av Bertil Lengstrand, 1993. Norra Fjädermolnsgatan 20, Biskopsgården."
   },
   {
-    "id": "s0168",
-    "image": "photos/s0168.jpg",
+    "id": "ingo-the-champ",
+    "image": "photos/ingo-the-champ.jpg",
     "title": "Ingo - The Champ",
     "artist": "Peter Linde",
     "year": "2011",
@@ -1512,8 +1512,8 @@
     "raw": "\"Ingo - The Champ\", av Peter Linde. 2011. Entrén, Nya Ullevi."
   },
   {
-    "id": "s0169",
-    "image": "photos/s0169.jpg",
+    "id": "ingrid-segerstedt-wiberg",
+    "image": "photos/ingrid-segerstedt-wiberg.jpg",
     "title": "Ingrid Segerstedt Wiberg",
     "artist": "Johan Malmström",
     "year": null,
@@ -1521,8 +1521,8 @@
     "raw": "\"Ingrid Segerstedt Wiberg\", av Johan Malmström. Journalist, politiker, fredsaktivist, försvarare av människorätt. Haga Kyrkoplan."
   },
   {
-    "id": "s0170",
-    "image": "photos/s0170.jpg",
+    "id": "inkommande-kraft",
+    "image": "photos/inkommande-kraft.jpg",
     "title": "Inkommande kraft",
     "artist": "Christine Ödlund",
     "year": "2019",
@@ -1530,8 +1530,8 @@
     "raw": "\"Inkommande kraft\", av Christine Ödlund, 2019.Förvaltningen för kretslopp och vatten. Gamlestadsvägen 317, Alelyckan."
   },
   {
-    "id": "s0171",
-    "image": "photos/s0171.jpg",
+    "id": "inne-i-bjorns-rum",
+    "image": "photos/inne-i-bjorns-rum.jpg",
     "title": "Inne i Björns rum",
     "artist": "Katarina Norling",
     "year": "2005",
@@ -1539,8 +1539,8 @@
     "raw": "\"Inne i Björns rum\", av Katarina Norling, 2005. Rymdtorget, Bergsjön"
   },
   {
-    "id": "s0172",
-    "image": "photos/s0172.jpg",
+    "id": "inner-sources",
+    "image": "photos/inner-sources.jpg",
     "title": "Inner sources",
     "artist": "Hagbart Sollös",
     "year": "1987",
@@ -1548,8 +1548,8 @@
     "raw": "\"Inner sources\", (Ursprung), av Hagbart Sollös, 1987. Centralstationen."
   },
   {
-    "id": "s0173",
-    "image": "photos/s0173.jpg",
+    "id": "innevanare",
+    "image": "photos/innevanare.jpg",
     "title": "Innevånare",
     "artist": "Annika Löb Mossberg",
     "year": "2013",
@@ -1557,8 +1557,8 @@
     "raw": "\"Innevånare\" av Annika Löb Mossberg, 2013.Bjurslätts Torg."
   },
   {
-    "id": "s0174",
-    "image": "photos/s0174.jpg",
+    "id": "intertwined",
+    "image": "photos/intertwined.jpg",
     "title": "Intertwined",
     "artist": "Åsa Maria Bengtsson",
     "year": "2015",
@@ -1566,8 +1566,8 @@
     "raw": "\"Intertwined\", av Åsa Maria Bengtsson, 2015. Hammarparken, Hammarkullen. "
   },
   {
-    "id": "s0175",
-    "image": "photos/s0175.jpg",
+    "id": "jag-ar-har",
+    "image": "photos/jag-ar-har.jpg",
     "title": "Jag är här",
     "artist": "Meira Ahmemulic och Emma Dominguez",
     "year": "2025",
@@ -1575,8 +1575,8 @@
     "raw": "\"Jag är här\", av Meira Ahmemulic och Emma Dominguez, 2025. Kalendervägen 28, Kortedala."
   },
   {
-    "id": "s0176",
-    "image": "photos/s0176.jpg",
+    "id": "jag-vill-inte-bada",
+    "image": "photos/jag-vill-inte-bada.jpg",
     "title": "Jag vill inte bada",
     "artist": "Per Falk",
     "year": "1970",
@@ -1584,8 +1584,8 @@
     "raw": "\"Jag vill inte bada\", av Per Falk, 1970. Föreningsgatan 16."
   },
   {
-    "id": "s0177",
-    "image": "photos/s0177.jpg",
+    "id": "jarnbarare",
+    "image": "photos/jarnbarare.jpg",
     "title": "Järnbärare",
     "artist": "Sven Lundqvist",
     "year": "1966",
@@ -1593,8 +1593,8 @@
     "raw": "\"Järnbärare\", av Sven Lundqvist, 1966. Olof Pales Plats."
   },
   {
-    "id": "s0178",
-    "image": "photos/s0178.jpg",
+    "id": "johan-anders-wadman",
+    "image": "photos/johan-anders-wadman.jpg",
     "title": "Johan Anders Wadman",
     "artist": "Johan Peter Molin",
     "year": "1869",
@@ -1602,8 +1602,8 @@
     "raw": "\"Johan Anders Wadman\", av Johan Peter Molin, 1869. \"Utsupet\", sa Wadman. Vasaparken."
   },
   {
-    "id": "s0179",
-    "image": "photos/s0179.jpg",
+    "id": "johnsons-huset",
+    "image": "photos/johnsons-huset.jpg",
     "title": "Johnsons-huset",
     "artist": "Stig Blomberg",
     "year": "1960",
@@ -1611,8 +1611,8 @@
     "raw": "\"Johnsons-huset\", Östra Hamngatan 7. Skulptur av Stig Blomberg, ca 1960."
   },
   {
-    "id": "s0180",
-    "image": "photos/s0180.jpg",
+    "id": "jonas-alstromer",
+    "image": "photos/jonas-alstromer.jpg",
     "title": "Jonas Alströmer",
     "artist": "John Börjesson",
     "year": "1885",
@@ -1620,8 +1620,8 @@
     "raw": "\"Jonas Alströmer\", av John Börjesson, 1885. Lilla Torget."
   },
   {
-    "id": "s0181",
-    "image": "photos/s0181.jpg",
+    "id": "jorden-och-kosmos",
+    "image": "photos/jorden-och-kosmos.jpg",
     "title": "Jorden och kosmos",
     "artist": "Börje Lindberg",
     "year": null,
@@ -1629,8 +1629,8 @@
     "raw": "\"Jorden och kosmos\", av Börje Lindberg. Medicinaregatan 3."
   },
   {
-    "id": "s0182",
-    "image": "photos/s0182.jpg",
+    "id": "kal-och-ada",
+    "image": "photos/kal-och-ada.jpg",
     "title": "Kal och Ada",
     "artist": "Sven-Robert Lundquist",
     "year": "1995",
@@ -1638,8 +1638,8 @@
     "raw": "\"Kal och Ada\", av Sven-Robert Lundquist, 1995. Entrén Liseberg. (kopia)"
   },
   {
-    "id": "s0183",
-    "image": "photos/s0183.jpg",
+    "id": "kambrium",
+    "image": "photos/kambrium.jpg",
     "title": "Kambrium",
     "artist": "Leo Pettersson",
     "year": "1995",
@@ -1647,8 +1647,8 @@
     "raw": "\"Kambrium\", av Leo Pettersson, 1995. Röda Sten 1, Klippan."
   },
   {
-    "id": "s0184",
-    "image": "photos/s0184.jpg",
+    "id": "karin-boye",
+    "image": "photos/karin-boye.jpg",
     "title": "Karin Boye",
     "artist": "Peter Linde",
     "year": "1987",
@@ -1656,8 +1656,8 @@
     "raw": "\"Karin Boye\", av Peter Linde. 1987. Stadsbiblioteket."
   },
   {
-    "id": "s0185",
-    "image": "photos/s0185.jpg",
+    "id": "karyatid",
+    "image": "photos/karyatid.jpg",
     "title": "Karyatid",
     "artist": "Ivar Johansson",
     "year": "1934",
@@ -1665,8 +1665,8 @@
     "raw": "\"Karyatid\", av Ivar Johansson, 1934. Stadsteatern."
   },
   {
-    "id": "s0186",
-    "image": "photos/s0186.jpg",
+    "id": "katedral-1",
+    "image": "photos/katedral-1.jpg",
     "title": "Katedral 1",
     "artist": "Arne Jones",
     "year": null,
@@ -1674,8 +1674,8 @@
     "raw": "\"Katedral 1\", av Arne Jones, Bildradiogatan 27, Järnbrott."
   },
   {
-    "id": "s0187",
-    "image": "photos/s0187.jpg",
+    "id": "katt-med-liten-vulkan",
+    "image": "photos/katt-med-liten-vulkan.jpg",
     "title": "Katt med liten vulkan",
     "artist": "Bianca Maria Barmen",
     "year": "1997",
@@ -1683,8 +1683,8 @@
     "raw": "\"Katt med liten vulkan\", av Bianca Maria Barmen. 1997. Kyrkbyn."
   },
   {
-    "id": "s0188",
-    "image": "photos/s0188.jpg",
+    "id": "katt-flicka-fjaril",
+    "image": "photos/katt-flicka-fjaril.jpg",
     "title": "Katt-flicka-fjäril",
     "artist": "Petra Borén",
     "year": "2000",
@@ -1692,8 +1692,8 @@
     "raw": "\"Katt-flicka-fjäril\", av Petra Borén, Askims Torg, 2000."
   },
   {
-    "id": "s0189",
-    "image": "photos/s0189.jpg",
+    "id": "kallan-ake-nordstrom",
+    "image": "photos/kallan-ake-nordstrom.jpg",
     "title": "Källan",
     "artist": "Åke Nordström",
     "year": "2003",
@@ -1701,8 +1701,8 @@
     "raw": "\"Källan\", av Åke Nordström, 2003. Dr. Billquist Gata 3. Guldhedsdalen."
   },
   {
-    "id": "s0190",
-    "image": "photos/s0190.jpg",
+    "id": "kallan-bard-breivik",
+    "image": "photos/kallan-bard-breivik.jpg",
     "title": "Källan",
     "artist": "Bård Breivik",
     "year": "1994",
@@ -1710,8 +1710,8 @@
     "raw": "\"Källan\", av Bård Breivik, 1994. Operakajen."
   },
   {
-    "id": "s0191",
-    "image": "photos/s0191.jpg",
+    "id": "kallan-gosta-sillen",
+    "image": "photos/kallan-gosta-sillen.jpg",
     "title": "Källan",
     "artist": "Gösta Sillén",
     "year": "1995",
@@ -1719,8 +1719,8 @@
     "raw": "\"Källan\", av Gösta Sillén, 1995. Vårfrugatan 2, Kortedala."
   },
   {
-    "id": "s0192",
-    "image": "photos/s0192.jpg",
+    "id": "kampebron",
+    "image": "photos/kampebron.jpg",
     "title": "Kämpebron",
     "artist": "arkitekt Arvid Fuhre",
     "year": "1925",
@@ -1728,8 +1728,8 @@
     "raw": "\"Kämpebron\", från Västra Hamngatan till Norra Hamngatan. Smidesornament och bro av arkitekt Arvid Fuhre, 1925."
   },
   {
-    "id": "s0193",
-    "image": "photos/s0193.jpg",
+    "id": "kanslorna",
+    "image": "photos/kanslorna.jpg",
     "title": "Känslorna",
     "artist": "Andreas Samuelsson",
     "year": "2024",
@@ -1737,8 +1737,8 @@
     "raw": "\"Känslorna\", av Andreas Samuelsson, Oljekvarnsgatan 22, Majorna. 2024."
   },
   {
-    "id": "s0194",
-    "image": "photos/s0194.jpg",
+    "id": "klatterbat",
+    "image": "photos/klatterbat.jpg",
     "title": "Klätterbåt",
     "artist": "Bengt Lundin",
     "year": "1995",
@@ -1746,8 +1746,8 @@
     "raw": "\"Klätterbåt\", av Bengt Lundin, 1995. Sjöportsgatan, Eriksberg."
   },
   {
-    "id": "s0195",
-    "image": "photos/s0195.jpg",
+    "id": "klippdocka-2",
+    "image": "photos/klippdocka-2.jpg",
     "title": "Klippdocka 2",
     "artist": "Leo Pettersson",
     "year": "1997",
@@ -1755,8 +1755,8 @@
     "raw": "\"Klippdocka 2\", av Leo Pettersson, 1997. Röda Sten, Klippan."
   },
   {
-    "id": "s0196",
-    "image": "photos/s0196.jpg",
+    "id": "klippdocka-leo-pettersson-redbergsplatsen",
+    "image": "photos/klippdocka-leo-pettersson-redbergsplatsen.jpg",
     "title": "Klippdocka",
     "artist": "Leo Pettersson",
     "year": "1996",
@@ -1764,8 +1764,8 @@
     "raw": "\"Klippdocka\", av Leo Pettersson, 1996. Redbergsplatsen."
   },
   {
-    "id": "s0197",
-    "image": "photos/s0197.jpg",
+    "id": "klippdocka-leo-pettersson-guldhedsgatan",
+    "image": "photos/klippdocka-leo-pettersson-guldhedsgatan.jpg",
     "title": "Klippdocka",
     "artist": "Leo Pettersson",
     "year": null,
@@ -1773,8 +1773,8 @@
     "raw": "\"Klippdocka\", av Leo Pettersson. Guldhedsgatan 5 c."
   },
   {
-    "id": "s0198",
-    "image": "photos/s0198.jpg",
+    "id": "knabojd-ung-man-planterar-ett-trad",
+    "image": "photos/knabojd-ung-man-planterar-ett-trad.jpg",
     "title": "Knäböjd ung man planterar ett träd",
     "artist": "Astrid Noack",
     "year": "1948",
@@ -1782,8 +1782,8 @@
     "raw": "\"Knäböjd ung man planterar ett träd\", av Astrid Noack, 1948-52. Diagnosvägen 10, Östra Sjukhuset."
   },
   {
-    "id": "s0199",
-    "image": "photos/s0199.jpg",
+    "id": "knoppning-fro",
+    "image": "photos/knoppning-fro.jpg",
     "title": "Knoppning:Frö",
     "artist": "Berit Lindfeldt",
     "year": "1992",
@@ -1791,8 +1791,8 @@
     "raw": "\"Knoppning:Frö\", av Berit Lindfeldt, 1992. Karl Johansskolan, Majorna."
   },
   {
-    "id": "s0200",
-    "image": "photos/s0200.jpg",
+    "id": "knuten",
+    "image": "photos/knuten.jpg",
     "title": "Knuten",
     "artist": "Sissi Westerberg",
     "year": "2023",
@@ -1800,8 +1800,8 @@
     "raw": "\"Knuten\",av Sissi Westerberg, 2023. Lundbyskolan."
   },
   {
-    "id": "s0201",
-    "image": "photos/s0201.jpg",
+    "id": "kommer-du-ihag",
+    "image": "photos/kommer-du-ihag.jpg",
     "title": "Kommer du ihåg",
     "artist": "Douglas Thegeström",
     "year": "1986",
@@ -1809,8 +1809,8 @@
     "raw": "\"Kommer du ihåg\", av Douglas Thegeström, 1986. Annedal."
   },
   {
-    "id": "s0202",
-    "image": "photos/s0202.jpg",
+    "id": "komplikationer",
+    "image": "photos/komplikationer.jpg",
     "title": "Komplikationer",
     "artist": "Bengt Arne Linderos",
     "year": "1970",
@@ -1818,8 +1818,8 @@
     "raw": "\"Komplikationer\", av Bengt Arne Linderos, 1970. Bokgården 27, Gårdsten. "
   },
   {
-    "id": "s0203",
-    "image": "photos/s0203.jpg",
+    "id": "konfekten",
+    "image": "photos/konfekten.jpg",
     "title": "Konfekten",
     "artist": "Bo Sällström",
     "year": "1970",
@@ -1827,8 +1827,8 @@
     "raw": "\"Konfekten\" av Bo Sällström, 1970. Askgården 20, Gårdsten. "
   },
   {
-    "id": "s0204",
-    "image": "photos/s0204.jpg",
+    "id": "korallslottet",
+    "image": "photos/korallslottet.jpg",
     "title": "Korallslottet",
     "artist": "Marie Wallin",
     "year": null,
@@ -1836,8 +1836,8 @@
     "raw": "\"Korallslottet\" av Marie Wallin. Norra Dragspelsfaran 20, Frölunda."
   },
   {
-    "id": "s0205",
-    "image": "photos/s0205.jpg",
+    "id": "kortedala-kampar",
+    "image": "photos/kortedala-kampar.jpg",
     "title": "Kortedala kämpar",
     "artist": "Meira Ahmemulic och Emma Dominguez",
     "year": "2025",
@@ -1845,8 +1845,8 @@
     "raw": "\"Kortedala kämpar\", av Meira Ahmemulic och Emma Dominguez, 2025. Kalendervägen 34-36, Kortedala."
   },
   {
-    "id": "s0206",
-    "image": "photos/s0206.jpg",
+    "id": "kretslopp-och-vatten",
+    "image": "photos/kretslopp-och-vatten.jpg",
     "title": "Kretslopp och vatten",
     "artist": null,
     "year": null,
@@ -1854,8 +1854,8 @@
     "raw": "\"Kretslopp och vatten\", kommunal installation. Lilla Bommen 6."
   },
   {
-    "id": "s0207",
-    "image": "photos/s0207.jpg",
+    "id": "krigsseglarnas-minnesmarke",
+    "image": "photos/krigsseglarnas-minnesmarke.jpg",
     "title": "Krigsseglarnas minnesmärke",
     "artist": "Lars Kleen",
     "year": "2000",
@@ -1863,8 +1863,8 @@
     "raw": "\"Krigsseglarnas minnesmärke\", av Lars Kleen. 2000 svenska sjömän dog i andra världskriget. Lilla Bommens Torg."
   },
   {
-    "id": "s0208",
-    "image": "photos/s0208.jpg",
+    "id": "krokodil",
+    "image": "photos/krokodil.jpg",
     "title": "Krokodil",
     "artist": "Bengt Lundin",
     "year": "1971",
@@ -1872,8 +1872,8 @@
     "raw": "\"Krokodil\", av Bengt Lundin, 1971. Lindgården 37, Gårdsten. "
   },
   {
-    "id": "s0209",
-    "image": "photos/s0209.jpg",
+    "id": "krokodilen-anna-karin-liedberg",
+    "image": "photos/krokodilen-anna-karin-liedberg.jpg",
     "title": "Krokodilen",
     "artist": "Anna-Karin Liedberg",
     "year": "2005",
@@ -1881,8 +1881,8 @@
     "raw": "\"Krokodilen\", av Anna-Karin Liedberg, 2005. Barken Beatrices gata 38-40, Västra Sannegårdshamnen."
   },
   {
-    "id": "s0210",
-    "image": "photos/s0210.jpg",
+    "id": "krokodilen-ingela-ihrman",
+    "image": "photos/krokodilen-ingela-ihrman.jpg",
     "title": "Krokodilen",
     "artist": "Ingela Ihrman",
     "year": "2021",
@@ -1890,8 +1890,8 @@
     "raw": "\"Krokodilen\", av Ingela Ihrman, 2021.Första Majgatan 2, Kortedala."
   },
   {
-    "id": "s0211",
-    "image": "photos/s0211.jpg",
+    "id": "krokus",
+    "image": "photos/krokus.jpg",
     "title": "Krokus",
     "artist": "Pål Svensson",
     "year": "2024",
@@ -1899,8 +1899,8 @@
     "raw": "\"Krokus\", dricksvattenfontän av Pål Svensson, 2024. Jubileumsgåva från Botaniska Trädgårdens Vänner."
   },
   {
-    "id": "s0212",
-    "image": "photos/s0212.jpg",
+    "id": "kub",
+    "image": "photos/kub.jpg",
     "title": "Kub",
     "artist": "Pål Svensson",
     "year": "1993",
@@ -1908,8 +1908,8 @@
     "raw": "\"Kub\", av Pål Svensson, 1993. Eriksberg."
   },
   {
-    "id": "s0213",
-    "image": "photos/s0213.jpg",
+    "id": "kuber",
+    "image": "photos/kuber.jpg",
     "title": "Kuber",
     "artist": "Jörgen Sandeberg",
     "year": "2001",
@@ -1917,8 +1917,8 @@
     "raw": "\"Kuber\", av Jörgen Sandeberg. 2001. Eriksbo Östergärde 1-14. "
   },
   {
-    "id": "s0214",
-    "image": "photos/s0214.jpg",
+    "id": "kulan-i-luften",
+    "image": "photos/kulan-i-luften.jpg",
     "title": "Kulan i luften",
     "artist": "Jan Wickelgren",
     "year": "1983",
@@ -1926,8 +1926,8 @@
     "raw": "\"Kulan i luften\", av Jan Wickelgren, 1983. Sven Rydells Plats, Nya Ullevi."
   },
   {
-    "id": "s0215",
-    "image": "photos/s0215.jpg",
+    "id": "kultur-och-natur-sara-nilsson-lorensbergsparken",
+    "image": "photos/kultur-och-natur-sara-nilsson-lorensbergsparken.jpg",
     "title": "Kultur och Natur",
     "artist": "Sara Nilsson",
     "year": "2018",
@@ -1935,8 +1935,8 @@
     "raw": "\"Kultur och Natur\" av Sara Nilsson, 2018. Lorensbergsparken."
   },
   {
-    "id": "s0216",
-    "image": "photos/s0216.jpg",
+    "id": "kultur-och-natur-sara-nilsson-lorensbergparken",
+    "image": "photos/kultur-och-natur-sara-nilsson-lorensbergparken.jpg",
     "title": "Kultur och natur",
     "artist": "Sara Nilsson",
     "year": null,
@@ -1944,8 +1944,8 @@
     "raw": "\"Kultur och natur\", av Sara Nilsson. Lorensbergparken."
   },
   {
-    "id": "s0217",
-    "image": "photos/s0217.jpg",
+    "id": "kunskapens-kalla",
+    "image": "photos/kunskapens-kalla.jpg",
     "title": "Kunskapens källa",
     "artist": "Claes Hake",
     "year": null,
@@ -1953,8 +1953,8 @@
     "raw": "\"Kunskapens källa\", av Claes Hake. Sprängkullsgatan 19. Haga."
   },
   {
-    "id": "s0218",
-    "image": "photos/s0218.jpg",
+    "id": "kvinna-vid-havet",
+    "image": "photos/kvinna-vid-havet.jpg",
     "title": "Kvinna vid havet",
     "artist": "Ivar Johnsson",
     "year": "1933",
@@ -1962,8 +1962,8 @@
     "raw": "\"Kvinna vid havet\", av Ivar Johnsson, 1933. Sjöfartsmuseet."
   },
   {
-    "id": "s0219",
-    "image": "photos/s0219.jpg",
+    "id": "laboration-vera-sandberg",
+    "image": "photos/laboration-vera-sandberg.jpg",
     "title": "Laboration - Vera Sandberg",
     "artist": "Jan Cardell",
     "year": "2019",
@@ -1971,8 +1971,8 @@
     "raw": "\"Laboration - Vera Sandberg\", av Jan Cardell, 2019. Chalmers."
   },
   {
-    "id": "s0220",
-    "image": "photos/s0220.jpg",
+    "id": "labyrint",
+    "image": "photos/labyrint.jpg",
     "title": "Labyrint",
     "artist": "Lisa Larsdotter Petersson",
     "year": "1999",
@@ -1980,8 +1980,8 @@
     "raw": "\"Labyrint\", av Lisa Larsdotter Petersson, 1999. Slottsskogen, Göteborg."
   },
   {
-    "id": "s0221",
-    "image": "photos/s0221.jpg",
+    "id": "labyrintens-oga",
+    "image": "photos/labyrintens-oga.jpg",
     "title": "Labyrintens öga",
     "artist": "Lisa Larsdotter",
     "year": "1999",
@@ -1989,8 +1989,8 @@
     "raw": "\"Labyrintens öga\", av Lisa Larsdotter, 1999. Slottsskogen. "
   },
   {
-    "id": "s0222",
-    "image": "photos/s0222.jpg",
+    "id": "lasse-dahlquist",
+    "image": "photos/lasse-dahlquist.jpg",
     "title": "Lasse Dahlquist",
     "artist": "Eva Berggren",
     "year": "1910",
@@ -1998,8 +1998,8 @@
     "raw": "\"Lasse Dahlquist\", 1910-1979, av Eva Berggren. Liseberg."
   },
   {
-    "id": "s0223",
-    "image": "photos/s0223.jpg",
+    "id": "latt-som-en-platt",
+    "image": "photos/latt-som-en-platt.jpg",
     "title": "Lätt som en plätt",
     "artist": "Ragnhild Alexandersson",
     "year": null,
@@ -2007,8 +2007,8 @@
     "raw": "\"Lätt som en plätt\", av Ragnhild Alexandersson. Kasernplatsen."
   },
   {
-    "id": "s0224",
-    "image": "photos/s0224.jpg",
+    "id": "langa-benet-fore",
+    "image": "photos/langa-benet-fore.jpg",
     "title": "Långa benet före",
     "artist": "Ragnhild Alexandersson",
     "year": null,
@@ -2016,8 +2016,8 @@
     "raw": "\"Långa benet före\", av Ragnhild Alexandersson. Kyrkbytorget."
   },
   {
-    "id": "s0225",
-    "image": "photos/s0225.jpg",
+    "id": "lejonbrunnen",
+    "image": "photos/lejonbrunnen.jpg",
     "title": "Lejonbrunnen",
     "artist": null,
     "year": "1925",
@@ -2025,8 +2025,8 @@
     "raw": "\"Lejonbrunnen\",okänd konstnär. 1925-1930.Spelmansplatsen.     Kålltorp."
   },
   {
-    "id": "s0226",
-    "image": "photos/s0226.jpg",
+    "id": "lejonet-och-tvillingarna",
+    "image": "photos/lejonet-och-tvillingarna.jpg",
     "title": "Lejonet och tvillingarna",
     "artist": "Inga-Louise Lindgren",
     "year": "1994",
@@ -2034,8 +2034,8 @@
     "raw": "\"Lejonet och tvillingarna\", av Inga-Louise Lindgren, 1994. Radiotorget, V Frölunda. 1."
   },
   {
-    "id": "s0227",
-    "image": "photos/s0227.jpg",
+    "id": "lekande-barn",
+    "image": "photos/lekande-barn.jpg",
     "title": "Lekande barn",
     "artist": "Åke Thornblad",
     "year": null,
@@ -2043,8 +2043,8 @@
     "raw": "\"Lekande barn\", av Åke Thornblad. Barytongatan 9, Kaverös. V. Frölunda."
   },
   {
-    "id": "s0228",
-    "image": "photos/s0228.jpg",
+    "id": "lekande-bjornar",
+    "image": "photos/lekande-bjornar.jpg",
     "title": "Lekande björnar",
     "artist": "Arvid Knöppel",
     "year": "1961",
@@ -2052,8 +2052,8 @@
     "raw": "\"Lekande björnar\", av Arvid Knöppel, 1961. Århusgatan 2, Bräcke."
   },
   {
-    "id": "s0229",
-    "image": "photos/s0229.jpg",
+    "id": "levande-legend-1",
+    "image": "photos/levande-legend-1.jpg",
     "title": "Levande legend",
     "artist": "Catrin Andersson",
     "year": "2022",
@@ -2061,8 +2061,8 @@
     "raw": "\"Levande legend\", av Catrin Andersson, 2022. Kustgatan 3. Majorna."
   },
   {
-    "id": "s0230",
-    "image": "photos/s0230.jpg",
+    "id": "levande-legend-catrin-andersson-kustgatan",
+    "image": "photos/levande-legend-catrin-andersson-kustgatan.jpg",
     "title": "Levande legend",
     "artist": "Catrin Andersson",
     "year": "2022",
@@ -2070,8 +2070,8 @@
     "raw": "\"Levande legend\", av Catrin Andersson, 2022. Kustgatan 3."
   },
   {
-    "id": "s0231",
-    "image": "photos/s0231.jpg",
+    "id": "levande-legend-2",
+    "image": "photos/levande-legend-2.jpg",
     "title": "Levande legend",
     "artist": "Catrin Andersson",
     "year": "2022",
@@ -2079,8 +2079,8 @@
     "raw": "\"Levande legend\", av Catrin Andersson, 2022. Kustgatan 3.Majorna."
   },
   {
-    "id": "s0232",
-    "image": "photos/s0232.jpg",
+    "id": "liggande-hunden",
+    "image": "photos/liggande-hunden.jpg",
     "title": "Liggande hunden",
     "artist": "Lennart Sundqvist",
     "year": "1994",
@@ -2088,8 +2088,8 @@
     "raw": "\"Liggande hunden\", av Lennart Sundqvist, 1994. Adventsparken, Kortedala."
   },
   {
-    "id": "s0233",
-    "image": "photos/s0233.jpg",
+    "id": "liten-flicka",
+    "image": "photos/liten-flicka.jpg",
     "title": "Liten flicka",
     "artist": null,
     "year": null,
@@ -2097,8 +2097,8 @@
     "raw": "\"Liten flicka\", konstnär okänd. Helleforsgatan 5, Torpa. Bostadsbolaget."
   },
   {
-    "id": "s0234",
-    "image": "photos/s0234.jpg",
+    "id": "livets-trad",
+    "image": "photos/livets-trad.jpg",
     "title": "Livets träd",
     "artist": "Pål Svensson",
     "year": "1988",
@@ -2106,8 +2106,8 @@
     "raw": "\"Livets träd\", av Pål Svensson, 1988. Husargatan 39, Haga."
   },
   {
-    "id": "s0235",
-    "image": "photos/s0235.jpg",
+    "id": "livshjulet-moten-i-ogonhojd",
+    "image": "photos/livshjulet-moten-i-ogonhojd.jpg",
     "title": "Livshjulet, möten i ögonhöjd",
     "artist": "Ann Carlsson Korneev",
     "year": "2014",
@@ -2115,8 +2115,8 @@
     "raw": "\"Livshjulet, möten i ögonhöjd\", av Ann Carlsson Korneev, 2014. Brunnsparken."
   },
   {
-    "id": "s0236",
-    "image": "photos/s0236.jpg",
+    "id": "ljusbage",
+    "image": "photos/ljusbage.jpg",
     "title": "Ljusbåge",
     "artist": "Erik Åkerlund",
     "year": "1996",
@@ -2124,8 +2124,8 @@
     "raw": "\"Ljusbåge\", 1996, av Erik Åkerlund. Botaniska Trädgården."
   },
   {
-    "id": "s0237",
-    "image": "photos/s0237.jpg",
+    "id": "lodjur",
+    "image": "photos/lodjur.jpg",
     "title": "Lodjur",
     "artist": "Arvid Knöppel",
     "year": null,
@@ -2133,8 +2133,8 @@
     "raw": "\"Lodjur\", av Arvid Knöppel. Liseberg."
   },
   {
-    "id": "s0238",
-    "image": "photos/s0238.jpg",
+    "id": "mtrpls-xv",
+    "image": "photos/mtrpls-xv.jpg",
     "title": "MTRPLS XV",
     "artist": "Roland Borén",
     "year": null,
@@ -2142,8 +2142,8 @@
     "raw": "\"MTRPLS XV\", av Roland Borén. Konstepidemin."
   },
   {
-    "id": "s0239",
-    "image": "photos/s0239.jpg",
+    "id": "malva",
+    "image": "photos/malva.jpg",
     "title": "Malva",
     "artist": "Nils Johansson",
     "year": "1978",
@@ -2151,8 +2151,8 @@
     "raw": "\"Malva\", av Nils Johansson, 1978. Nilssons Berg 13, Annedal."
   },
   {
-    "id": "s0240",
-    "image": "photos/s0240.jpg",
+    "id": "mandala",
+    "image": "photos/mandala.jpg",
     "title": "Mandala",
     "artist": "Takashi Naraha",
     "year": "1992",
@@ -2160,8 +2160,8 @@
     "raw": "\"Mandala\" av Takashi Naraha, 1992. Stora Nygatan 7."
   },
   {
-    "id": "s0241",
-    "image": "photos/s0241.jpg",
+    "id": "mannen-och-tradet",
+    "image": "photos/mannen-och-tradet.jpg",
     "title": "Mannen och trädet",
     "artist": "Britt-Marie Jern",
     "year": "1991",
@@ -2169,8 +2169,8 @@
     "raw": "\"Mannen och trädet\", av Britt-Marie Jern, 1991. Viloplatsen, Strömmensberg."
   },
   {
-    "id": "s0242",
-    "image": "photos/s0242.jpg",
+    "id": "marit",
+    "image": "photos/marit.jpg",
     "title": "Marit",
     "artist": "Anne-Karin Furunes",
     "year": "2002",
@@ -2178,8 +2178,8 @@
     "raw": "\"Marit\", av Anne-Karin Furunes, 2002.Bild på perforerad aluminium vid Jazzklubben Nerfertiti. Lärovägsgatan 1."
   },
   {
-    "id": "s0243",
-    "image": "photos/s0243.jpg",
+    "id": "maskinernas-bautasten",
+    "image": "photos/maskinernas-bautasten.jpg",
     "title": "Maskinernas Bautasten",
     "artist": "stenhuggaren Christer Olsson",
     "year": null,
@@ -2187,8 +2187,8 @@
     "raw": "\"Maskinernas Bautasten\", en hyllning till stenålderns kulturbärare av stenhuggaren Christer Olsson. Placerad vid Institutionen för Industri- och Materialvetenskap. Hörsalsvägen 5, Chalmers."
   },
   {
-    "id": "s0244",
-    "image": "photos/s0244.jpg",
+    "id": "master",
+    "image": "photos/master.jpg",
     "title": "Master",
     "artist": "Erling Torkelsen",
     "year": "1971",
@@ -2196,8 +2196,8 @@
     "raw": "\"Master\", av Erling Torkelsen, 1971. Masthuggstorget."
   },
   {
-    "id": "s0245",
-    "image": "photos/s0245.jpg",
+    "id": "mattan",
+    "image": "photos/mattan.jpg",
     "title": "Mattan",
     "artist": "Ralf Lundquist",
     "year": "1968",
@@ -2205,8 +2205,8 @@
     "raw": "\"Mattan\", av Ralf Lundquist, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0246",
-    "image": "photos/s0246.jpg",
+    "id": "manskaran",
+    "image": "photos/manskaran.jpg",
     "title": "Månskäran",
     "artist": "Eino Hanski",
     "year": "1999",
@@ -2214,8 +2214,8 @@
     "raw": "\"Månskäran\" av Eino Hanski, 1999. Johan Eillins Gata 3, Göteborg Energi."
   },
   {
-    "id": "s0247",
-    "image": "photos/s0247.jpg",
+    "id": "marden",
+    "image": "photos/marden.jpg",
     "title": "Mården",
     "artist": "Per Agelii",
     "year": "1998",
@@ -2223,8 +2223,8 @@
     "raw": "\"Mården\", av Per Agelii, 1998. Grevegårdsvägen 40-60, Tynnered."
   },
   {
-    "id": "s0248",
-    "image": "photos/s0248.jpg",
+    "id": "meaning-well-by-doing-harm",
+    "image": "photos/meaning-well-by-doing-harm.jpg",
     "title": "Meaning Well By Doing Harm",
     "artist": "Fanny Zu Knyphausen och Goran Hassanpor",
     "year": "2019",
@@ -2232,8 +2232,8 @@
     "raw": "\"Meaning Well By Doing Harm\", av Fanny Zu Knyphausen och Goran Hassanpor. Ett språkträd över alla indoeuropeiska språk.2019. Julianska Gatan 16, Kortedala."
   },
   {
-    "id": "s0249",
-    "image": "photos/s0249.jpg",
+    "id": "medmansklighet",
+    "image": "photos/medmansklighet.jpg",
     "title": "Medmänsklighet",
     "artist": "Eino Hanski",
     "year": null,
@@ -2241,8 +2241,8 @@
     "raw": "\"Medmänsklighet\", av Eino Hanski, Utvecklingsgatan 4. Lindholmen."
   },
   {
-    "id": "s0250",
-    "image": "photos/s0250.jpg",
+    "id": "megalitiskt-monument",
+    "image": "photos/megalitiskt-monument.jpg",
     "title": "Megalitiskt monument",
     "artist": "Bård Breivik",
     "year": "1995",
@@ -2250,8 +2250,8 @@
     "raw": "\"Megalitiskt monument\" av Bård Breivik. 1995. Eriksberg."
   },
   {
-    "id": "s0251",
-    "image": "photos/s0251.jpg",
+    "id": "megaplan-vii",
+    "image": "photos/megaplan-vii.jpg",
     "title": "Megaplan VII",
     "artist": "Roland Borén",
     "year": null,
@@ -2259,8 +2259,8 @@
     "raw": "\"Megaplan VII\", av Roland Borén. Konstepidemin."
   },
   {
-    "id": "s0252",
-    "image": "photos/s0252.jpg",
+    "id": "mens-sana-in-corporo-sano",
+    "image": "photos/mens-sana-in-corporo-sano.jpg",
     "title": "Mens Sana in corporo sano",
     "artist": null,
     "year": null,
@@ -2268,8 +2268,8 @@
     "raw": "\"Mens Sana in corporo sano\" (En sund själ i en sund kropp). Okänd konstnär. Lars Israel Wahlmans väg, Slottssskogsvallen."
   },
   {
-    "id": "s0253",
-    "image": "photos/s0253.jpg",
+    "id": "mimi",
+    "image": "photos/mimi.jpg",
     "title": "Mimi",
     "artist": "Peter Linde",
     "year": "1998",
@@ -2277,8 +2277,8 @@
     "raw": "\"Mimi\", av Peter Linde, 1998. Inägogatan 25, Kyrkbyn."
   },
   {
-    "id": "s0254",
-    "image": "photos/s0254.jpg",
+    "id": "mitt-hjartas-tupp",
+    "image": "photos/mitt-hjartas-tupp.jpg",
     "title": "Mitt hjärtas tupp",
     "artist": "Margareta Ryndel",
     "year": "1989",
@@ -2286,8 +2286,8 @@
     "raw": "\"Mitt hjärtas tupp\", av Margareta Ryndel, 1989. Landsvägsgatan 19, Haga."
   },
   {
-    "id": "s0255",
-    "image": "photos/s0255.jpg",
+    "id": "monolit",
+    "image": "photos/monolit.jpg",
     "title": "Monolit",
     "artist": "fyra stenar",
     "year": "1989",
@@ -2295,8 +2295,8 @@
     "raw": "\"Monolit\" av fyra stenar, av Lars Hansson, 1989. Trädgårdsföreningen"
   },
   {
-    "id": "s0256",
-    "image": "photos/s0256.jpg",
+    "id": "more-loved-than-known",
+    "image": "photos/more-loved-than-known.jpg",
     "title": "More loved than known",
     "artist": "Michael Kenny",
     "year": "1998",
@@ -2304,8 +2304,8 @@
     "raw": "\"More loved than known\", av Michael Kenny. 1998. Kungsparken."
   },
   {
-    "id": "s0257",
-    "image": "photos/s0257.jpg",
+    "id": "mosaik-hans-ekdahl-barken-beatrices-gata",
+    "image": "photos/mosaik-hans-ekdahl-barken-beatrices-gata.jpg",
     "title": "Mosaik",
     "artist": "Hans Ekdahl",
     "year": "2005",
@@ -2313,8 +2313,8 @@
     "raw": "\"Mosaik\", av Hans Ekdahl, 2005. Barken Beatrices gata, Sannegården."
   },
   {
-    "id": "s0258",
-    "image": "photos/s0258.jpg",
+    "id": "mosaik-hans-ekdahl-barken-beatrices-gata-vastra",
+    "image": "photos/mosaik-hans-ekdahl-barken-beatrices-gata-vastra.jpg",
     "title": "Mosaik",
     "artist": "Hans Ekdahl",
     "year": null,
@@ -2322,8 +2322,8 @@
     "raw": "\"Mosaik\", av Hans Ekdahl. Barken Beatrices gata 40. Västra Sannegårdshamnen."
   },
   {
-    "id": "s0259",
-    "image": "photos/s0259.jpg",
+    "id": "mosaik-ragnar-schmid",
+    "image": "photos/mosaik-ragnar-schmid.jpg",
     "title": "Mosaik",
     "artist": "Ragnar Schmid",
     "year": null,
@@ -2331,8 +2331,8 @@
     "raw": "\"Mosaik\", av Ragnar Schmid. Äldreboende. Dr.Allards Gata 51-19. Guldheden."
   },
   {
-    "id": "s0260",
-    "image": "photos/s0260.jpg",
+    "id": "mosaikpelare",
+    "image": "photos/mosaikpelare.jpg",
     "title": "Mosaikpelare",
     "artist": "David Nash",
     "year": "2017",
@@ -2340,8 +2340,8 @@
     "raw": "\"Mosaikpelare\", av David Nash, 2017. Linjespringarens Väg 17, Angered. "
   },
   {
-    "id": "s0261",
-    "image": "photos/s0261.jpg",
+    "id": "morker-vax-morgondag-forintelsen",
+    "image": "photos/morker-vax-morgondag-forintelsen.jpg",
     "title": "Mörker, väx morgondag",
     "artist": "förintelsen",
     "year": "2009",
@@ -2349,8 +2349,8 @@
     "raw": "\"Mörker, väx morgondag\", minnesplats av förintelsen. Kent Karlsson, 2009. Bastionplatsen. "
   },
   {
-    "id": "s0262",
-    "image": "photos/s0262.jpg",
+    "id": "morker-vax-morgondag-kent-karlsson",
+    "image": "photos/morker-vax-morgondag-kent-karlsson.jpg",
     "title": "Mörker, väx morgondag",
     "artist": "Kent Karlsson",
     "year": "2009",
@@ -2358,8 +2358,8 @@
     "raw": "\"Mörker, väx morgondag\",av Kent Karlsson, 2009. Minnesplats av förintelsen,Bastionsplatsen."
   },
   {
-    "id": "s0263",
-    "image": "photos/s0263.jpg",
+    "id": "mote-han-gothlin",
+    "image": "photos/mote-han-gothlin.jpg",
     "title": "Möte",
     "artist": "Han< Gothlin",
     "year": "2013",
@@ -2367,8 +2367,8 @@
     "raw": "\"Möte\", av Han< Gothlin, 2013. Länkharvsgatan 120, Angered. "
   },
   {
-    "id": "s0264",
-    "image": "photos/s0264.jpg",
+    "id": "mote-inga-louise-lindgren",
+    "image": "photos/mote-inga-louise-lindgren.jpg",
     "title": "Möte",
     "artist": "Inga-Louise Lindgren",
     "year": "1985",
@@ -2376,8 +2376,8 @@
     "raw": "\"Möte\", av Inga-Louise Lindgren, 1985. Kaserntorget."
   },
   {
-    "id": "s0265",
-    "image": "photos/s0265.jpg",
+    "id": "mote-jill-lindstrom",
+    "image": "photos/mote-jill-lindstrom.jpg",
     "title": "Möte",
     "artist": "Jill Lindström",
     "year": "1994",
@@ -2385,8 +2385,8 @@
     "raw": "\"Möte\", av Jill Lindström, 1994.Stabbetorget, Östra Göteborg."
   },
   {
-    "id": "s0266",
-    "image": "photos/s0266.jpg",
+    "id": "motesplats",
+    "image": "photos/motesplats.jpg",
     "title": "Mötesplats",
     "artist": "Ernst Billgren",
     "year": "1996",
@@ -2394,8 +2394,8 @@
     "raw": "\"Mötesplats*, av Ernst Billgren, 1996. Sahlgrenska sjukhuset, Blå Stråket."
   },
   {
-    "id": "s0267",
-    "image": "photos/s0267.jpg",
+    "id": "mul",
+    "image": "photos/mul.jpg",
     "title": "Mul",
     "artist": "Per Agelii",
     "year": "1995",
@@ -2403,8 +2403,8 @@
     "raw": "\"Mul\",av Per Agelii, 1995. Slottsskogen, utsikt mot lekparken Plikta."
   },
   {
-    "id": "s0268",
-    "image": "photos/s0268.jpg",
+    "id": "muntergokar",
+    "image": "photos/muntergokar.jpg",
     "title": "Muntergökar",
     "artist": "David Wretling",
     "year": "1952",
@@ -2412,8 +2412,8 @@
     "raw": "\"Muntergökar\", av David Wretling, 1952. Liseberg."
   },
   {
-    "id": "s0269",
-    "image": "photos/s0269.jpg",
+    "id": "murarens-hamnd",
+    "image": "photos/murarens-hamnd.jpg",
     "title": "Murarens hämnd",
     "artist": "tyrolaren Folie",
     "year": "1800",
@@ -2421,8 +2421,8 @@
     "raw": "\"Murarens hämnd\", av tyrolaren Folie, mitten 1800-talet. Kungstorget 5. Konstapeln satte muraren i arrest, muraren hämnades med ett leende självporträtt medan polisen beskrivs som barsk och osympatisk."
   },
   {
-    "id": "s0270",
-    "image": "photos/s0270.jpg",
+    "id": "musik-och-dans",
+    "image": "photos/musik-och-dans.jpg",
     "title": "Musik och dans",
     "artist": "Erling Torkelsen",
     "year": "1985",
@@ -2430,8 +2430,8 @@
     "raw": "\"Musik och dans\", av Erling Torkelsen, 1985. Landalaberget 38."
   },
   {
-    "id": "s0271",
-    "image": "photos/s0271.jpg",
+    "id": "musslan",
+    "image": "photos/musslan.jpg",
     "title": "Musslan",
     "artist": "Hildur Haggård",
     "year": "1942",
@@ -2439,8 +2439,8 @@
     "raw": "\"Musslan\", av Hildur Haggård, 1942. Transatlantics gård, Packhusplatsen 3."
   },
   {
-    "id": "s0272",
-    "image": "photos/s0272.jpg",
+    "id": "mut",
+    "image": "photos/mut.jpg",
     "title": "Mut",
     "artist": "Roland Andersson",
     "year": "1996",
@@ -2448,8 +2448,8 @@
     "raw": "\"Mut\" (mot), av Roland Andersson, 1996. Burgårdens Utbildningscentrum."
   },
   {
-    "id": "s0273",
-    "image": "photos/s0273.jpg",
+    "id": "mycelia-sklerotia",
+    "image": "photos/mycelia-sklerotia.jpg",
     "title": "Mycelia Sklerotia",
     "artist": "Åsa Cederqvist",
     "year": "2024",
@@ -2457,8 +2457,8 @@
     "raw": "\"Mycelia Sklerotia\", av Åsa Cederqvist, 2024. Marketenterivägen 1, Kvibergs Park."
   },
   {
-    "id": "s0274",
-    "image": "photos/s0274.jpg",
+    "id": "myran",
+    "image": "photos/myran.jpg",
     "title": "Myran",
     "artist": "Åke Jönsson",
     "year": "1976",
@@ -2466,8 +2466,8 @@
     "raw": "\"Myran\", av Åke Jönsson, 1976. Tuve Torg, Hisingen"
   },
   {
-    "id": "s0275",
-    "image": "photos/s0275.jpg",
+    "id": "najad",
+    "image": "photos/najad.jpg",
     "title": "Najad",
     "artist": "Carl Milles",
     "year": "1916",
@@ -2475,8 +2475,8 @@
     "raw": "\"Najad\", av Carl Milles, 1916. Botaniska Trädgården."
   },
   {
-    "id": "s0276",
-    "image": "photos/s0276.jpg",
+    "id": "nallebjorn",
+    "image": "photos/nallebjorn.jpg",
     "title": "Nallebjörn",
     "artist": "Pecka Söderberg",
     "year": "1998",
@@ -2484,8 +2484,8 @@
     "raw": "\"Nallebjörn\", av Pecka Söderberg, 1998. Allhelgonagatan 9, Kortedala."
   },
   {
-    "id": "s0277",
-    "image": "photos/s0277.jpg",
+    "id": "natur-och-kultur",
+    "image": "photos/natur-och-kultur.jpg",
     "title": "Natur och Kultur",
     "artist": "Sara Nilsson",
     "year": "2018",
@@ -2493,8 +2493,8 @@
     "raw": "\"Natur och Kultur\", av Sara Nilsson, 2018. Lorensbergsparken."
   },
   {
-    "id": "s0278",
-    "image": "photos/s0278.jpg",
+    "id": "navigator",
+    "image": "photos/navigator.jpg",
     "title": "Navigator",
     "artist": "Fredrik Strid",
     "year": null,
@@ -2502,8 +2502,8 @@
     "raw": "\"Navigator\", av Fredrik Strid. Stortoppsgatan 1, Majorna."
   },
   {
-    "id": "s0279",
-    "image": "photos/s0279.jpg",
+    "id": "nacken-spelar-upp",
+    "image": "photos/nacken-spelar-upp.jpg",
     "title": "Näcken spelar upp",
     "artist": "Claes Hake",
     "year": null,
@@ -2511,8 +2511,8 @@
     "raw": "\"Näcken spelar upp\" av Claes Hake. Traktören, Köpmansgatan 20."
   },
   {
-    "id": "s0280",
-    "image": "photos/s0280.jpg",
+    "id": "nacken",
+    "image": "photos/nacken.jpg",
     "title": "Näcken",
     "artist": "Åke Pallarp",
     "year": "1992",
@@ -2520,8 +2520,8 @@
     "raw": "\"Näcken\", av Åke Pallarp, 1992. Handelshögskolan."
   },
   {
-    "id": "s0281",
-    "image": "photos/s0281.jpg",
+    "id": "nar-vanskapsbanden-knytes",
+    "image": "photos/nar-vanskapsbanden-knytes.jpg",
     "title": "När vänskapsbanden knytes",
     "artist": "Wäino Aaltonen",
     "year": "1955",
@@ -2529,8 +2529,8 @@
     "raw": "\"När vänskapsbanden knytes\", av Wäino Aaltonen, 1955. Näckrosdammen."
   },
   {
-    "id": "s0282",
-    "image": "photos/s0282.jpg",
+    "id": "natverk",
+    "image": "photos/natverk.jpg",
     "title": "Nätverk",
     "artist": "Pål Svensson",
     "year": "1996",
@@ -2538,8 +2538,8 @@
     "raw": "\"Nätverk\", i brons och rostfritt stål. Av  Pål Svensson, 1996. Entrén till Konstmuseet."
   },
   {
-    "id": "s0283",
-    "image": "photos/s0283.jpg",
+    "id": "negativa-och-positiva-former",
+    "image": "photos/negativa-och-positiva-former.jpg",
     "title": "Negativa och positiva former",
     "artist": "Bertil Malmstedt",
     "year": "1971",
@@ -2547,8 +2547,8 @@
     "raw": "\"Negativa och positiva former\", av Bertil Malmstedt, 1971. Aspgården, Gårdsten. "
   },
   {
-    "id": "s0284",
-    "image": "photos/s0284.jpg",
+    "id": "new-swedes",
+    "image": "photos/new-swedes.jpg",
     "title": "New Swedes",
     "artist": "Kristina Muntzing",
     "year": "2015",
@@ -2556,8 +2556,8 @@
     "raw": "\"New Swedes\", av Kristina Muntzing, 2015. Forskningsgången 6, Lindholmen"
   },
   {
-    "id": "s0285",
-    "image": "photos/s0285.jpg",
+    "id": "nikes-goteborg",
+    "image": "photos/nikes-goteborg.jpg",
     "title": "Nikes Göteborg",
     "artist": "Emma Ströde",
     "year": "2015",
@@ -2565,8 +2565,8 @@
     "raw": "\"Nikes Göteborg\", av Emma Ströde, 2015. Kungsportsplatsen."
   },
   {
-    "id": "s0286",
-    "image": "photos/s0286.jpg",
+    "id": "non-violence",
+    "image": "photos/non-violence.jpg",
     "title": "Non Violence",
     "artist": "Carl Fredrik Reuterswärd",
     "year": null,
@@ -2574,8 +2574,8 @@
     "raw": "\"Non Violence\", av Carl Fredrik Reuterswärd. Avenyn, Hotell Park."
   },
   {
-    "id": "s0287",
-    "image": "photos/s0287.jpg",
+    "id": "nu-gar-vi",
+    "image": "photos/nu-gar-vi.jpg",
     "title": "Nu går vi!",
     "artist": "Claes Hake",
     "year": null,
@@ -2583,8 +2583,8 @@
     "raw": "\"Nu går vi!\", av Claes Hake. Traktören, Köpmansgatan 20."
   },
   {
-    "id": "s0288",
-    "image": "photos/s0288.jpg",
+    "id": "one-rising-tide-falling-star",
+    "image": "photos/one-rising-tide-falling-star.jpg",
     "title": "ONE (rising tide falling star)",
     "artist": "Ohlsson:Dit-Cillinn",
     "year": "2022",
@@ -2592,8 +2592,8 @@
     "raw": "\"ONE (rising tide falling star)\", av Ohlsson:Dit-Cillinn, 2022. Sjöfartsmuseet."
   },
   {
-    "id": "s0289",
-    "image": "photos/s0289.jpg",
+    "id": "obelisk",
+    "image": "photos/obelisk.jpg",
     "title": "Obelisk",
     "artist": "Jöran Sandeberg",
     "year": "2001",
@@ -2601,8 +2601,8 @@
     "raw": "\"Obelisk\", av Jöran Sandeberg, 2001.  Eriksbo Västergärde 34."
   },
   {
-    "id": "s0290",
-    "image": "photos/s0290.jpg",
+    "id": "oraklet",
+    "image": "photos/oraklet.jpg",
     "title": "Oraklet",
     "artist": "Tilda Lovell",
     "year": "2015",
@@ -2610,8 +2610,8 @@
     "raw": "\"Oraklet\", av Tilda Lovell, 2015. Domkyrkan."
   },
   {
-    "id": "s0291",
-    "image": "photos/s0291.jpg",
+    "id": "oradd-resa-1",
+    "image": "photos/oradd-resa-1.jpg",
     "title": "Orädd resa",
     "artist": "Vanna Bowles",
     "year": "2021",
@@ -2619,8 +2619,8 @@
     "raw": "\"Orädd resa\", av Vanna Bowles, 2021. Lindholmshamnen 19."
   },
   {
-    "id": "s0292",
-    "image": "photos/s0292.jpg",
+    "id": "oradd-resa-2",
+    "image": "photos/oradd-resa-2.jpg",
     "title": "Orädd resa",
     "artist": "Vanna Bowles",
     "year": "2021",
@@ -2628,8 +2628,8 @@
     "raw": "\"Orädd resa\", av Vanna Bowles, 2021. Lindholmshamnen 8."
   },
   {
-    "id": "s0293",
-    "image": "photos/s0293.jpg",
+    "id": "oradd-resa-vanna-bowles-lindholmshamnen-lindholmen",
+    "image": "photos/oradd-resa-vanna-bowles-lindholmshamnen-lindholmen.jpg",
     "title": "Orädd resa",
     "artist": "Vanna Bowles",
     "year": "2021",
@@ -2637,8 +2637,8 @@
     "raw": "\"Orädd resa, av Vanna Bowles, 2021. Lindholmshamnen 19. Lindholmen."
   },
   {
-    "id": "s0294",
-    "image": "photos/s0294.jpg",
+    "id": "orden-blev-ett-segel",
+    "image": "photos/orden-blev-ett-segel.jpg",
     "title": "Orden blev ett segel",
     "artist": "Patrik Bengtsson",
     "year": "2023",
@@ -2646,8 +2646,8 @@
     "raw": "\"Orden blev ett segel\", av Patrik Bengtsson, 2023. Rävstensvägen, Donsö."
   },
   {
-    "id": "s0295",
-    "image": "photos/s0295.jpg",
+    "id": "organisk-konst",
+    "image": "photos/organisk-konst.jpg",
     "title": "Organisk konst",
     "artist": null,
     "year": null,
@@ -2655,8 +2655,8 @@
     "raw": "\"Organisk konst\". Trädgårdsföreningen."
   },
   {
-    "id": "s0296",
-    "image": "photos/s0296.jpg",
+    "id": "oppen-famn",
+    "image": "photos/oppen-famn.jpg",
     "title": "Öppen famn",
     "artist": "Roland Andersson",
     "year": "1984",
@@ -2664,8 +2664,8 @@
     "raw": "\"Öppen famn\", av Roland Andersson, 1984. Skånegatan 23."
   },
   {
-    "id": "s0297",
-    "image": "photos/s0297.jpg",
+    "id": "pan",
+    "image": "photos/pan.jpg",
     "title": "Pan",
     "artist": "Dieter Matzner",
     "year": null,
@@ -2673,8 +2673,8 @@
     "raw": "\"Pan\", av Dieter Matzner. \"Det organiska växandet och det icke-organiska\". Trädgårdsföreningen."
   },
   {
-    "id": "s0298",
-    "image": "photos/s0298.jpg",
+    "id": "pantanal",
+    "image": "photos/pantanal.jpg",
     "title": "Pantanal",
     "artist": "brasilianska konstnären Rafael Alencar",
     "year": null,
@@ -2682,8 +2682,8 @@
     "raw": "\"Pantanal\"(våtmarksområde), av brasilianska konstnären Rafael Alencar. Nya Rosenlundsverket. Stora Badhusgatan."
   },
   {
-    "id": "s0299",
-    "image": "photos/s0299.jpg",
+    "id": "pappersduva",
+    "image": "photos/pappersduva.jpg",
     "title": "Pappersduva",
     "artist": "Olle Langert",
     "year": "1971",
@@ -2691,8 +2691,8 @@
     "raw": "\"Pappersduva\", av Olle Langert, 1971. Syrengården 49, Gårdsten. "
   },
   {
-    "id": "s0300",
-    "image": "photos/s0300.jpg",
+    "id": "par-pa-styltor",
+    "image": "photos/par-pa-styltor.jpg",
     "title": "Par på styltor",
     "artist": "Stephen Balkenhol",
     "year": "2004",
@@ -2700,8 +2700,8 @@
     "raw": "\"Par på styltor\", av Stephen Balkenhol, 2004, Chalmers"
   },
   {
-    "id": "s0301",
-    "image": "photos/s0301.jpg",
+    "id": "parkskulptur",
+    "image": "photos/parkskulptur.jpg",
     "title": "Parkskulptur",
     "artist": "Christian Berg",
     "year": "1965",
@@ -2709,8 +2709,8 @@
     "raw": "\"Parkskulptur\", av Christian Berg, 1965. Sahlgrenska, Odontologen, Medicinareberget."
   },
   {
-    "id": "s0302",
-    "image": "photos/s0302.jpg",
+    "id": "pelare",
+    "image": "photos/pelare.jpg",
     "title": "Pelare",
     "artist": "Lars Hansson",
     "year": "2020",
@@ -2718,8 +2718,8 @@
     "raw": "\"Pelare\", av Lars Hansson, 2020. Holländareplatsen, Gamlestaden."
   },
   {
-    "id": "s0303",
-    "image": "photos/s0303.jpg",
+    "id": "pergola-6",
+    "image": "photos/pergola-6.jpg",
     "title": "Pergola 6",
     "artist": "Bror Persson",
     "year": "1968",
@@ -2727,8 +2727,8 @@
     "raw": "\"Pergola 6\", av Bror Persson, 1968. Skolspåret 35, Angered.."
   },
   {
-    "id": "s0304",
-    "image": "photos/s0304.jpg",
+    "id": "peter-wielselgren",
+    "image": "photos/peter-wielselgren.jpg",
     "title": "Peter Wielselgren",
     "artist": "Bror Cronander",
     "year": "1910",
@@ -2736,8 +2736,8 @@
     "raw": "\"Peter Wielselgren\", av Bror Cronander, 1910. Domkyrkoplan."
   },
   {
-    "id": "s0305",
-    "image": "photos/s0305.jpg",
+    "id": "picnic",
+    "image": "photos/picnic.jpg",
     "title": "PicNic",
     "artist": "Barbara Häggdahl",
     "year": null,
@@ -2745,8 +2745,8 @@
     "raw": "\"PicNic\", av Barbara Häggdahl. Tunnlandsgatan 5 Kaverös. V.Frölunda."
   },
   {
-    "id": "s0306",
-    "image": "photos/s0306.jpg",
+    "id": "plante-noir",
+    "image": "photos/plante-noir.jpg",
     "title": "Plante Noir",
     "artist": "Gun Gordillo",
     "year": "1993",
@@ -2754,8 +2754,8 @@
     "raw": "\"Plante Noir\" (svart växt), av Gun Gordillo, 1993. Valand, Kristinelundsgatan."
   },
   {
-    "id": "s0307",
-    "image": "photos/s0307.jpg",
+    "id": "pojken-och-fageln",
+    "image": "photos/pojken-och-fageln.jpg",
     "title": "Pojken och fågeln",
     "artist": "Annika Rydberg",
     "year": "1993",
@@ -2763,8 +2763,8 @@
     "raw": "\"Pojken och fågeln\", av Annika Rydberg, 1993. Dunfins Gata 22, Selma Lagerlöfs Torg, Hisings Backa."
   },
   {
-    "id": "s0308",
-    "image": "photos/s0308.jpg",
+    "id": "pojken-flickan-och-duvan",
+    "image": "photos/pojken-flickan-och-duvan.jpg",
     "title": "Pojken, flickan och duvan",
     "artist": "Keld Moseholm",
     "year": "1988",
@@ -2772,8 +2772,8 @@
     "raw": "\"Pojken, flickan och duvan\", av Keld Moseholm, 1988. Bankogatan 26-28, Högsbotorp."
   },
   {
-    "id": "s0309",
-    "image": "photos/s0309.jpg",
+    "id": "polaren",
+    "image": "photos/polaren.jpg",
     "title": "Polaren",
     "artist": "Charles Brånå",
     "year": "1980",
@@ -2781,8 +2781,8 @@
     "raw": "\"Polaren\", av Charles Brånå, 1980. Kunskapsgatan, Lindhomen."
   },
   {
-    "id": "s0310",
-    "image": "photos/s0310.jpg",
+    "id": "polis-med-hund",
+    "image": "photos/polis-med-hund.jpg",
     "title": "Polis med hund",
     "artist": null,
     "year": "1911",
@@ -2790,8 +2790,8 @@
     "raw": "\"Polis med hund\". 1911. Polishuset, Tredje Långgatan 18. Linnéstaden. Konstnär okänd."
   },
   {
-    "id": "s0311",
-    "image": "photos/s0311.jpg",
+    "id": "pomona",
+    "image": "photos/pomona.jpg",
     "title": "Pomona",
     "artist": "Håkan Bonds",
     "year": "1981",
@@ -2799,8 +2799,8 @@
     "raw": "\"Pomona\", av Håkan Bonds,1981. Insti-tutet för stress-medicin, Carl Skottbergs gata 22."
   },
   {
-    "id": "s0312",
-    "image": "photos/s0312.jpg",
+    "id": "portal",
+    "image": "photos/portal.jpg",
     "title": "Portal",
     "artist": "Kico Wigren",
     "year": "2022",
@@ -2808,8 +2808,8 @@
     "raw": "\"Portal\", av Kico Wigren, 2022.Kortedala Torg."
   },
   {
-    "id": "s0313",
-    "image": "photos/s0313.jpg",
+    "id": "poseidon",
+    "image": "photos/poseidon.jpg",
     "title": "Poseidon",
     "artist": "Carl Milles 1931",
     "year": "1931",
@@ -2817,8 +2817,8 @@
     "raw": "\"Poseidon\", av Carl Milles 1931. Götaplatsen."
   },
   {
-    "id": "s0314",
-    "image": "photos/s0314.jpg",
+    "id": "prometheus",
+    "image": "photos/prometheus.jpg",
     "title": "Prometheus",
     "artist": "Vassil Simmitchiev",
     "year": "1995",
@@ -2826,8 +2826,8 @@
     "raw": "\"Prometheus\", av Vassil Simmitchiev, 1995. Kungstorget."
   },
   {
-    "id": "s0315",
-    "image": "photos/s0315.jpg",
+    "id": "pruttkudden",
+    "image": "photos/pruttkudden.jpg",
     "title": "Pruttkudden",
     "artist": "Klas Barbrosson",
     "year": null,
@@ -2835,8 +2835,8 @@
     "raw": "\"Pruttkudden\", av Klas Barbrosson. Diagnosvägen 10, Östra Sjukhuset."
   },
   {
-    "id": "s0316",
-    "image": "photos/s0316.jpg",
+    "id": "purpursnacka",
+    "image": "photos/purpursnacka.jpg",
     "title": "Purpursnäcka",
     "artist": "Bigert & Bergström",
     "year": "2024",
@@ -2844,8 +2844,8 @@
     "raw": "\"Purpursnäcka\", av Bigert & Bergström, 2024, Sannegårdshamnen."
   },
   {
-    "id": "s0317",
-    "image": "photos/s0317.jpg",
+    "id": "raoul-wallenberg-1",
+    "image": "photos/raoul-wallenberg-1.jpg",
     "title": "Raoul Wallenberg",
     "artist": "Charlotte Gyllenhammar",
     "year": null,
@@ -2853,8 +2853,8 @@
     "raw": "\"Raoul Wallenberg\", av Charlotte Gyllenhammar. Haga kyrkoplan."
   },
   {
-    "id": "s0318",
-    "image": "photos/s0318.jpg",
+    "id": "raven",
+    "image": "photos/raven.jpg",
     "title": "Räven",
     "artist": "Per Agelii",
     "year": "1998",
@@ -2862,8 +2862,8 @@
     "raw": "\"Räven\", av Per Agelii, 1998. Grevegårdsvägen 40-60, Tynnered."
   },
   {
-    "id": "s0319",
-    "image": "photos/s0319.jpg",
+    "id": "rekognosoren",
+    "image": "photos/rekognosoren.jpg",
     "title": "Rekognosören",
     "artist": "Joakim Ojanen",
     "year": "2026",
@@ -2871,8 +2871,8 @@
     "raw": "\"Rekognosören\", av Joakim Ojanen, 2026. Placerad i Ekebäckshöjd, Högsbo."
   },
   {
-    "id": "s0320",
-    "image": "photos/s0320.jpg",
+    "id": "reliefer-i-trad",
+    "image": "photos/reliefer-i-trad.jpg",
     "title": "Reliefer i träd",
     "artist": "Malin Nilsson",
     "year": null,
@@ -2880,8 +2880,8 @@
     "raw": "\"Reliefer i träd\" av Malin Nilsson, Bengts Motorsågskonst. Grevegårdsvägen 216, Tynnered."
   },
   {
-    "id": "s0321",
-    "image": "photos/s0321.jpg",
+    "id": "resa-i-bokens-varld",
+    "image": "photos/resa-i-bokens-varld.jpg",
     "title": "Resa i bokens värld",
     "artist": "Åke Jönsson",
     "year": "1967",
@@ -2889,8 +2889,8 @@
     "raw": "\"Resa i bokens värld\", av Åke Jönsson, 1967. Granitskulptur vid Kulturhuset Kåken i Härlanda Park, Kålltorpsgatan 2."
   },
   {
-    "id": "s0322",
-    "image": "photos/s0322.jpg",
+    "id": "ringar",
+    "image": "photos/ringar.jpg",
     "title": "Ringar",
     "artist": "Ralph Lundqvist",
     "year": "1970",
@@ -2898,8 +2898,8 @@
     "raw": "\"Ringar\", av Ralph Lundqvist, 1970. Oxelgården 37, Gårdsten. "
   },
   {
-    "id": "s0323",
-    "image": "photos/s0323.jpg",
+    "id": "rullskridskoakare",
+    "image": "photos/rullskridskoakare.jpg",
     "title": "Rullskridskoåkare",
     "artist": "Peter Linde",
     "year": "2000",
@@ -2907,8 +2907,8 @@
     "raw": "\"Rullskridskoåkare\", av Peter Linde, 2000, Julaftonsgatan 2, Kortedala."
   },
   {
-    "id": "s0324",
-    "image": "photos/s0324.jpg",
+    "id": "ruska",
+    "image": "photos/ruska.jpg",
     "title": "Ruska",
     "artist": "Anders Kappel",
     "year": "2021",
@@ -2916,8 +2916,8 @@
     "raw": "\"Ruska\", av Anders Kappel,2021. Campus Linné, Seminariegatan 1, Annedal."
   },
   {
-    "id": "s0325",
-    "image": "photos/s0325.jpg",
+    "id": "ryggraden",
+    "image": "photos/ryggraden.jpg",
     "title": "Ryggraden",
     "artist": "Hilda Hellström",
     "year": "2019",
@@ -2925,8 +2925,8 @@
     "raw": "\"Ryggraden\", av Hilda Hellström, 2019. Kvibergsskolan."
   },
   {
-    "id": "s0326",
-    "image": "photos/s0326.jpg",
+    "id": "rymdconfetti",
+    "image": "photos/rymdconfetti.jpg",
     "title": "RymdConfetti",
     "artist": "Pia Hedström",
     "year": "2000",
@@ -2934,8 +2934,8 @@
     "raw": "\"RymdConfetti\", av Pia Hedström, 2000, Göteborg Energi."
   },
   {
-    "id": "s0327",
-    "image": "photos/s0327.jpg",
+    "id": "rymdballerina",
+    "image": "photos/rymdballerina.jpg",
     "title": "Rymdballerina",
     "artist": "Göran Hägg",
     "year": null,
@@ -2943,8 +2943,8 @@
     "raw": "\"Rymdballerina\", av Göran Hägg. Chalmers."
   },
   {
-    "id": "s0328",
-    "image": "photos/s0328.jpg",
+    "id": "rytmisk-lek",
+    "image": "photos/rytmisk-lek.jpg",
     "title": "Rytmisk lek",
     "artist": "Elma Oijens",
     "year": "1967",
@@ -2952,8 +2952,8 @@
     "raw": "\"Rytmisk lek\", av Elma Oijens, 1967. Fagottgatan 4, V. Frölunda."
   },
   {
-    "id": "s0329",
-    "image": "photos/s0329.jpg",
+    "id": "svea",
+    "image": "photos/svea.jpg",
     "title": "SVEA",
     "artist": "husets arklitekt Emil Melander 1889",
     "year": "1889",
@@ -2961,8 +2961,8 @@
     "raw": "\"SVEA\", takskulptur på Elite Plaza Hotel. Västra Hamngatan 3. Inköpt i Berlin av husets arklitekt Emil Melander 1889. "
   },
   {
-    "id": "s0330",
-    "image": "photos/s0330.jpg",
+    "id": "sagan-om-ringen",
+    "image": "photos/sagan-om-ringen.jpg",
     "title": "Sagan om ringen",
     "artist": "Pål Svensson",
     "year": "2007",
@@ -2970,8 +2970,8 @@
     "raw": "\"Sagan om ringen\", av Pål Svensson, 2007. Eriksberg."
   },
   {
-    "id": "s0331",
-    "image": "photos/s0331.jpg",
+    "id": "saningskvinnan",
+    "image": "photos/saningskvinnan.jpg",
     "title": "Såningskvinnan",
     "artist": "Per Hasselberg",
     "year": "1883",
@@ -2979,8 +2979,8 @@
     "raw": "\"Såningskvinnan\", (populärt kallad \"Johanna\") av Per Hasselberg, 1883. Brunns- parken."
   },
   {
-    "id": "s0332",
-    "image": "photos/s0332.jpg",
+    "id": "seglats",
+    "image": "photos/seglats.jpg",
     "title": "Seglats",
     "artist": "Elma Oijens",
     "year": "1973",
@@ -2988,8 +2988,8 @@
     "raw": "\"Seglats\", av Elma Oijens, 1973. Rosenlundsgatan 4."
   },
   {
-    "id": "s0333",
-    "image": "photos/s0333.jpg",
+    "id": "sekvens",
+    "image": "photos/sekvens.jpg",
     "title": "Sekvens",
     "artist": "Ingela Palmertz",
     "year": "1993",
@@ -2997,8 +2997,8 @@
     "raw": "\"Sekvens\", av Ingela Palmertz, 1993. Samhällsvetenskapliga fakulteten. Övre Husargatan 2 A."
   },
   {
-    "id": "s0334",
-    "image": "photos/s0334.jpg",
+    "id": "shirehast",
+    "image": "photos/shirehast.jpg",
     "title": "Shirehäst",
     "artist": "Britt-Marie Jern",
     "year": "1993",
@@ -3006,8 +3006,8 @@
     "raw": "\"Shirehäst\", av Britt-Marie Jern, 1993. Södra Fjädermolnsgatan 12, Biskopsgården."
   },
   {
-    "id": "s0335",
-    "image": "photos/s0335.jpg",
+    "id": "siluetter",
+    "image": "photos/siluetter.jpg",
     "title": "Siluetter",
     "artist": null,
     "year": null,
@@ -3015,8 +3015,8 @@
     "raw": "\"Siluetter\" i Burgårdsparken. Okänd konstnär. "
   },
   {
-    "id": "s0336",
-    "image": "photos/s0336.jpg",
+    "id": "silverbage",
+    "image": "photos/silverbage.jpg",
     "title": "Silverbåge",
     "artist": "Pål Svensson",
     "year": "2021",
@@ -3024,8 +3024,8 @@
     "raw": "\"Silverbåge, av Pål Svensson, 2021. Svenska Mässan."
   },
   {
-    "id": "s0337",
-    "image": "photos/s0337.jpg",
+    "id": "sittande-flicka-gerhard-henning",
+    "image": "photos/sittande-flicka-gerhard-henning.jpg",
     "title": "Sittande flicka",
     "artist": "Gerhard Henning",
     "year": "1940",
@@ -3033,8 +3033,8 @@
     "raw": "\"Sittande flicka\", av Gerhard Henning, 1940.Gamla Rådhusets innergård, Gustav Adolfs Torg."
   },
   {
-    "id": "s0338",
-    "image": "photos/s0338.jpg",
+    "id": "sittande-flicka-jan-steen",
+    "image": "photos/sittande-flicka-jan-steen.jpg",
     "title": "Sittande flicka",
     "artist": "Jan Steen",
     "year": "2016",
@@ -3042,8 +3042,8 @@
     "raw": "\"Sittande flicka\", av Jan Steen, 2016. Opalparken, Tynnered."
   },
   {
-    "id": "s0339",
-    "image": "photos/s0339.jpg",
+    "id": "sjomannen",
+    "image": "photos/sjomannen.jpg",
     "title": "Sjömannen",
     "artist": "Eino Hanski",
     "year": "1996",
@@ -3051,8 +3051,8 @@
     "raw": "\"Sjömannen\" av Eino Hanski. 1996. Gathenhielmska reservatet."
   },
   {
-    "id": "s0340",
-    "image": "photos/s0340.jpg",
+    "id": "sjosakerhet",
+    "image": "photos/sjosakerhet.jpg",
     "title": "Sjösäkerhet",
     "artist": "Lillemor Petersson",
     "year": "1992",
@@ -3060,8 +3060,8 @@
     "raw": "\"Sjösäkerhet\", staket av Lillemor Petersson, 1992. Otterhällegatan 3, Sjöräddningssällskapets hus."
   },
   {
-    "id": "s0341",
-    "image": "photos/s0341.jpg",
+    "id": "skargardsfiskare",
+    "image": "photos/skargardsfiskare.jpg",
     "title": "Skärgårdsfiskare",
     "artist": "Svenrobert Lundqvist",
     "year": null,
@@ -3069,8 +3069,8 @@
     "raw": "\"Skärgårdsfiskare\", av Svenrobert Lundqvist. Fisketorget, Pustervik."
   },
   {
-    "id": "s0342",
-    "image": "photos/s0342.jpg",
+    "id": "skeppet",
+    "image": "photos/skeppet.jpg",
     "title": "Skeppet",
     "artist": "Bengt Lundin",
     "year": "1971",
@@ -3078,8 +3078,8 @@
     "raw": "\"Skeppet\", av Bengt Lundin, 1971. Tredje Långgatan 35."
   },
   {
-    "id": "s0343",
-    "image": "photos/s0343.jpg",
+    "id": "skogen-och-havet",
+    "image": "photos/skogen-och-havet.jpg",
     "title": "Skogen och havet",
     "artist": "Emma Ströde",
     "year": "2017",
@@ -3087,8 +3087,8 @@
     "raw": "\"Skogen och havet\", av Emma Ströde, 2017. Petter-Jonas Gränd 1, Nya Hovås."
   },
   {
-    "id": "s0344",
-    "image": "photos/s0344.jpg",
+    "id": "skogsblomman",
+    "image": "photos/skogsblomman.jpg",
     "title": "Skogsblomman",
     "artist": "Jerd Mellander",
     "year": "1968",
@@ -3096,8 +3096,8 @@
     "raw": "\"Skogsblomman\", av Jerd Mellander, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0345",
-    "image": "photos/s0345.jpg",
+    "id": "skoldpaddor-mor-och-barn-pa-varpromenad",
+    "image": "photos/skoldpaddor-mor-och-barn-pa-varpromenad.jpg",
     "title": "Sköldpaddor -mor och barn på vårpromenad",
     "artist": "Anna-Karin Liedberg",
     "year": "2005",
@@ -3105,8 +3105,8 @@
     "raw": "\"Sköldpaddor -mor och barn på vårpromenad\", av Anna-Karin Liedberg, 2005. Barken Beatrices gatan 38-40, Västra Sannegårdshamnen."
   },
   {
-    "id": "s0346",
-    "image": "photos/s0346.jpg",
+    "id": "skridskoseglaren",
+    "image": "photos/skridskoseglaren.jpg",
     "title": "Skridskoseglaren",
     "artist": "Gudrun Eduards",
     "year": "1970",
@@ -3114,8 +3114,8 @@
     "raw": "\"Skridskoseglaren\", av Gudrun Eduards, 1970. Lönngården 29, Gårdsten."
   },
   {
-    "id": "s0347",
-    "image": "photos/s0347.jpg",
+    "id": "skrivet-i-vatten",
+    "image": "photos/skrivet-i-vatten.jpg",
     "title": "Skrivet i vatten",
     "artist": "Per Petersson",
     "year": "2005",
@@ -3123,8 +3123,8 @@
     "raw": "\"Skrivet i vatten\", av Per Petersson. Instutionen för Matematiska Vetenskaper. 2005. Chalmers Tvärgata 3."
   },
   {
-    "id": "s0348",
-    "image": "photos/s0348.jpg",
+    "id": "skymt",
+    "image": "photos/skymt.jpg",
     "title": "Skymt",
     "artist": "Thale Vangen",
     "year": "2020",
@@ -3132,8 +3132,8 @@
     "raw": "\"Skymt\", av Thale Vangen, 2020. Trätorget, Bjärkekärr."
   },
   {
-    "id": "s0349",
-    "image": "photos/s0349.jpg",
+    "id": "sleipner",
+    "image": "photos/sleipner.jpg",
     "title": "Sleipner",
     "artist": "Fred Leyman",
     "year": "1973",
@@ -3141,8 +3141,8 @@
     "raw": "\"Sleipner\", av Fred Leyman, 1973. Nya Lundenskolan, Kärralundsgatan 3."
   },
   {
-    "id": "s0350",
-    "image": "photos/s0350.jpg",
+    "id": "snackan",
+    "image": "photos/snackan.jpg",
     "title": "Snäckan",
     "artist": "Lenny Clarhäll",
     "year": "1994",
@@ -3150,8 +3150,8 @@
     "raw": "\"Snäckan\", av Lenny Clarhäll. 1994. Operakajen."
   },
   {
-    "id": "s0351",
-    "image": "photos/s0351.jpg",
+    "id": "snackfagel",
+    "image": "photos/snackfagel.jpg",
     "title": "Snäckfågel",
     "artist": "Erik Grate",
     "year": "1961",
@@ -3159,8 +3159,8 @@
     "raw": "\"Snäckfågel\", av Erik Grate, 1961. Scandic Hotell, korsningen mellan Skånegatan-Engelbrektsgatan. (kopia)"
   },
   {
-    "id": "s0352",
-    "image": "photos/s0352.jpg",
+    "id": "solens-fogel",
+    "image": "photos/solens-fogel.jpg",
     "title": "Solens Fogel",
     "artist": "Gino Scarpa",
     "year": "1968",
@@ -3168,8 +3168,8 @@
     "raw": "\"Solens Fogel\", av Gino Scarpa, 1968. Linnégatan 45."
   },
   {
-    "id": "s0353",
-    "image": "photos/s0353.jpg",
+    "id": "solringen",
+    "image": "photos/solringen.jpg",
     "title": "Solringen",
     "artist": "Claes Hake",
     "year": "1993",
@@ -3177,8 +3177,8 @@
     "raw": "\"Solringen\", av Claes Hake, 1993. Universitetbiblioteket. Näckdrosdamman."
   },
   {
-    "id": "s0354",
-    "image": "photos/s0354.jpg",
+    "id": "solvanda",
+    "image": "photos/solvanda.jpg",
     "title": "Solvända",
     "artist": "Palle Pernevi",
     "year": null,
@@ -3186,8 +3186,8 @@
     "raw": "\"Solvända\", av Palle Pernevi. Skulptur vid Swedish Match, Torsgatan 1, Gullbergsvass."
   },
   {
-    "id": "s0355",
-    "image": "photos/s0355.jpg",
+    "id": "sommar",
+    "image": "photos/sommar.jpg",
     "title": "Sommar",
     "artist": "Nils Sjögren",
     "year": "1947",
@@ -3195,8 +3195,8 @@
     "raw": "\"Sommar\", av Nils Sjögren, 1947. Guldhedstorget 1."
   },
   {
-    "id": "s0356",
-    "image": "photos/s0356.jpg",
+    "id": "sommaren-ung-man",
+    "image": "photos/sommaren-ung-man.jpg",
     "title": "Sommaren (ung man)",
     "artist": "Erik Grate",
     "year": "1947",
@@ -3204,8 +3204,8 @@
     "raw": "\"Sommaren (ung man)\", av Erik Grate, 1947. Utmarksgatan 43, Bräcke."
   },
   {
-    "id": "s0357",
-    "image": "photos/s0357.jpg",
+    "id": "sodra-porten",
+    "image": "photos/sodra-porten.jpg",
     "title": "Södra porten",
     "artist": "Claes Hake",
     "year": "1995",
@@ -3213,8 +3213,8 @@
     "raw": "\"Södra porten\", av Claes Hake, 1995. Ullevimotet."
   },
   {
-    "id": "s0358",
-    "image": "photos/s0358.jpg",
+    "id": "spegling",
+    "image": "photos/spegling.jpg",
     "title": "Spegling",
     "artist": "Åke Thornblad",
     "year": "1973",
@@ -3222,8 +3222,8 @@
     "raw": "\"Spegling\", av Åke Thornblad. 1973. Kortedala Torg."
   },
   {
-    "id": "s0359",
-    "image": "photos/s0359.jpg",
+    "id": "spelande-pan",
+    "image": "photos/spelande-pan.jpg",
     "title": "Spelande Pan",
     "artist": "Sigrid Fridman",
     "year": "1961",
@@ -3231,8 +3231,8 @@
     "raw": "\"Spelande Pan\", av Sigrid Fridman, 1961. Fräntorpsgatan 10."
   },
   {
-    "id": "s0360",
-    "image": "photos/s0360.jpg",
+    "id": "spiral",
+    "image": "photos/spiral.jpg",
     "title": "Spiral",
     "artist": "Bertil Malmstedt",
     "year": "1971",
@@ -3240,8 +3240,8 @@
     "raw": "\"Spiral\", av Bertil Malmstedt, 1971. Nergårdsvägen 53, Askim."
   },
   {
-    "id": "s0361",
-    "image": "photos/s0361.jpg",
+    "id": "spiralnebulosa",
+    "image": "photos/spiralnebulosa.jpg",
     "title": "Spiralnebulosa",
     "artist": "Walter Bengtsson",
     "year": "1992",
@@ -3249,8 +3249,8 @@
     "raw": "\"Spiralnebulosa\", av Walter Bengtsson, 1992. Sturegatan 22."
   },
   {
-    "id": "s0362",
-    "image": "photos/s0362.jpg",
+    "id": "stallbart-universum",
+    "image": "photos/stallbart-universum.jpg",
     "title": "Ställbart universum",
     "artist": "Arne Jones",
     "year": "1967",
@@ -3258,8 +3258,8 @@
     "raw": "\"Ställbart universum\", av Arne Jones, 1967. Frölunda Torg."
   },
   {
-    "id": "s0363",
-    "image": "photos/s0363.jpg",
+    "id": "staende",
+    "image": "photos/staende.jpg",
     "title": "Stående",
     "artist": "Margareta Ryndel",
     "year": "1972",
@@ -3267,8 +3267,8 @@
     "raw": "\"Stående\", av Margareta Ryndel, 1972. Victoriagatan 34."
   },
   {
-    "id": "s0364",
-    "image": "photos/s0364.jpg",
+    "id": "stalkonstruktion",
+    "image": "photos/stalkonstruktion.jpg",
     "title": "Stålkonstruktion",
     "artist": "Jöran Sandeberg",
     "year": null,
@@ -3276,8 +3276,8 @@
     "raw": "\"Stålkonstruktion\", av Jöran Sandeberg. Eriksbo, Östergärde 4."
   },
   {
-    "id": "s0365",
-    "image": "photos/s0365.jpg",
+    "id": "sten-ake-cederhok",
+    "image": "photos/sten-ake-cederhok.jpg",
     "title": "Sten-Åke Cederhök",
     "artist": "Eino Hanski",
     "year": "1913",
@@ -3285,8 +3285,8 @@
     "raw": "\"Sten-Åke Cederhök\", 1913-1990, av Eino Hanski. Liseberg."
   },
   {
-    "id": "s0366",
-    "image": "photos/s0366.jpg",
+    "id": "stigande-sten-fallande-vatten",
+    "image": "photos/stigande-sten-fallande-vatten.jpg",
     "title": "Stigande sten - fallande vatten",
     "artist": "Pål Svensson",
     "year": "2008",
@@ -3294,8 +3294,8 @@
     "raw": "\"Stigande sten - fallande vatten\", av Pål Svensson, 2008. Eriksberg."
   },
   {
-    "id": "s0367",
-    "image": "photos/s0367.jpg",
+    "id": "strak",
+    "image": "photos/strak.jpg",
     "title": "Stråk",
     "artist": "Linnéa Jörpeland",
     "year": "2008",
@@ -3303,8 +3303,8 @@
     "raw": "\"Stråk\". av Linnéa Jörpeland, 2008. Sahlgrenska sjukhuset, Blå stråket 23-25."
   },
   {
-    "id": "s0368",
-    "image": "photos/s0368.jpg",
+    "id": "susanna-flicka-med-snacka",
+    "image": "photos/susanna-flicka-med-snacka.jpg",
     "title": "Susanna, flicka med snäcka",
     "artist": "Carl Milles",
     "year": "1948",
@@ -3312,8 +3312,8 @@
     "raw": "\"Susanna, flicka med snäcka\" av Carl Milles, 1948. Kvilletorget 18."
   },
   {
-    "id": "s0369",
-    "image": "photos/s0369.jpg",
+    "id": "svampar",
+    "image": "photos/svampar.jpg",
     "title": "Svampar",
     "artist": "Illeana Stanculescu",
     "year": "1982",
@@ -3321,8 +3321,8 @@
     "raw": "\"Svampar\", av Illeana Stanculescu, 1982. Skolspåret 29. Hjällbo."
   },
   {
-    "id": "s0370",
-    "image": "photos/s0370.jpg",
+    "id": "sven-agne-larsson",
+    "image": "photos/sven-agne-larsson.jpg",
     "title": "Sven-Agne Larsson",
     "artist": "grundarna av BK Häcken",
     "year": "2013",
@@ -3330,8 +3330,8 @@
     "raw": "\"Sven-Agne Larsson\", en av grundarna av BK Häcken. 3D-digitliserad skulptur efter foto. 2013. Sven-Agne Larssons väg 1, Bjurslätt."
   },
   {
-    "id": "s0371",
-    "image": "photos/s0371.jpg",
+    "id": "syskonen",
+    "image": "photos/syskonen.jpg",
     "title": "Syskonen",
     "artist": "Nanna Johansen-Ullman",
     "year": null,
@@ -3339,8 +3339,8 @@
     "raw": "\"Syskonen\", av Nanna Johansen-Ullman. Palmhuset, Trädgårdsföreningen."
   },
   {
-    "id": "s0372",
-    "image": "photos/s0372.jpg",
+    "id": "ta-plats",
+    "image": "photos/ta-plats.jpg",
     "title": "Ta Plats!",
     "artist": "Meira Ahmemulic och Emma Dominguez",
     "year": "2025",
@@ -3348,8 +3348,8 @@
     "raw": "\"Ta Plats!\", av Meira Ahmemulic och Emma Dominguez, 2025. Kalendervägen 34, Kortedala."
   },
   {
-    "id": "s0373",
-    "image": "photos/s0373.jpg",
+    "id": "tampande-pojkar",
+    "image": "photos/tampande-pojkar.jpg",
     "title": "Tampande pojkar",
     "artist": "Stig Blomberg",
     "year": "1951",
@@ -3357,8 +3357,8 @@
     "raw": "\"Tampande pojkar\", av Stig Blomberg, 1951. Slottsskogsvallen."
   },
   {
-    "id": "s0374",
-    "image": "photos/s0374.jpg",
+    "id": "tecken",
+    "image": "photos/tecken.jpg",
     "title": "Tecken",
     "artist": "Bengt Lundin",
     "year": "1970",
@@ -3366,8 +3366,8 @@
     "raw": "\"Tecken\", av Bengt Lundin, 1970. Acasiagården 18, Gårdsten. "
   },
   {
-    "id": "s0375",
-    "image": "photos/s0375.jpg",
+    "id": "teckning",
+    "image": "photos/teckning.jpg",
     "title": "Teckning",
     "artist": "Helena Mutanen",
     "year": "2019",
@@ -3375,8 +3375,8 @@
     "raw": "\"Teckning\", av Helena Mutanen, 2019. Radiobildsgatan 17, Järnbrott."
   },
   {
-    "id": "s0376",
-    "image": "photos/s0376.jpg",
+    "id": "tempel-for-tvivel-och-hopp",
+    "image": "photos/tempel-for-tvivel-och-hopp.jpg",
     "title": "Tempel för tvivel och hopp",
     "artist": "Kent Karlsson 2004",
     "year": "2004",
@@ -3384,8 +3384,8 @@
     "raw": "\"Tempel för tvivel och hopp\", av Kent Karlsson 2004. Lindholmspiren."
   },
   {
-    "id": "s0377",
-    "image": "photos/s0377.jpg",
+    "id": "the-common-home",
+    "image": "photos/the-common-home.jpg",
     "title": "The Common Home",
     "artist": "Adam James",
     "year": "2023",
@@ -3393,8 +3393,8 @@
     "raw": "\"The Common Home\", av Adam James, 2023. Beväringsgatan 5, Kviberg."
   },
   {
-    "id": "s0378",
-    "image": "photos/s0378.jpg",
+    "id": "tidkrets",
+    "image": "photos/tidkrets.jpg",
     "title": "Tidkrets",
     "artist": "My Lindh",
     "year": "2001",
@@ -3402,8 +3402,8 @@
     "raw": "\"Tidkrets\", av My Lindh, 2001. Solfångare värmer 3 sittplatser framför huset. Radiotorget,        V Frölunda."
   },
   {
-    "id": "s0379",
-    "image": "photos/s0379.jpg",
+    "id": "till-folket-i-eriksbo",
+    "image": "photos/till-folket-i-eriksbo.jpg",
     "title": "Till folket i Eriksbo",
     "artist": "Ely Plooz",
     "year": null,
@@ -3411,8 +3411,8 @@
     "raw": "\"Till folket i Eriksbo\", av Ely Plooz. Eriksbo Östergärde 15-17. "
   },
   {
-    "id": "s0380",
-    "image": "photos/s0380.jpg",
+    "id": "till-fodelsestaden-med-tacksamhet",
+    "image": "photos/till-fodelsestaden-med-tacksamhet.jpg",
     "title": "Till födelsestaden med tacksamhet",
     "artist": null,
     "year": null,
@@ -3420,8 +3420,8 @@
     "raw": "\"Till födelsestaden med tacksamhet\". Antik fontän i brons, inhandlad i Japan. Gåva till Botaniska Trädgården från Erik L. Magnus, ingenjör , ekonom."
   },
   {
-    "id": "s0381",
-    "image": "photos/s0381.jpg",
+    "id": "till-minne-av-de-spanien-frivilliga-1936-1939",
+    "image": "photos/till-minne-av-de-spanien-frivilliga-1936-1939.jpg",
     "title": "Till minne av de Spanien-frivilliga 1936-1939",
     "artist": "Torsten Renqvist",
     "year": "1996",
@@ -3429,8 +3429,8 @@
     "raw": "\"Till minne av de Spanien-frivilliga 1936-1939\", av Torsten Renqvist, 1996. Masthuggstorget."
   },
   {
-    "id": "s0382",
-    "image": "photos/s0382.jpg",
+    "id": "till-minnet-av-en-alv",
+    "image": "photos/till-minnet-av-en-alv.jpg",
     "title": "Till minnet av en älv",
     "artist": "Anja Örn",
     "year": "2020",
@@ -3438,8 +3438,8 @@
     "raw": "\"Till minnet av en älv\", av Anja Örn, 2020. Monsungatan 89, Eriksberg."
   },
   {
-    "id": "s0383",
-    "image": "photos/s0383.jpg",
+    "id": "torn",
+    "image": "photos/torn.jpg",
     "title": "Torn",
     "artist": "Britt Ignell",
     "year": "1990",
@@ -3447,8 +3447,8 @@
     "raw": "\"Torn\", av Britt Ignell, 1990.Sprängkullsgatan 19."
   },
   {
-    "id": "s0384",
-    "image": "photos/s0384.jpg",
+    "id": "torso-friskvaderskvinnan",
+    "image": "photos/torso-friskvaderskvinnan.jpg",
     "title": "Torso - Friskväderskvinnan",
     "artist": "Kristian Blystad",
     "year": "1995",
@@ -3456,8 +3456,8 @@
     "raw": "\"Torso - Friskväderskvinnan\", av Kristian Blystad, 1995. Badvädersgatan 3, Biskopsgården."
   },
   {
-    "id": "s0385",
-    "image": "photos/s0385.jpg",
+    "id": "totem",
+    "image": "photos/totem.jpg",
     "title": "Totem",
     "artist": "Carina Waller",
     "year": "1995",
@@ -3465,8 +3465,8 @@
     "raw": "\"Totem\", av Carina Waller, 1995. Trädgårdsföreningen."
   },
   {
-    "id": "s0386",
-    "image": "photos/s0386.jpg",
+    "id": "totemistic",
+    "image": "photos/totemistic.jpg",
     "title": "Totemistic",
     "artist": "Leslie Johnston",
     "year": "2016",
@@ -3474,8 +3474,8 @@
     "raw": "\"Totemistic\", av Leslie Johnston, 2016. Söderlingska Parken, Majorna."
   },
   {
-    "id": "s0387",
-    "image": "photos/s0387.jpg",
+    "id": "tre-flickor",
+    "image": "photos/tre-flickor.jpg",
     "title": "Tre Flickor",
     "artist": "Britta Nehrman",
     "year": "1954",
@@ -3483,8 +3483,8 @@
     "raw": "\"Tre Flickor\", av Britta Nehrman,1954. Bernadotte-gymnasiet, Skånegatan 18."
   },
   {
-    "id": "s0388",
-    "image": "photos/s0388.jpg",
+    "id": "tre-gracer",
+    "image": "photos/tre-gracer.jpg",
     "title": "Tre Gracer",
     "artist": "Per Agelii",
     "year": "2008",
@@ -3492,8 +3492,8 @@
     "raw": "\"Tre Gracer\", av Per Agelii, 2008. Keillers Park, Kville."
   },
   {
-    "id": "s0389",
-    "image": "photos/s0389.jpg",
+    "id": "trost",
+    "image": "photos/trost.jpg",
     "title": "Tröst",
     "artist": "Ingrid Karlberg",
     "year": "1984",
@@ -3501,8 +3501,8 @@
     "raw": "\"Tröst\", av Ingrid Karlberg, 1984. Minneslunden, Västra kyrkogården."
   },
   {
-    "id": "s0390",
-    "image": "photos/s0390.jpg",
+    "id": "tub",
+    "image": "photos/tub.jpg",
     "title": "Tub",
     "artist": "Pål Svensson",
     "year": "1993",
@@ -3510,8 +3510,8 @@
     "raw": "\"Tub\", av Pål Svensson, 1993. Eriksberg."
   },
   {
-    "id": "s0391",
-    "image": "photos/s0391.jpg",
+    "id": "tulpan-och-hand",
+    "image": "photos/tulpan-och-hand.jpg",
     "title": "Tulpan och hand",
     "artist": "Eva Lange",
     "year": "1994",
@@ -3519,8 +3519,8 @@
     "raw": "\"Tulpan och hand\", av Eva Lange, 1994. Adventsvägen 1, Kortedala."
   },
   {
-    "id": "s0392",
-    "image": "photos/s0392.jpg",
+    "id": "tulpan",
+    "image": "photos/tulpan.jpg",
     "title": "Tulpan",
     "artist": "Eva Lange",
     "year": "1995",
@@ -3528,8 +3528,8 @@
     "raw": "\"Tulpan\", av Eva Lange, 1995. Botaniska Trädgården."
   },
   {
-    "id": "s0393",
-    "image": "photos/s0393.jpg",
+    "id": "tuppen",
+    "image": "photos/tuppen.jpg",
     "title": "Tuppen",
     "artist": "Henry Johansson",
     "year": "1989",
@@ -3537,8 +3537,8 @@
     "raw": "\"Tuppen\", av Henry Johansson, 1989. Timgatan 2, Kortedala."
   },
   {
-    "id": "s0394",
-    "image": "photos/s0394.jpg",
+    "id": "tva-blad",
+    "image": "photos/tva-blad.jpg",
     "title": "Två blad",
     "artist": "Bertil Malmstedt",
     "year": "1969",
@@ -3546,8 +3546,8 @@
     "raw": "\"Två blad\", av Bertil Malmstedt, 1969. Almgården 7, Gårdsten. "
   },
   {
-    "id": "s0395",
-    "image": "photos/s0395.jpg",
+    "id": "tva-kamrater-pa-vag-in",
+    "image": "photos/tva-kamrater-pa-vag-in.jpg",
     "title": "Två kamrater på väg in",
     "artist": "Camilla Engman och Per Agelii",
     "year": "2013",
@@ -3555,8 +3555,8 @@
     "raw": "\"Två kamrater på väg in\", av Camilla Engman och Per Agelii, 2013. Lindåshallen, Sjöbacken 1, Billdal."
   },
   {
-    "id": "s0396",
-    "image": "photos/s0396.jpg",
+    "id": "tva-kamrater",
+    "image": "photos/tva-kamrater.jpg",
     "title": "Två kamrater",
     "artist": "Camilla Engman och Per Agelii",
     "year": null,
@@ -3564,8 +3564,8 @@
     "raw": "\"Två kamrater\", av Camilla Engman och Per Agelii. Konstepidemin."
   },
   {
-    "id": "s0397",
-    "image": "photos/s0397.jpg",
+    "id": "under-linden",
+    "image": "photos/under-linden.jpg",
     "title": "Under linden",
     "artist": "Per Agelii",
     "year": null,
@@ -3573,8 +3573,8 @@
     "raw": "\"Under linden\", av Per Agelii. Konstepidemin."
   },
   {
-    "id": "s0398",
-    "image": "photos/s0398.jpg",
+    "id": "under-samma-himmel-i-fredens-tjanst",
+    "image": "photos/under-samma-himmel-i-fredens-tjanst.jpg",
     "title": "Under samma himmel, i fredens tjänst",
     "artist": "Ebba Matz",
     "year": null,
@@ -3582,8 +3582,8 @@
     "raw": "\"Under samma himmel, i fredens tjänst\". \"För demokratin\", av Ebba Matz. Färjenäsparken."
   },
   {
-    "id": "s0399",
-    "image": "photos/s0399.jpg",
+    "id": "under-ytan-finns-grunden",
+    "image": "photos/under-ytan-finns-grunden.jpg",
     "title": "Under ytan finns grunden",
     "artist": "Pål Svensson",
     "year": "2014",
@@ -3591,8 +3591,8 @@
     "raw": "\"Under ytan finns grunden\", av Pål Svensson, 2014. Gångtunnel från Centralstationen till Nordstan."
   },
   {
-    "id": "s0400",
-    "image": "photos/s0400.jpg",
+    "id": "ung-man",
+    "image": "photos/ung-man.jpg",
     "title": "Ung man",
     "artist": "Astrid Noack",
     "year": "1948",
@@ -3600,8 +3600,8 @@
     "raw": "\"Ung man\", av Astrid Noack, 1948. Ståthållaregatan 23, Majorna."
   },
   {
-    "id": "s0401",
-    "image": "photos/s0401.jpg",
+    "id": "ungdom",
+    "image": "photos/ungdom.jpg",
     "title": "Ungdom",
     "artist": "Carl Eldh",
     "year": null,
@@ -3609,8 +3609,8 @@
     "raw": "\"Ungdom\", av Carl Eldh. Liseberg."
   },
   {
-    "id": "s0402",
-    "image": "photos/s0402.jpg",
+    "id": "unghast",
+    "image": "photos/unghast.jpg",
     "title": "Unghäst",
     "artist": "Elma Oijens",
     "year": "1957",
@@ -3618,8 +3618,8 @@
     "raw": "\"Unghäst\", av Elma Oijens, 1957. Virvelvindsgatan 4, Vågmästareplatsen, Hisingen."
   },
   {
-    "id": "s0403",
-    "image": "photos/s0403.jpg",
+    "id": "ur-vaggen",
+    "image": "photos/ur-vaggen.jpg",
     "title": "Ur väggen",
     "artist": "Yvonne Larsson",
     "year": "2009",
@@ -3627,8 +3627,8 @@
     "raw": "\"Ur väggen\", av Yvonne Larsson, 2009. Axel Dahlströms Torg."
   },
   {
-    "id": "s0404",
-    "image": "photos/s0404.jpg",
+    "id": "urd-skuld-och-verdandi",
+    "image": "photos/urd-skuld-och-verdandi.jpg",
     "title": "Urd, Skuld och Verdandi",
     "artist": "Camilla Akraka och Linnea Jonsson",
     "year": "2024",
@@ -3636,8 +3636,8 @@
     "raw": "\"Urd, Skuld och Verdandi\"  nornornas port\", av Camilla Akraka och Linnea Jonsson, 2024. Huvudentrén, Gamla Ullevi"
   },
   {
-    "id": "s0405",
-    "image": "photos/s0405.jpg",
+    "id": "utgangspunkt",
+    "image": "photos/utgangspunkt.jpg",
     "title": "Utgångspunkt",
     "artist": "Maria Karlsson",
     "year": "1994",
@@ -3645,8 +3645,8 @@
     "raw": "\"Utgångspunkt\", av Maria Karlsson, 1994. Biomediciska Institutionen, Sahlgrenska."
   },
   {
-    "id": "s0406",
-    "image": "photos/s0406.jpg",
+    "id": "vm-friidrott",
+    "image": "photos/vm-friidrott.jpg",
     "title": "VM Friidrott",
     "artist": "Thord Tamming",
     "year": "1995",
@@ -3654,8 +3654,8 @@
     "raw": "\"VM Friidrott\" 1995, av Thord Tamming. Ullevi."
   },
   {
-    "id": "s0407",
-    "image": "photos/s0407.jpg",
+    "id": "vallmo-och-gaende-hatt",
+    "image": "photos/vallmo-och-gaende-hatt.jpg",
     "title": "Vallmo och gående hatt",
     "artist": "Eva Lange",
     "year": "2009",
@@ -3663,8 +3663,8 @@
     "raw": "\"Vallmo och gående hatt\", av Eva Lange, 2009. Bergsgårdsgärdet 89. Hjällbo."
   },
   {
-    "id": "s0408",
-    "image": "photos/s0408.jpg",
+    "id": "vallmo",
+    "image": "photos/vallmo.jpg",
     "title": "Vallmo",
     "artist": "Eva Lange",
     "year": "1992",
@@ -3672,8 +3672,8 @@
     "raw": "\"Vallmo\", av Eva Lange, 1992. Fridkullagatan 19, Krokslätt."
   },
   {
-    "id": "s0409",
-    "image": "photos/s0409.jpg",
+    "id": "vassport",
+    "image": "photos/vassport.jpg",
     "title": "Vassport",
     "artist": "Grahamn Stacy",
     "year": "1992",
@@ -3681,8 +3681,8 @@
     "raw": "\"Vassport\", av Grahamn Stacy, 1992. Glasmästaregatan 4-6, Krokslätt."
   },
   {
-    "id": "s0410",
-    "image": "photos/s0410.jpg",
+    "id": "vattensnacka",
+    "image": "photos/vattensnacka.jpg",
     "title": "Vattensnäcka",
     "artist": "Carl Magnus",
     "year": "1987",
@@ -3690,8 +3690,8 @@
     "raw": "\"Vattensnäcka\", av Carl Magnus, 1987. Trädgårdsföreningen."
   },
   {
-    "id": "s0411",
-    "image": "photos/s0411.jpg",
+    "id": "vattnets-vag-till-havet",
+    "image": "photos/vattnets-vag-till-havet.jpg",
     "title": "Vattnets väg till havet",
     "artist": "Pål Svensson",
     "year": "1993",
@@ -3699,8 +3699,8 @@
     "raw": "\"Vattnets väg till havet\", av Pål Svensson, 1993. Sörhallstorget 21-31, Eriksberg."
   },
   {
-    "id": "s0412",
-    "image": "photos/s0412.jpg",
+    "id": "vag-och-vatten",
+    "image": "photos/vag-och-vatten.jpg",
     "title": "Väg och vatten",
     "artist": "Lillemor Peterson",
     "year": "1990",
@@ -3708,8 +3708,8 @@
     "raw": "\"Väg och vatten\", av Lillemor Peterson, 1990. Chalmers Samhällsbyggnad."
   },
   {
-    "id": "s0413",
-    "image": "photos/s0413.jpg",
+    "id": "vagg",
+    "image": "photos/vagg.jpg",
     "title": "Vägg",
     "artist": "Eva Olofsson",
     "year": null,
@@ -3717,8 +3717,8 @@
     "raw": "\"Vägg\", av Eva Olofsson, Monsungatan 34, Eriksberg."
   },
   {
-    "id": "s0414",
-    "image": "photos/s0414.jpg",
+    "id": "vaktare",
+    "image": "photos/vaktare.jpg",
     "title": "Väktare",
     "artist": "Berit Jonsvik",
     "year": "1999",
@@ -3726,8 +3726,8 @@
     "raw": "\"Väktare\", av Berit Jonsvik. Material betong och terasso. 1999. Konstepidemin."
   },
   {
-    "id": "s0415",
-    "image": "photos/s0415.jpg",
+    "id": "vantan",
+    "image": "photos/vantan.jpg",
     "title": "Väntan",
     "artist": "Britt Ignell",
     "year": "2001",
@@ -3735,8 +3735,8 @@
     "raw": "\"Väntan\", av Britt Ignell, 2001.Spårvagnshållplats, Kaverös."
   },
   {
-    "id": "s0416",
-    "image": "photos/s0416.jpg",
+    "id": "vaxa-upp",
+    "image": "photos/vaxa-upp.jpg",
     "title": "Växa upp",
     "artist": "Helena Mutanen",
     "year": "2018",
@@ -3744,8 +3744,8 @@
     "raw": "\"Växa upp\", av Helena Mutanen, 2018. Rosendalsskolan. Björkekärr."
   },
   {
-    "id": "s0417",
-    "image": "photos/s0417.jpg",
+    "id": "vaxtkraft-bror-pehrsson",
+    "image": "photos/vaxtkraft-bror-pehrsson.jpg",
     "title": "Växtkraft",
     "artist": "Bror Pehrsson",
     "year": "1970",
@@ -3753,8 +3753,8 @@
     "raw": "\"Växtkraft\", av Bror Pehrsson, 1970. Almgården 7, Gårdsten. "
   },
   {
-    "id": "s0418",
-    "image": "photos/s0418.jpg",
+    "id": "vaxtkraft-bror-persson",
+    "image": "photos/vaxtkraft-bror-persson.jpg",
     "title": "Växtkraft",
     "artist": "Bror Persson",
     "year": "1970",
@@ -3762,8 +3762,8 @@
     "raw": "\"Växtkraft\", av Bror Persson, 1970. Aspgården 62, Gårdsten. "
   },
   {
-    "id": "s0419",
-    "image": "photos/s0419.jpg",
+    "id": "vagen",
+    "image": "photos/vagen.jpg",
     "title": "Vågen",
     "artist": "Kåre Henriksson",
     "year": "2010",
@@ -3771,8 +3771,8 @@
     "raw": "\"Vågen\", av Kåre Henriksson, 2010. Göteborgs Tingsrätt."
   },
   {
-    "id": "s0420",
-    "image": "photos/s0420.jpg",
+    "id": "vagens-tjusning",
+    "image": "photos/vagens-tjusning.jpg",
     "title": "Vågens tjusning",
     "artist": "Per Hasselberg",
     "year": "1922",
@@ -3780,8 +3780,8 @@
     "raw": "\"Vågens tjusning\", av Per Hasselberg, 1922. Engelbrektsgatan 33."
   },
   {
-    "id": "s0421",
-    "image": "photos/s0421.jpg",
+    "id": "vara-liv-i-kortedala",
+    "image": "photos/vara-liv-i-kortedala.jpg",
     "title": "Våra liv i Kortedala",
     "artist": "Meira Ahmemulic och Emma Dominguez",
     "year": "2025",
@@ -3789,8 +3789,8 @@
     "raw": "\"Våra liv i Kortedala\", av Meira Ahmemulic och Emma Dominguez, 2025. Kalendervägen 32-34, Kortedala."
   },
   {
-    "id": "s0422",
-    "image": "photos/s0422.jpg",
+    "id": "varen-smalter-fram-ur-ett-isblock",
+    "image": "photos/varen-smalter-fram-ur-ett-isblock.jpg",
     "title": "Våren smälter fram ur ett isblock",
     "artist": "Gunvor Svensson Lundkvist",
     "year": "1996",
@@ -3798,8 +3798,8 @@
     "raw": "\"Våren smälter fram ur ett isblock\", av Gunvor Svensson Lundkvist, 1996. Kungsparken."
   },
   {
-    "id": "s0423",
-    "image": "photos/s0423.jpg",
+    "id": "varen-eric-grate",
+    "image": "photos/varen-eric-grate.jpg",
     "title": "Våren",
     "artist": "Eric Grate",
     "year": "1950",
@@ -3807,8 +3807,8 @@
     "raw": "\"Våren\", av Eric Grate, 1950. Kaggeledstorget 1-3, Torpa."
   },
   {
-    "id": "s0424",
-    "image": "photos/s0424.jpg",
+    "id": "varen-gunnar-nilsson",
+    "image": "photos/varen-gunnar-nilsson.jpg",
     "title": "Våren",
     "artist": "Gunnar Nilsson",
     "year": "1949",
@@ -3816,8 +3816,8 @@
     "raw": "\"Våren\",av Gunnar Nilsson, 1949. Trädgårdsföreningen."
   },
   {
-    "id": "s0425",
-    "image": "photos/s0425.jpg",
+    "id": "varens-huldra",
+    "image": "photos/varens-huldra.jpg",
     "title": "Vårens huldra",
     "artist": "Gunnar Eriksson",
     "year": "1954",
@@ -3825,8 +3825,8 @@
     "raw": "\"Vårens huldra\", av Gunnar Eriksson, 1954. Botaniska Trädgården."
   },
   {
-    "id": "s0426",
-    "image": "photos/s0426.jpg",
+    "id": "velazsques-flicka",
+    "image": "photos/velazsques-flicka.jpg",
     "title": "Velazsques flicka",
     "artist": "Asbjörn Andersen",
     "year": "1998",
@@ -3834,8 +3834,8 @@
     "raw": "\"Velazsques flicka\", av Asbjörn Andersen, 1998, Kyrkbytorget."
   },
   {
-    "id": "s0427",
-    "image": "photos/s0427.jpg",
+    "id": "venus-hemlighet",
+    "image": "photos/venus-hemlighet.jpg",
     "title": "Venus hemlighet",
     "artist": "Lenny Clarhäll",
     "year": "1994",
@@ -3843,8 +3843,8 @@
     "raw": "\"Venus hemlighet\", av Lenny Clarhäll, 1994. Operakajen."
   },
   {
-    "id": "s0428",
-    "image": "photos/s0428.jpg",
+    "id": "victoria",
+    "image": "photos/victoria.jpg",
     "title": "Victoria",
     "artist": "Gino Scarpa",
     "year": "1970",
@@ -3852,8 +3852,8 @@
     "raw": "\"Victoria\", av Gino Scarpa, 1970. Victoriagatan 19."
   },
   {
-    "id": "s0429",
-    "image": "photos/s0429.jpg",
+    "id": "vid-stranden",
+    "image": "photos/vid-stranden.jpg",
     "title": "Vid stranden",
     "artist": "Lars Hansson",
     "year": "1995",
@@ -3861,8 +3861,8 @@
     "raw": "\"Vid stranden\", av Lars Hansson, 1995. Brunnsbotorget."
   },
   {
-    "id": "s0430",
-    "image": "photos/s0430.jpg",
+    "id": "vigintiquinque",
+    "image": "photos/vigintiquinque.jpg",
     "title": "Vigintiquinque",
     "artist": "Carl Hammoud",
     "year": "2020",
@@ -3870,8 +3870,8 @@
     "raw": "\"Vigintiquinque\" (latin=25), av Carl Hammoud, 2020. Garage med ljussatta mässingsplåtar. Syster Estrid gata 2-4, Guldheden"
   },
   {
-    "id": "s0431",
-    "image": "photos/s0431.jpg",
+    "id": "vindarna",
+    "image": "photos/vindarna.jpg",
     "title": "Vindarna",
     "artist": "Per Thorning",
     "year": "1968",
@@ -3879,8 +3879,8 @@
     "raw": "\"Vindarna\", av Per Thorning, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0432",
-    "image": "photos/s0432.jpg",
+    "id": "vindarnas-tempel",
+    "image": "photos/vindarnas-tempel.jpg",
     "title": "Vindarnas Tempel",
     "artist": "Per Kirkeby",
     "year": "1992",
@@ -3888,8 +3888,8 @@
     "raw": "\"Vindarnas Tempel\", av Per Kirkeby, 1992. Eriksberg."
   },
   {
-    "id": "s0433",
-    "image": "photos/s0433.jpg",
+    "id": "vindoga",
+    "image": "photos/vindoga.jpg",
     "title": "Vindöga",
     "artist": "Jonas Lindmark",
     "year": "1997",
@@ -3897,8 +3897,8 @@
     "raw": "\"Vindöga\", av Jonas Lindmark, 1997. Bryggan Eriksberg."
   },
   {
-    "id": "s0434",
-    "image": "photos/s0434.jpg",
+    "id": "vingarna",
+    "image": "photos/vingarna.jpg",
     "title": "Vingarna",
     "artist": "Maret Ainsar Östling",
     "year": "1968",
@@ -3906,8 +3906,8 @@
     "raw": "\"Vingarna\", av Maret Ainsar Östling, 1968. Pilegården, Askim."
   },
   {
-    "id": "s0435",
-    "image": "photos/s0435.jpg",
+    "id": "vingslag-gudrun-eduards",
+    "image": "photos/vingslag-gudrun-eduards.jpg",
     "title": "Vingslag",
     "artist": "Gudrun Eduards",
     "year": "1992",
@@ -3915,8 +3915,8 @@
     "raw": "\"Vingslag\", av Gudrun Eduards, 1992. Eketrägatan 23."
   },
   {
-    "id": "s0436",
-    "image": "photos/s0436.jpg",
+    "id": "vingslag-linnea-jorpeland",
+    "image": "photos/vingslag-linnea-jorpeland.jpg",
     "title": "Vingslag",
     "artist": "Linnéa Jörpeland",
     "year": "2008",
@@ -3924,8 +3924,8 @@
     "raw": "\"Vingslag\", av Linnéa Jörpeland, 2008. Sahlgrenska sjukhuset, Blå stråket 23-25."
   },
   {
-    "id": "s0437",
-    "image": "photos/s0437.jpg",
+    "id": "vinkling-och-bortklipp",
+    "image": "photos/vinkling-och-bortklipp.jpg",
     "title": "Vinkling och bortklipp",
     "artist": "Ingela Palmertz",
     "year": "2012",
@@ -3933,8 +3933,8 @@
     "raw": "\"Vinkling och bortklipp\", av Ingela Palmertz, 2012. Kaggeledsgatan 36, Torpa."
   },
   {
-    "id": "s0438",
-    "image": "photos/s0438.jpg",
+    "id": "woodelf",
+    "image": "photos/woodelf.jpg",
     "title": "Woodelf",
     "artist": "Carin Ellberg",
     "year": "2005",
@@ -3942,8 +3942,8 @@
     "raw": "\"Woodelf\", av Carin Ellberg, 2005. Chapmans Torg."
   },
   {
-    "id": "s0439",
-    "image": "photos/s0439.jpg",
+    "id": "yin-yan-iii",
+    "image": "photos/yin-yan-iii.jpg",
     "title": "Yin-Yan III",
     "artist": "Arne Jones",
     "year": "1974",
@@ -3951,8 +3951,8 @@
     "raw": "\"Yin-Yan III\", av Arne Jones, 1974. Chalmers."
   },
   {
-    "id": "s0440",
-    "image": "photos/s0440.jpg",
+    "id": "your-15-minutes-of-fame",
+    "image": "photos/your-15-minutes-of-fame.jpg",
     "title": "Your 15 minutes of fame",
     "artist": "Tina L",
     "year": "2012",
@@ -3960,8 +3960,8 @@
     "raw": "\"Your 15 minutes of fame\", av Tina L. Frausin, 2012. Backa Teater, Lärdomsgatan 1-3, Lindholmen."
   },
   {
-    "id": "s0441",
-    "image": "photos/s0441.jpg",
+    "id": "zebralejon",
+    "image": "photos/zebralejon.jpg",
     "title": "Zebralejon",
     "artist": "Sture Collin",
     "year": "2015",
@@ -3969,8 +3969,8 @@
     "raw": "\"Zebralejon\", av Sture Collin, 2015. Förskolan Polar,Syster Ainas Gata 2, Guldheden. "
   },
   {
-    "id": "s0442",
-    "image": "photos/s0442.jpg",
+    "id": "blink",
+    "image": "photos/blink.jpg",
     "title": "bLINK",
     "artist": "Katharina Grosse",
     "year": "2024",
@@ -3978,8 +3978,8 @@
     "raw": "\"bLINK\", av Katharina Grosse, 2024, professor vid Konstakademin i Düsseldorf. Olskroksmotet."
   },
   {
-    "id": "s0443",
-    "image": "photos/s0443.jpg",
+    "id": "krokusflickan",
+    "image": "photos/krokusflickan.jpg",
     "title": "Krokusflickan",
     "artist": "Tore Strindberg",
     "year": "1928",
@@ -3987,8 +3987,8 @@
     "raw": "*Krokusflickan\", av Tore Strindberg, 1928. Kungsparken."
   },
   {
-    "id": "s0444",
-    "image": "photos/s0444.jpg",
+    "id": "august-kobb",
+    "image": "photos/august-kobb.jpg",
     "title": "August Kobb",
     "artist": "Slottsskogen",
     "year": "1905",
@@ -3996,8 +3996,8 @@
     "raw": "August Kobb, eldsjäl i skapandet av Slottsskogen. Bysten huggen av Christian Eriksson, 1905."
   },
   {
-    "id": "s0445",
-    "image": "photos/s0445.jpg",
+    "id": "alg",
+    "image": "photos/alg.jpg",
     "title": "Älg",
     "artist": "Ragnhild Alexandersson",
     "year": "1996",
@@ -4005,8 +4005,8 @@
     "raw": "Älg, av Ragnhild Alexandersson. 1996. Annas Gård 13, Högsbohöjd."
   },
   {
-    "id": "s0446",
-    "image": "photos/s0446.jpg",
+    "id": "badresor-till-askimsviken",
+    "image": "photos/badresor-till-askimsviken.jpg",
     "title": "Badresor till Askimsviken",
     "artist": "Jerd Mellander",
     "year": "1973",
@@ -4014,8 +4014,8 @@
     "raw": "Badresor till Askimsviken, av Jerd Mellander, 1973. Linnéplatsen."
   },
   {
-    "id": "s0447",
-    "image": "photos/s0447.jpg",
+    "id": "bronslejon",
+    "image": "photos/bronslejon.jpg",
     "title": "Bronslejon",
     "artist": "Johan Axel Wetterlund",
     "year": "1908",
@@ -4023,8 +4023,8 @@
     "raw": "Bronslejon, av Johan Axel Wetterlund, 1908. Göteborgs Universitet, Vasaplatsen."
   },
   {
-    "id": "s0448",
-    "image": "photos/s0448.jpg",
+    "id": "charles-felix-lindberg-goteborgs-store-donator",
+    "image": "photos/charles-felix-lindberg-goteborgs-store-donator.jpg",
     "title": "Charles Felix Lindberg, Göteborgs store donator",
     "artist": "Jan Steen",
     "year": "1889",
@@ -4032,8 +4032,8 @@
     "raw": "Charles Felix Lindberg, Göteborgs store donator, av Jan Steen, 1889. Allén."
   },
   {
-    "id": "s0449",
-    "image": "photos/s0449.jpg",
+    "id": "christopher-polhem",
+    "image": "photos/christopher-polhem.jpg",
     "title": "Christopher Polhem",
     "artist": "Ivar Hohnsson",
     "year": "1952",
@@ -4041,8 +4041,8 @@
     "raw": "Christopher Polhem, av Ivar Hohnsson, 1952. Stureplatsen 5."
   },
   {
-    "id": "s0450",
-    "image": "photos/s0450.jpg",
+    "id": "cirkulart-verk",
+    "image": "photos/cirkulart-verk.jpg",
     "title": "Cirkulärt verk",
     "artist": "studenter på Chalmers betongkurs",
     "year": null,
@@ -4050,8 +4050,8 @@
     "raw": "Cirkulärt verk, av studenter på Chalmers betongkurs. Årtal okänd. Kungsparken. "
   },
   {
-    "id": "s0451",
-    "image": "photos/s0451.jpg",
+    "id": "dan-brostrom",
+    "image": "photos/dan-brostrom.jpg",
     "title": "Dan Broström",
     "artist": "Eric Rafael-Rådberg",
     "year": "1933",
@@ -4059,8 +4059,8 @@
     "raw": "Dan Broström, av Eric Rafael-Rådberg, 1933. Skeppsredare och politiker. Sjöfartsmuseet."
   },
   {
-    "id": "s0452",
-    "image": "photos/s0452.jpg",
+    "id": "den-knidiska-afrodite",
+    "image": "photos/den-knidiska-afrodite.jpg",
     "title": "Den knidiska Afrodite",
     "artist": "antik skulptur av Praxiteles",
     "year": "1930",
@@ -4068,8 +4068,8 @@
     "raw": "Den knidiska Afrodite, 1930, kopia av antik skulptur av Praxiteles. Konstmuseet."
   },
   {
-    "id": "s0453",
-    "image": "photos/s0453.jpg",
+    "id": "diskuskastaren",
+    "image": "photos/diskuskastaren.jpg",
     "title": "Diskuskastaren",
     "artist": "antik skulptur av Alkamenes",
     "year": "1930",
@@ -4077,8 +4077,8 @@
     "raw": "Diskuskastaren, 1930, kopia av antik skulptur av Alkamenes. Konstmuseet."
   },
   {
-    "id": "s0454",
-    "image": "photos/s0454.jpg",
+    "id": "erik-dahlberg",
+    "image": "photos/erik-dahlberg.jpg",
     "title": "Erik Dahlberg",
     "artist": null,
     "year": null,
@@ -4086,8 +4086,8 @@
     "raw": "Erik Dahlberg, Aschebergsgatan. "
   },
   {
-    "id": "s0455",
-    "image": "photos/s0455.jpg",
+    "id": "evert-taube-eino-hanski",
+    "image": "photos/evert-taube-eino-hanski.jpg",
     "title": "Evert Taube",
     "artist": "Eino Hanski",
     "year": "1996",
@@ -4095,8 +4095,8 @@
     "raw": "Evert Taube, av Eino Hanski, 1996. Operakajen."
   },
   {
-    "id": "s0456",
-    "image": "photos/s0456.jpg",
+    "id": "figur-figur-paprikagatan",
+    "image": "photos/figur-figur-paprikagatan.jpg",
     "title": "Figur",
     "artist": null,
     "year": null,
@@ -4104,8 +4104,8 @@
     "raw": "Figur. Paprikagatan, Lövgärdet."
   },
   {
-    "id": "s0457",
-    "image": "photos/s0457.jpg",
+    "id": "flaggmast-bild-1-skulpturala-reliefer",
+    "image": "photos/flaggmast-bild-1-skulpturala-reliefer.jpg",
     "title": "Flaggmast. Bild 1. Skulpturala reliefer",
     "artist": "Arvid Bryth",
     "year": null,
@@ -4113,8 +4113,8 @@
     "raw": "Flaggmast. Bild 1. Skulpturala reliefer, av Arvid Bryth, Transatlantic, Packhusplatsen. "
   },
   {
-    "id": "s0458",
-    "image": "photos/s0458.jpg",
+    "id": "flaggmast-1",
+    "image": "photos/flaggmast-1.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4122,8 +4122,8 @@
     "raw": "Flaggmast. Bild 2."
   },
   {
-    "id": "s0459",
-    "image": "photos/s0459.jpg",
+    "id": "flaggmast-2",
+    "image": "photos/flaggmast-2.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4131,8 +4131,8 @@
     "raw": "Flaggmast. Bild 3."
   },
   {
-    "id": "s0460",
-    "image": "photos/s0460.jpg",
+    "id": "flaggmast-3",
+    "image": "photos/flaggmast-3.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4140,8 +4140,8 @@
     "raw": "Flaggmast. Bild 4."
   },
   {
-    "id": "s0461",
-    "image": "photos/s0461.jpg",
+    "id": "flaggmast-4",
+    "image": "photos/flaggmast-4.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4149,8 +4149,8 @@
     "raw": "Flaggmast. Bild 5."
   },
   {
-    "id": "s0462",
-    "image": "photos/s0462.jpg",
+    "id": "flaggmast-5",
+    "image": "photos/flaggmast-5.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4158,8 +4158,8 @@
     "raw": "Flaggmast. Bild 6."
   },
   {
-    "id": "s0463",
-    "image": "photos/s0463.jpg",
+    "id": "flaggmast-6",
+    "image": "photos/flaggmast-6.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4167,8 +4167,8 @@
     "raw": "Flaggmast. Bild 7."
   },
   {
-    "id": "s0464",
-    "image": "photos/s0464.jpg",
+    "id": "flaggmast-7",
+    "image": "photos/flaggmast-7.jpg",
     "title": "Flaggmast",
     "artist": null,
     "year": null,
@@ -4176,8 +4176,8 @@
     "raw": "Flaggmast. Bild 8."
   },
   {
-    "id": "s0465",
-    "image": "photos/s0465.jpg",
+    "id": "flaggstang-1",
+    "image": "photos/flaggstang-1.jpg",
     "title": "Flaggstång 1",
     "artist": "Bror Chronander",
     "year": "1932",
@@ -4185,8 +4185,8 @@
     "raw": "Flaggstång 1, av  Bror Chronander, 1932. Gustav Adolfs Torg. De ilustrerar Göteborg, dess verksamheter, sjöfart, kultur och ekonomi. Relieferna är gjutna av hovkonstgjutaren Herman Bergman 1932."
   },
   {
-    "id": "s0466",
-    "image": "photos/s0466.jpg",
+    "id": "flaggstang-2",
+    "image": "photos/flaggstang-2.jpg",
     "title": "Flaggstång 2",
     "artist": "Bror Chronander",
     "year": "1932",
@@ -4194,8 +4194,8 @@
     "raw": "Flaggstång 2, av Bror Chronander, 1932. Gustav Adolfs Torg."
   },
   {
-    "id": "s0467",
-    "image": "photos/s0467.jpg",
+    "id": "flaggstang-3",
+    "image": "photos/flaggstang-3.jpg",
     "title": "Flaggstång 3",
     "artist": "Bror Chronander",
     "year": null,
@@ -4203,8 +4203,8 @@
     "raw": "Flaggstång 3, av Bror Chronander. Gustav Adolfs Torg."
   },
   {
-    "id": "s0468",
-    "image": "photos/s0468.jpg",
+    "id": "fredrik-henrik-af-chapman",
+    "image": "photos/fredrik-henrik-af-chapman.jpg",
     "title": "Fredrik Henrik af Chapman",
     "artist": "Eric Rafael-Rådberg",
     "year": "1921",
@@ -4212,8 +4212,8 @@
     "raw": "Fredrik Henrik af Chapman, av Eric Rafael-Rådberg, 1921. Överskeppsbyggmästare, adlad av Gustav III 1772"
   },
   {
-    "id": "s0469",
-    "image": "photos/s0469.jpg",
+    "id": "gustav-ii-adolf",
+    "image": "photos/gustav-ii-adolf.jpg",
     "title": "Gustav II Adolf",
     "artist": "Bengt Erland Fogelberg",
     "year": "1854",
@@ -4221,8 +4221,8 @@
     "raw": "Gustav II Adolf, av Bengt Erland Fogelberg, 1854. Gustav Adolfs torg."
   },
   {
-    "id": "s0470",
-    "image": "photos/s0470.jpg",
+    "id": "handklippt-djur",
+    "image": "photos/handklippt-djur.jpg",
     "title": "Handklippt djur",
     "artist": null,
     "year": null,
@@ -4230,8 +4230,8 @@
     "raw": "Handklippt djur. Seminarieparken, Övre Husargatan."
   },
   {
-    "id": "s0471",
-    "image": "photos/s0471.jpg",
+    "id": "hotellplatsen-jordbrukets-kvinna",
+    "image": "photos/hotellplatsen-jordbrukets-kvinna.jpg",
     "title": "Hotellplatsen. \"Jordbrukets kvinna",
     "artist": "Johan Axel Wetterlund",
     "year": "1922",
@@ -4239,8 +4239,8 @@
     "raw": "Hotellplatsen. \"Jordbrukets kvinna\", av Johan Axel Wetterlund, 1922. "
   },
   {
-    "id": "s0472",
-    "image": "photos/s0472.jpg",
+    "id": "hotellplatsen-sjofartens-kvinna-med-roder",
+    "image": "photos/hotellplatsen-sjofartens-kvinna-med-roder.jpg",
     "title": "Hotellplatsen. \"Sjöfartens kvinna med roder",
     "artist": "Johan Axel Wetterlund",
     "year": "1922",
@@ -4248,8 +4248,8 @@
     "raw": "Hotellplatsen. \"Sjöfartens kvinna med roder\", av Johan Axel Wetterlund. 1922. "
   },
   {
-    "id": "s0473",
-    "image": "photos/s0473.jpg",
+    "id": "hotellplatsen-teknikens-kvinna",
+    "image": "photos/hotellplatsen-teknikens-kvinna.jpg",
     "title": "Hotellplatsen. \"Teknikens kvinna",
     "artist": "Johan Axel Wetterlund",
     "year": "1922",
@@ -4257,8 +4257,8 @@
     "raw": "Hotellplatsen. \"Teknikens kvinna\", av Johan Axel Wetterlund, 1922. "
   },
   {
-    "id": "s0474",
-    "image": "photos/s0474.jpg",
+    "id": "hotellplatsen-handelskvinna-med-penningspung",
+    "image": "photos/hotellplatsen-handelskvinna-med-penningspung.jpg",
     "title": "Hotellplatsen.\"Handelskvinna med penningspung",
     "artist": "Johan Axel Wetterlund",
     "year": "1922",
@@ -4266,8 +4266,8 @@
     "raw": "Hotellplatsen.\"Handelskvinna med penningspung\", av Johan Axel Wetterlund. 1922."
   },
   {
-    "id": "s0475",
-    "image": "photos/s0475.jpg",
+    "id": "hugo-hammar",
+    "image": "photos/hugo-hammar.jpg",
     "title": "Hugo Hammar",
     "artist": "Eric Rafael-Rådberg",
     "year": "1949",
@@ -4275,8 +4275,8 @@
     "raw": "Hugo Hammar, av Eric Rafael-Rådberg, 1949. Skeppsbyggare och grundare av Götaverken."
   },
   {
-    "id": "s0476",
-    "image": "photos/s0476.jpg",
+    "id": "jens-mathiasson",
+    "image": "photos/jens-mathiasson.jpg",
     "title": "Jens Mathiasson",
     "artist": "Konstepidemin",
     "year": null,
@@ -4284,8 +4284,8 @@
     "raw": "Jens Mathiasson, grundare av Konstepidemin."
   },
   {
-    "id": "s0477",
-    "image": "photos/s0477.jpg",
+    "id": "john-ericsson",
+    "image": "photos/john-ericsson.jpg",
     "title": "John Ericsson",
     "artist": "Ingel Fallstedt",
     "year": "1890",
@@ -4293,8 +4293,8 @@
     "raw": "John Ericsson, av Ingel Fallstedt, 1890. JE var uppfinnare och konstruerade bl.a. båtpropellern och krigsfartyget \"Monitor\" under amerikanska inbördeskriget."
   },
   {
-    "id": "s0478",
-    "image": "photos/s0478.jpg",
+    "id": "karl-gerhard",
+    "image": "photos/karl-gerhard.jpg",
     "title": "Karl Gerhard",
     "artist": "Carina Ari",
     "year": null,
@@ -4302,8 +4302,8 @@
     "raw": "Karl Gerhard, av Carina Ari, Lorensbergsparken."
   },
   {
-    "id": "s0479",
-    "image": "photos/s0479.jpg",
+    "id": "karl-ix",
+    "image": "photos/karl-ix.jpg",
     "title": "Karl IX",
     "artist": "John Börjesson",
     "year": "1904",
@@ -4311,8 +4311,8 @@
     "raw": "Karl IX, av John Börjesson, 1904.  Kungsportplatsen."
   },
   {
-    "id": "s0480",
-    "image": "photos/s0480.jpg",
+    "id": "kanguru",
+    "image": "photos/kanguru.jpg",
     "title": "Känguru",
     "artist": "Torsten Renqvist",
     "year": "2013",
@@ -4320,8 +4320,8 @@
     "raw": "Känguru, av Torsten Renqvist, 2013. Kyrkbyn."
   },
   {
-    "id": "s0481",
-    "image": "photos/s0481.jpg",
+    "id": "kulturhuset-kaken",
+    "image": "photos/kulturhuset-kaken.jpg",
     "title": "Kulturhuset Kåken",
     "artist": "Henrietta Kozica",
     "year": null,
@@ -4329,8 +4329,8 @@
     "raw": "Kulturhuset Kåken, av Henrietta Kozica. Härlanda Park, Kålltorpsgatan 2."
   },
   {
-    "id": "s0482",
-    "image": "photos/s0482.jpg",
+    "id": "lejon-i-brons",
+    "image": "photos/lejon-i-brons.jpg",
     "title": "Lejon i brons",
     "artist": "Camilla Bergman",
     "year": "1991",
@@ -4338,8 +4338,8 @@
     "raw": "Lejon i brons, av Camilla Bergman, 1991. Lejontrappan, Stora Hamnkanalen. Gustav Adolfs Torg."
   },
   {
-    "id": "s0483",
-    "image": "photos/s0483.jpg",
+    "id": "marmorintarsia",
+    "image": "photos/marmorintarsia.jpg",
     "title": "Marmorintarsia",
     "artist": "Endre Nemes",
     "year": "1955",
@@ -4347,8 +4347,8 @@
     "raw": "Marmorintarsia, av Endre Nemes, 1955. Axel Dahlströms Torg."
   },
   {
-    "id": "s0484",
-    "image": "photos/s0484.jpg",
+    "id": "minnesten-over-sven-adolf-hedlund",
+    "image": "photos/minnesten-over-sven-adolf-hedlund.jpg",
     "title": "Minnesten över Sven Adolf Hedlund",
     "artist": null,
     "year": "1821",
@@ -4356,8 +4356,8 @@
     "raw": "Minnesten över Sven Adolf Hedlund, 1821-1900. Redaktör och politiker.Sommarboende i Bjurslätt och hedrad 1928 med namngivningen \"S.A. Hedlunds Park\" vid Slätta Damm i Tolered."
   },
   {
-    "id": "s0485",
-    "image": "photos/s0485.jpg",
+    "id": "monument-till-minne-av-de-63-offren-for",
+    "image": "photos/monument-till-minne-av-de-63-offren-for.jpg",
     "title": "Monument till minne av de 63 offren för Backabranden 28:29 oktoberg 1998",
     "artist": "de 63 offren för Backabranden 28:29 oktoberg 1998",
     "year": "1998",
@@ -4365,8 +4365,8 @@
     "raw": "Monument till minne av de 63 offren för Backabranden 28:29 oktoberg 1998. Av Claes Hake."
   },
   {
-    "id": "s0486",
-    "image": "photos/s0486.jpg",
+    "id": "mosaik-johanna-tymark",
+    "image": "photos/mosaik-johanna-tymark.jpg",
     "title": "Mosaik",
     "artist": "Johanna Tymark",
     "year": null,
@@ -4374,8 +4374,8 @@
     "raw": "Mosaik, av Johanna Tymark, Siriusgatan, Bergsjön."
   },
   {
-    "id": "s0487",
-    "image": "photos/s0487.jpg",
+    "id": "muralmalning",
+    "image": "photos/muralmalning.jpg",
     "title": "Muralmålning",
     "artist": "Christofer \"Sagie\" Siewertz-Svedjeby",
     "year": null,
@@ -4383,8 +4383,8 @@
     "raw": "Muralmålning, av Christofer \"Sagie\" Siewertz-Svedjeby. Rymdtorget, Bergsjön."
   },
   {
-    "id": "s0488",
-    "image": "photos/s0488.jpg",
+    "id": "olof-wijk-den-aldre",
+    "image": "photos/olof-wijk-den-aldre.jpg",
     "title": "Olof Wijk den äldre",
     "artist": null,
     "year": "1785",
@@ -4392,8 +4392,8 @@
     "raw": "Olof Wijk den äldre, 1785-1856. Engagerad affärsman och politiker, talman i Riksdagen 1850-51. Drivande kraft bakom beslutet att anlägga Nya Allén."
   },
   {
-    "id": "s0489",
-    "image": "photos/s0489.jpg",
+    "id": "ornament-i-sten",
+    "image": "photos/ornament-i-sten.jpg",
     "title": "Ornament i sten",
     "artist": null,
     "year": null,
@@ -4401,8 +4401,8 @@
     "raw": "Ornament i sten, Hvitfeldtska Gymnasiet, Röhssgatan, Lorensberg."
   },
   {
-    "id": "s0490",
-    "image": "photos/s0490.jpg",
+    "id": "oscar-kjellberg",
+    "image": "photos/oscar-kjellberg.jpg",
     "title": "Oscar Kjellberg",
     "artist": "Arvid Brythe",
     "year": "1957",
@@ -4410,8 +4410,8 @@
     "raw": "Oscar Kjellberg, diabas av Arvid Brythe, 1957. Grundare av ESAB. Sjöfartsmuseet."
   },
   {
-    "id": "s0491",
-    "image": "photos/s0491.jpg",
+    "id": "pelikaner",
+    "image": "photos/pelikaner.jpg",
     "title": "Pelikaner",
     "artist": null,
     "year": "2025",
@@ -4419,8 +4419,8 @@
     "raw": "Pelikaner, lekparken Plikta 2025. Slottsskogen."
   },
   {
-    "id": "s0492",
-    "image": "photos/s0492.jpg",
+    "id": "poseidon-1931",
+    "image": "photos/poseidon-1931.jpg",
     "title": "Poseidon 1931",
     "artist": "Carl Milles",
     "year": "1931",
@@ -4428,8 +4428,8 @@
     "raw": "Poseidon 1931, av Carl Milles."
   },
   {
-    "id": "s0493",
-    "image": "photos/s0493.jpg",
+    "id": "raoul-wallenberg-2",
+    "image": "photos/raoul-wallenberg-2.jpg",
     "title": "Raoul Wallenberg",
     "artist": "Charlotte Gyllenhammar",
     "year": "2007",
@@ -4437,8 +4437,8 @@
     "raw": "Raoul Wallenberg, av Charlotte Gyllenhammar, 2007. Haga Kyrkoplan."
   },
   {
-    "id": "s0494",
-    "image": "photos/s0494.jpg",
+    "id": "reliefer-pa-fastigheten-transatlantics-sodra",
+    "image": "photos/reliefer-pa-fastigheten-transatlantics-sodra.jpg",
     "title": "Reliefer på fastigheten Transatlantics södra vägg",
     "artist": "Wilhelm Henning",
     "year": "1942",
@@ -4446,8 +4446,8 @@
     "raw": "Reliefer på fastigheten Transatlantics södra vägg, av Wilhelm Henning. 1942-43."
   },
   {
-    "id": "s0495",
-    "image": "photos/s0495.jpg",
+    "id": "robert-jonsvik",
+    "image": "photos/robert-jonsvik.jpg",
     "title": "Robert Jonsvik",
     "artist": "Konstepidemin",
     "year": null,
@@ -4455,8 +4455,8 @@
     "raw": "Robert Jonsvik, grundare av Konstepidemin."
   },
   {
-    "id": "s0496",
-    "image": "photos/s0496.jpg",
+    "id": "rohsska-museet",
+    "image": "photos/rohsska-museet.jpg",
     "title": "Röhsska Museet",
     "artist": "botanikern Thorild Wulff i samband med insamlandet av östasiatiska kulturföremål",
     "year": "1912",
@@ -4464,8 +4464,8 @@
     "raw": "Röhsska Museet,  \"Två Lejon\" skickade till Göteborg 1912-13 från Kina av botanikern Thorild Wulff i samband med insamlandet av östasiatiska kulturföremål. Orginalen finns inne på museet, lejonen vid ingången är kopioar."
   },
   {
-    "id": "s0497",
-    "image": "photos/s0497.jpg",
+    "id": "s-a-hedlund",
+    "image": "photos/s-a-hedlund.jpg",
     "title": "S",
     "artist": "Per Hasselberg 1906",
     "year": "1852",
@@ -4473,8 +4473,8 @@
     "raw": "S.A. Hedlund, publicist - huvudredaktör för Göteborgs Handels- och Sjöfartstidning mellan 1852-1900. Riksdagsman och kommunalpolitiker. Byst av Per Hasselberg 1906."
   },
   {
-    "id": "s0498",
-    "image": "photos/s0498.jpg",
+    "id": "sarad-amason",
+    "image": "photos/sarad-amason.jpg",
     "title": "Sårad Amason",
     "artist": "antik skulptur av Polykleitos",
     "year": null,
@@ -4482,8 +4482,8 @@
     "raw": "Sårad Amason, kopia av antik skulptur av Polykleitos.Konstmuseet."
   },
   {
-    "id": "s0499",
-    "image": "photos/s0499.jpg",
+    "id": "scrafitto",
+    "image": "photos/scrafitto.jpg",
     "title": "Scrafitto",
     "artist": "Kjell-Åke Gerinder:Jim Berggren",
     "year": "1988",
@@ -4491,8 +4491,8 @@
     "raw": "Scrafitto, av Kjell-Åke Gerinder:Jim Berggren. 1988. Bellmansgatan 3."
   },
   {
-    "id": "s0500",
-    "image": "photos/s0500.jpg",
+    "id": "skulptur-av-claes-hake-bildradiogatan",
+    "image": "photos/skulptur-av-claes-hake-bildradiogatan.jpg",
     "title": "Skulptur av Claes Hake",
     "artist": "Claes Hake",
     "year": null,
@@ -4500,8 +4500,8 @@
     "raw": "Skulptur av Claes Hake, Bildradiogatan 28, Järnbrott."
   },
   {
-    "id": "s0501",
-    "image": "photos/s0501.jpg",
+    "id": "skulptur-av-claes-hake-1",
+    "image": "photos/skulptur-av-claes-hake-1.jpg",
     "title": "Skulptur av Claes Hake",
     "artist": "Claes Hake",
     "year": null,
@@ -4509,8 +4509,8 @@
     "raw": "Skulptur av Claes Hake. Skulpturgrupp ,Lilla Bommen."
   },
   {
-    "id": "s0502",
-    "image": "photos/s0502.jpg",
+    "id": "skulptur-av-claes-hake-2",
+    "image": "photos/skulptur-av-claes-hake-2.jpg",
     "title": "Skulptur av Claes Hake",
     "artist": "Claes Hake",
     "year": null,
@@ -4518,8 +4518,8 @@
     "raw": "Skulptur av Claes Hake. Skulpturgrupp, Lilla Bommen."
   },
   {
-    "id": "s0503",
-    "image": "photos/s0503.jpg",
+    "id": "skulptur-med-stolar-lilla-dammen-i-slottsskogen",
+    "image": "photos/skulptur-med-stolar-lilla-dammen-i-slottsskogen.jpg",
     "title": "Skulptur med stolar, lilla dammen i Slottsskogen",
     "artist": "Evelina Nilsson Åhrman",
     "year": "2009",
@@ -4527,8 +4527,8 @@
     "raw": "Skulptur med stolar, lilla dammen i Slottsskogen, av Evelina Nilsson Åhrman, elev på Domens Konstskola.2009."
   },
   {
-    "id": "s0504",
-    "image": "photos/s0504.jpg",
+    "id": "skulptur-pal-svensson",
+    "image": "photos/skulptur-pal-svensson.jpg",
     "title": "Skulptur",
     "artist": "Pål Svensson",
     "year": null,
@@ -4536,8 +4536,8 @@
     "raw": "Skulptur, av Pål Svensson. Kastellgatan 7, Linnéstaden."
   },
   {
-    "id": "s0505",
-    "image": "photos/s0505.jpg",
+    "id": "skulptur-roland-boren",
+    "image": "photos/skulptur-roland-boren.jpg",
     "title": "Skulptur",
     "artist": "Roland Borén",
     "year": null,
@@ -4545,8 +4545,8 @@
     "raw": "Skulptur, av Roland Borén. Konstepidemin."
   },
   {
-    "id": "s0506",
-    "image": "photos/s0506.jpg",
+    "id": "skulpturer-av-carl-gustav-qvarnstrom-idogheten",
+    "image": "photos/skulpturer-av-carl-gustav-qvarnstrom-idogheten.jpg",
     "title": "Skulpturer av Carl Gustav Qvarnström - \"Idogheten",
     "artist": "Carl Gustav Qvarnström - \"Idogheten",
     "year": "1849",
@@ -4554,8 +4554,8 @@
     "raw": "Skulpturer av Carl Gustav Qvarnström - \"Idogheten, Lyckan, Handeln, Sjöfarten, Rikedomen, Industrin\". 1849. Börshuset, Gustav Adolfs Torg."
   },
   {
-    "id": "s0507",
-    "image": "photos/s0507.jpg",
+    "id": "skultur-av-claes-hake",
+    "image": "photos/skultur-av-claes-hake.jpg",
     "title": "Skultur av Claes Hake",
     "artist": "Claes Hake",
     "year": null,
@@ -4563,8 +4563,8 @@
     "raw": "Skultur av Claes Hake. Skulpturgrupp, Lilla Bommen."
   },
   {
-    "id": "s0508",
-    "image": "photos/s0508.jpg",
+    "id": "slipad-sten",
+    "image": "photos/slipad-sten.jpg",
     "title": "Slipad sten",
     "artist": null,
     "year": null,
@@ -4572,8 +4572,8 @@
     "raw": "Slipad sten, Gothia Towers, Mässans Gata 24."
   },
   {
-    "id": "s0509",
-    "image": "photos/s0509.jpg",
+    "id": "spjutbararen",
+    "image": "photos/spjutbararen.jpg",
     "title": "Spjutbäraren",
     "artist": "antik skulptur av Polykleitos",
     "year": null,
@@ -4581,8 +4581,8 @@
     "raw": "Spjutbäraren, kopia av antik skulptur av Polykleitos. Konstmuseet."
   },
   {
-    "id": "s0510",
-    "image": "photos/s0510.jpg",
+    "id": "stora-djur",
+    "image": "photos/stora-djur.jpg",
     "title": "Stora djur",
     "artist": null,
     "year": null,
@@ -4590,8 +4590,8 @@
     "raw": "Stora djur, träskulpturer i lekparken, Botaniska Trädgråden."
   },
   {
-    "id": "s0511",
-    "image": "photos/s0511.jpg",
+    "id": "tecken-pa-stenar",
+    "image": "photos/tecken-pa-stenar.jpg",
     "title": "Tecken på stenar",
     "artist": "Joakim Stampe",
     "year": "2022",
@@ -4599,8 +4599,8 @@
     "raw": "Tecken på stenar, av Joakim Stampe, 2022. Rävstensvägen, Donsö."
   },
   {
-    "id": "s0512",
-    "image": "photos/s0512.jpg",
+    "id": "till-minne-av-2000-svenska-sjoman-som-foll-offer",
+    "image": "photos/till-minne-av-2000-svenska-sjoman-som-foll-offer.jpg",
     "title": "Till minne av 2000 svenska sjömän som föll offer för krigshandlingar mellan 1939-1945",
     "artist": "2000 svenska sjömän som föll offer för krigshandlingar mellan 1939-1945",
     "year": "1997",
@@ -4608,8 +4608,8 @@
     "raw": "Till minne av 2000 svenska sjömän som föll offer för krigshandlingar mellan 1939-1945. Skulptur av Lars Klein, 1997. Lilla Bommens torg."
   },
   {
-    "id": "s0513",
-    "image": "photos/s0513.jpg",
+    "id": "torgny-segerstedt-monumentet",
+    "image": "photos/torgny-segerstedt-monumentet.jpg",
     "title": "Torgny Segerstedt-monumentet",
     "artist": "Ivar Johnsson",
     "year": "1955",
@@ -4617,8 +4617,8 @@
     "raw": "Torgny Segerstedt-monumentet, av Ivar Johnsson. 1955. Vasaplatsen."
   },
   {
-    "id": "s0514",
-    "image": "photos/s0514.jpg",
+    "id": "traskulptur-pa-vagg",
+    "image": "photos/traskulptur-pa-vagg.jpg",
     "title": "Träskulptur på vägg",
     "artist": "Baengt Dimming",
     "year": null,
@@ -4626,8 +4626,8 @@
     "raw": "Träskulptur på vägg,av Baengt Dimming. Masthuggsterassen 4."
   },
   {
-    "id": "s0515",
-    "image": "photos/s0515.jpg",
+    "id": "traskulptur-masthuggsliden-5",
+    "image": "photos/traskulptur-masthuggsliden-5.jpg",
     "title": "Träskulptur, Masthuggsliden 5",
     "artist": "Baengt Dimming",
     "year": null,
@@ -4635,8 +4635,8 @@
     "raw": "Träskulptur, Masthuggsliden 5, av Baengt Dimming."
   },
   {
-    "id": "s0516",
-    "image": "photos/s0516.jpg",
+    "id": "ursmyckning",
+    "image": "photos/ursmyckning.jpg",
     "title": "Ursmyckning",
     "artist": "Pål Svensson",
     "year": null,
@@ -4644,8 +4644,8 @@
     "raw": "Ursmyckning, av Pål Svensson. Gångtunnel från Centralstationen till Nordstan."
   },
   {
-    "id": "s0517",
-    "image": "photos/s0517.jpg",
+    "id": "utan-titel-arne-jones",
+    "image": "photos/utan-titel-arne-jones.jpg",
     "title": "Utan titel",
     "artist": "Arne Jones",
     "year": null,
@@ -4653,8 +4653,8 @@
     "raw": "Utan titel, av Arne Jones. Bildradiogatan 59:61, Järnbrott."
   },
   {
-    "id": "s0518",
-    "image": "photos/s0518.jpg",
+    "id": "utan-titel-jan-steen",
+    "image": "photos/utan-titel-jan-steen.jpg",
     "title": "Utan titel",
     "artist": "Jan Steen",
     "year": "1972",
@@ -4662,8 +4662,8 @@
     "raw": "Utan titel, av Jan Steen, 1972. Föreningsgatan 18. Vasastaden."
   },
   {
-    "id": "s0519",
-    "image": "photos/s0519.jpg",
+    "id": "utan-titel-nils-olof-bonnier",
+    "image": "photos/utan-titel-nils-olof-bonnier.jpg",
     "title": "Utan titel",
     "artist": "Nils Olof Bonnier",
     "year": "1968",
@@ -4671,8 +4671,8 @@
     "raw": "Utan titel, verk av Nils Olof Bonnier, 1968. Pilegården Askim."
   },
   {
-    "id": "s0520",
-    "image": "photos/s0520.jpg",
+    "id": "utsmyckning",
+    "image": "photos/utsmyckning.jpg",
     "title": "Utsmyckning",
     "artist": "Pål Svensson 1986",
     "year": "1986",
@@ -4680,8 +4680,8 @@
     "raw": "Utsmyckning, av Pål Svensson 1986. Gångtunneln från Centralstationen till Nordstan."
   },
   {
-    "id": "s0521",
-    "image": "photos/s0521.jpg",
+    "id": "vattenkanna",
+    "image": "photos/vattenkanna.jpg",
     "title": "Vattenkanna",
     "artist": "Kjell Friberg",
     "year": "2011",
@@ -4689,8 +4689,8 @@
     "raw": "Vattenkanna, av Kjell Friberg, 2011. Gåva till Botaniska Trädgårdens Vänner. "
   },
   {
-    "id": "s0522",
-    "image": "photos/s0522.jpg",
+    "id": "vaggmalning-av-ana-maria-ortiz",
+    "image": "photos/vaggmalning-av-ana-maria-ortiz.jpg",
     "title": "Väggmålning av Ana Maria Ortiz",
     "artist": "Ana Maria Ortiz",
     "year": "2016",
@@ -4698,8 +4698,8 @@
     "raw": "Väggmålning av Ana Maria Ortiz, 2016. Härlanda Park, Kålltorpsgatan 2."
   },
   {
-    "id": "s0523",
-    "image": "photos/s0523.jpg",
+    "id": "vaggmalning-av-tony-sjoman",
+    "image": "photos/vaggmalning-av-tony-sjoman.jpg",
     "title": "Väggmålning av Tony Sjöman",
     "artist": "Tony Sjöman",
     "year": "2021",
@@ -4707,8 +4707,8 @@
     "raw": "Väggmålning av Tony Sjöman, 2021, Lorensbergsparken."
   },
   {
-    "id": "s0524",
-    "image": "photos/s0524.jpg",
+    "id": "vaggmalning",
+    "image": "photos/vaggmalning.jpg",
     "title": "Väggmålning",
     "artist": null,
     "year": null,
@@ -4716,8 +4716,8 @@
     "raw": "Väggmålning, Såggatan 62, Majorna. Konstnär?"
   },
   {
-    "id": "s0525",
-    "image": "photos/s0525.jpg",
+    "id": "vaggmalning-mary-kudasheva",
+    "image": "photos/vaggmalning-mary-kudasheva.jpg",
     "title": "Väggmålning",
     "artist": "Mary Kudasheva",
     "year": null,
@@ -4725,8 +4725,8 @@
     "raw": "Väggmålning, av Mary Kudasheva. Kjellmansgatan 1."
   },
   {
-    "id": "s0526",
-    "image": "photos/s0526.jpg",
+    "id": "vaggmalning-pascal-lambert-kalouf",
+    "image": "photos/vaggmalning-pascal-lambert-kalouf.jpg",
     "title": "Väggmålning",
     "artist": "Pascal Lambert Kalouf",
     "year": null,
@@ -4734,8 +4734,8 @@
     "raw": "Väggmålning, av Pascal Lambert Kalouf, fransk gatukonstnär. Övre Husargatan 2."
   },
   {
-    "id": "s0527",
-    "image": "photos/s0527.jpg",
+    "id": "vardtradet",
+    "image": "photos/vardtradet.jpg",
     "title": "Vårdträdet",
     "artist": "Lars Stocks",
     "year": null,
@@ -4743,8 +4743,8 @@
     "raw": "Vårdträdet, av Lars Stocks, Dalheimers hus, Majorna."
   },
   {
-    "id": "s0528",
-    "image": "photos/s0528.jpg",
+    "id": "victor-hasselblad",
+    "image": "photos/victor-hasselblad.jpg",
     "title": "Victor Hasselblad",
     "artist": "Eino Hanski:Ulf Celen",
     "year": "2006",
@@ -4752,8 +4752,8 @@
     "raw": "Victor Hasselblad, av Eino Hanski:Ulf Celen, 2006. Götaplatsen."
   },
   {
-    "id": "s0529",
-    "image": "photos/s0529.jpg",
+    "id": "viktor-rydberg",
+    "image": "photos/viktor-rydberg.jpg",
     "title": "Viktor Rydberg",
     "artist": null,
     "year": "1825",
@@ -4761,8 +4761,8 @@
     "raw": "Viktor Rydberg, 1825-1895. Författare, skald, journalist, språkvårdare, religionsfilosof, översättare, kulturhistoriker, tecknare. Mausoleum, invigd 1900. Östra Kyrkogården, Redbergsplatsen."
   },
   {
-    "id": "s0530",
-    "image": "photos/s0530.jpg",
+    "id": "vita-bjorn",
+    "image": "photos/vita-bjorn.jpg",
     "title": "Vita Björn",
     "artist": null,
     "year": null,
