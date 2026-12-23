@@ -1,0 +1,26 @@
+:root {
+  --ink: #1c1a17;
+  --paper: #f6f1e7;
+  --accent: #b3542c;
+  --accent-dark: #8a3e1f;
+  --line: #d9cdb8;
+  font-family: 'Georgia', 'Iowan Old Style', ui-serif, serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  overflow: hidden;
+}

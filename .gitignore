@@ -1,0 +1,8 @@
+# Originals stay local; the site uses webapp/public/photos
+raw photos/
+
+node_modules/
+dist/
+__pycache__/
+.DS_Store
+.env*

@@ -1,0 +1,2376 @@
+{
+  "\"\"Alligatorn\", vid stora dammen, Slottssskogen. Skulpturen är ett projekt av Chalmers betongkurs.": null,
+  "\"Bengts Motorsågskonst.\" Förskolan, Annedalsskolan": null,
+  "\"Det organiska växandet och det icke-organiska\". Trädgårdsföreningen": {
+    "lat": 57.7050956,
+    "lon": 11.9751435,
+    "display_name": "Trädgårdsföreningen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4376968782224089,
+    "matched_query": "Trädgårdsföreningen, Göteborg"
+  },
+  "\"Från klar himmel\", av Jill Lindström och Peter Kruse. Konstepidemin, 1997.": {
+    "lat": 57.6904566,
+    "lon": 11.9567644,
+    "display_name": "Konstepidemin, Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 13, Sverige",
+    "importance": 0.18929199030239088,
+    "matched_query": "Konstepidemin, 1997, Göteborg"
+  },
+  "\"Johnsons-huset\", Östra Hamngatan 7. Skulptur av Stig Blomberg, ca 1960.": null,
+  "\"Katt-flicka-fjäril\", av Petra Borén, Askims Torg, 2000.": null,
+  "\"Kämpebron\", från Västra Hamngatan till Norra Hamngatan. Smidesornament och bro av arkitekt Arvid Fuhre, 1925.": {
+    "lat": 57.7059051,
+    "lon": 11.9628994,
+    "display_name": "Kämpebron, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 13, Sverige",
+    "importance": 0.2507397701059262,
+    "matched_query": "\"Kämpebron\", Göteborg"
+  },
+  "\"Känslorna\", av Andreas Samuelsson, Oljekvarnsgatan 22, Majorna. 2024.": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "2024, Göteborg"
+  },
+  "\"SVEA\", takskulptur på Elite Plaza Hotel. Västra Hamngatan 3. Inköpt i Berlin av husets arklitekt Emil Melander 1889. ": {
+    "lat": 57.7051298,
+    "lon": 11.9628279,
+    "display_name": "Elite Plaza, 3, Västra Hamngatan, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 13, Sverige",
+    "importance": 0.12743869505990896,
+    "matched_query": "Västra Hamngatan 3, Göteborg"
+  },
+  "\"Utsupet\", sa Wadman. Vasaparken": {
+    "lat": 57.6984032,
+    "lon": 11.9715566,
+    "display_name": "Vasaparken, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.2432038182346074,
+    "matched_query": "Vasaparken, Göteborg"
+  },
+  "(En sund själ i en sund kropp). Okänd konstnär. Lars Israel Wahlmans väg, Slottssskogsvallen": null,
+  "-1856. Engagerad affärsman och politiker, talman i Riksdagen 1850-51. Drivande kraft bakom beslutet att anlägga Nya Allén": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "-1856, Göteborg"
+  },
+  "-1895. Författare, skald, journalist, språkvårdare, religionsfilosof, översättare, kulturhistoriker, tecknare. Mausoleum, invigd 1900. Östra Kyrkogården, Redbergsplatsen": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "-1895, Göteborg"
+  },
+  "-1900. Redaktör och politiker.Sommarboende i Bjurslätt och hedrad 1928 med namngivningen \"S.A. Hedlunds Park\" vid Slätta Damm i Tolered": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "-1900, Göteborg"
+  },
+  "-1930.Spelmansplatsen. Kålltorp": {
+    "lat": 57.7152948,
+    "lon": 12.0211277,
+    "display_name": "Spelmansplatsen, Kålltorp, Härlanda, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 52, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "-1930.Spelmansplatsen. Kålltorp, Göteborg"
+  },
+  "-1991. Stadshusplan, Mölndal": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "-1991, Göteborg"
+  },
+  "-43": {
+    "lat": 57.5983673,
+    "lon": 11.936808,
+    "display_name": "43, Brottkärrs Röseväg, Billdal, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 58, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "-43, Göteborg"
+  },
+  "-52. Diagnosvägen 10, Östra Sjukhuset": {
+    "lat": 57.6727216,
+    "lon": 11.9046607,
+    "display_name": "52, Ringblommegatan, Rud, Grimmered, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 426 68, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "-52, Göteborg"
+  },
+  "-talet. Kungstorget 5. Konstapeln satte muraren i arrest, muraren hämnades med ett leende självporträtt medan polisen beskrivs som barsk och osympatisk": {
+    "lat": 57.7037458,
+    "lon": 11.9674421,
+    "display_name": "5, Kungstorget, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 17, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kungstorget 5, Göteborg"
+  },
+  "ACMI Studios Husarum. Brygga vid Klippand": null,
+  "Acaciagården 21, Gårdsten": null,
+  "Acasiagården 18, Gårdsten": null,
+  "Adventsparken, Kortedala": {
+    "lat": 57.7595758,
+    "lon": 12.0351675,
+    "display_name": "Adventsparken, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Adventsparken, Kortedala, Göteborg"
+  },
+  "Adventsvägen 1, Kortedala": {
+    "lat": 57.7582542,
+    "lon": 12.035814,
+    "display_name": "Kortedala museum, 1, Adventsvägen, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 43, Sverige",
+    "importance": 0.11734328469919902,
+    "matched_query": "Adventsvägen 1, Kortedala, Göteborg"
+  },
+  "Adventsvägen 8, Kortedala": {
+    "lat": 57.7590749,
+    "lon": 12.0343351,
+    "display_name": "Adventsvägen, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 43, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Adventsvägen 8, Kortedala, Göteborg"
+  },
+  "Akaciagården 13, Angered": {
+    "lat": 57.8053137,
+    "lon": 12.0241951,
+    "display_name": "Akaciagården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Akaciagården 13, Göteborg"
+  },
+  "Allén": {
+    "lat": 57.7005144,
+    "lon": 11.9517456,
+    "display_name": "Nya Allén, Pustervik, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 03, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Allén, Göteborg"
+  },
+  "Allhelgonagatan 9, Kortedala": {
+    "lat": 57.7610582,
+    "lon": 12.0379865,
+    "display_name": "9, Allhelgonagatan, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 13, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Allhelgonagatan 9, Kortedala, Göteborg"
+  },
+  "Allmänna Vägen 49, Majorna": {
+    "lat": 57.6957852,
+    "lon": 11.9261726,
+    "display_name": "Allmänna Vägen, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 60, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Allmänna Vägen 49, Majorna, Göteborg"
+  },
+  "Almgården 7, Gårdsten": {
+    "lat": 57.799653,
+    "lon": 12.0269472,
+    "display_name": "Almgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 40, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Almgården 7, Göteborg"
+  },
+  "Aluminium och ljus. Lars Israel Wahlmans väg 31. Slottskogsvallen": {
+    "lat": 57.6788821,
+    "lon": 11.9373405,
+    "display_name": "Lars Israel Wahlmans Väg, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 76, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Lars Israel Wahlmans väg 31, Göteborg"
+  },
+  "Amund Grefvegatan 9, Landala": null,
+  "Angereds Stadspark": {
+    "lat": 57.7952912,
+    "lon": 12.0559088,
+    "display_name": "Angereds Stadspark, Angereds Centrum, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Angereds Stadspark, Göteborg"
+  },
+  "Annas Gård 1. Högsbohöjd": {
+    "lat": 57.6726463,
+    "lon": 11.9177518,
+    "display_name": "1, Annas Gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 85, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Annas Gård 1. Högsbohöjd, Göteborg"
+  },
+  "Annas Gård 13, Högsbohöjd": {
+    "lat": 57.6725637,
+    "lon": 11.9191737,
+    "display_name": "13, Annas Gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 85, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Annas Gård 13, Högsbohöjd, Göteborg"
+  },
+  "Annas Gård, Högsbohöjd": {
+    "lat": 57.6723335,
+    "lon": 11.9187285,
+    "display_name": "Annas Gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Annas Gård, Högsbohöjd, Göteborg"
+  },
+  "Annedal": {
+    "lat": 57.692221,
+    "lon": 11.9583646,
+    "display_name": "Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Annedal, Göteborg"
+  },
+  "Antik fontän i brons, inhandlad i Japan. Gåva till Botaniska Trädgården från Erik L. Magnus, ingenjör , ekonom": null,
+  "Askgården 20, Gårdsten": {
+    "lat": 57.8007017,
+    "lon": 12.0257303,
+    "display_name": "Askgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Askgården 20, Göteborg"
+  },
+  "Askim. Askåkersplan 2": {
+    "lat": 57.6331131,
+    "lon": 11.9364776,
+    "display_name": "2, Askåkersplan, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 463 43, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Askåkersplan 2, Göteborg"
+  },
+  "Aspgården 62, Gårdsten": {
+    "lat": 57.8096744,
+    "lon": 12.0242969,
+    "display_name": "Aspgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 42, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Aspgården 62, Göteborg"
+  },
+  "Aspgården, Gårdsten": {
+    "lat": 57.8096744,
+    "lon": 12.0242969,
+    "display_name": "Aspgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 42, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Aspgården, Göteborg"
+  },
+  "August Kobb, eldsjäl i skapandet av Slottsskogen. Bysten huggen av Christian Eriksson, 1905.": {
+    "lat": 57.6842432,
+    "lon": 11.9441735,
+    "display_name": "August Kobb, Slottsskogspromenaden, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 19, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "August Kobb, Göteborg"
+  },
+  "Av Claes Hake": null,
+  "Avenyn, Hotell Park": {
+    "lat": 57.6992273,
+    "lon": 11.9765002,
+    "display_name": "Kungsportsavenyen, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 36, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Avenyn, Göteborg"
+  },
+  "Axel Dahlströms Torg": {
+    "lat": 57.6710112,
+    "lon": 11.9272185,
+    "display_name": "Axel Dahlströms Torg, Högsbotorp, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 80, Sverige",
+    "importance": 0.23992860907835414,
+    "matched_query": "Axel Dahlströms Torg, Göteborg"
+  },
+  "Äldreboende. Dr.Allards Gata 51-19. Guldheden": {
+    "lat": 57.6790817,
+    "lon": 11.9750449,
+    "display_name": "Doktor Allards Gata, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 24, Sverige",
+    "importance": 0.10540294855860563,
+    "matched_query": "Allards Gata 51-19, Göteborg"
+  },
+  "Århusgatan 2, Bräcke": {
+    "lat": 57.7032538,
+    "lon": 11.9035434,
+    "display_name": "Århusgatan, Pölsebo, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 67, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Århusgatan 2, Bräcke, Göteborg"
+  },
+  "Årtal okänd. Kungsparken": {
+    "lat": 57.7003911,
+    "lon": 11.9629216,
+    "display_name": "Kungsparken, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.3294460664555125,
+    "matched_query": "Kungsparken, Göteborg"
+  },
+  "Backa Teater, Lärdomsgatan 1-3, Lindholmen": {
+    "lat": 57.7059179,
+    "lon": 11.9360436,
+    "display_name": "Backa Teater, 1C, Lärdomsgatan, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 56, Sverige",
+    "importance": 0.3054111172263137,
+    "matched_query": "Backa Teater, Göteborg"
+  },
+  "Badvädersgatan 3, Biskopsgården": {
+    "lat": 57.7257131,
+    "lon": 11.8964895,
+    "display_name": "3, Badvädersgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 38, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Badvädersgatan 3, Biskopsgården, Göteborg"
+  },
+  "Bankogatan 26-28, Högsbotorp": {
+    "lat": 57.6710605,
+    "lon": 11.9256326,
+    "display_name": "Bankogatan, Högsbotorp, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 42, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bankogatan 26-28, Högsbotorp, Göteborg"
+  },
+  "Barken Beatrices gata 38-40, Västra Sannegårdshamnen": {
+    "lat": 57.7048961,
+    "lon": 11.9239304,
+    "display_name": "Barken Beatrices Gata, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 60, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Barken Beatrices gata 38-40, Göteborg"
+  },
+  "Barken Beatrices gata 40. Västra Sannegårdshamnen": {
+    "lat": 57.7063444,
+    "lon": 11.9221237,
+    "display_name": "Barken Beatrices Gata, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 60, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Barken Beatrices gata 40, Göteborg"
+  },
+  "Barken Beatrices gata, Sannegården": {
+    "lat": 57.7056414,
+    "lon": 11.9239367,
+    "display_name": "Barken Beatrices Gata, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 60, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Barken Beatrices gata, Sannegården, Göteborg"
+  },
+  "Barken Beatrices gatan 38-40, Västra Sannegårdshamnen": null,
+  "Barytongatan 9, Kaverös. V. Frölunda": {
+    "lat": 57.6635898,
+    "lon": 11.9192985,
+    "display_name": "9, Barytongatan, Kaverös, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 38, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Barytongatan 9, Kaverös, Göteborg"
+  },
+  "Bastionplatsen": null,
+  "Bältespännarparken:Kungsportsavenyn": null,
+  "Bältesspännarparken:Kungsportsavenyn": null,
+  "Bellmansgatan 3": {
+    "lat": 57.6985036,
+    "lon": 11.9640698,
+    "display_name": "Bellmansgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 24, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bellmansgatan 3, Göteborg"
+  },
+  "Bengts Motorsågskonst. Förskolan, Annedalsskolan": null,
+  "Bengts Motorsågskonst. Grevegårdsvägen 216, Tynnered": {
+    "lat": 57.6415383,
+    "lon": 11.89856,
+    "display_name": "216, Grevegårdsvägen, Tynnered, Kannebäck, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 61, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Grevegårdsvägen 216, Tynnered, Göteborg"
+  },
+  "Bergsgårdsgärdet 89. Hjällbo": {
+    "lat": 57.7691171,
+    "lon": 12.0188028,
+    "display_name": "89B, Bergsgårdsgärdet, Hjällbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 32, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Bergsgårdsgärdet 89. Hjällbo, Göteborg"
+  },
+  "Bernadotte-gymnasiet, Skånegatan 18": null,
+  "Bernhards Gränd 16, Biskopsgården": {
+    "lat": 57.7345755,
+    "lon": 11.8970075,
+    "display_name": "Bernhards Gränd, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bernhards Gränd 16, Göteborg"
+  },
+  "Beväringsgatan 13, Kviberg": {
+    "lat": 57.7401387,
+    "lon": 12.0285784,
+    "display_name": "Beväringsgatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 27, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Beväringsgatan 13, Kviberg, Göteborg"
+  },
+  "Beväringsgatan 5, Kviberg": {
+    "lat": 57.7401387,
+    "lon": 12.0285784,
+    "display_name": "Beväringsgatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 27, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Beväringsgatan 5, Kviberg, Göteborg"
+  },
+  "Bild på perforerad aluminium vid Jazzklubben Nerfertiti. Lärovägsgatan 1": null,
+  "Bildradiogatan 27, Järnbrott": {
+    "lat": 57.6568553,
+    "lon": 11.9289124,
+    "display_name": "27, Bildradiogatan, Järnbrott, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Bildradiogatan 27, Järnbrott, Göteborg"
+  },
+  "Bildradiogatan 28, Järnbrott": {
+    "lat": 57.6566819,
+    "lon": 11.9261482,
+    "display_name": "28, Bildradiogatan, Järnbrott, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Bildradiogatan 28, Järnbrott, Göteborg"
+  },
+  "Bildradiogatan 59:61, Järnbrott": {
+    "lat": 57.659409,
+    "lon": 11.9321003,
+    "display_name": "Bildradiogatan, Järnbrott, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 72, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bildradiogatan 59:61, Järnbrott, Göteborg"
+  },
+  "Biomediciska Institutionen, Sahlgrenska": null,
+  "Birger Jarlsgatan 3, Majorna": {
+    "lat": 57.6844468,
+    "lon": 11.9237669,
+    "display_name": "3, Birger Jarlsgatan, Kungsladugård, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 69, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Birger Jarlsgatan 3, Göteborg"
+  },
+  "Bjurslätts Torg": {
+    "lat": 57.7294853,
+    "lon": 11.9268231,
+    "display_name": "Bjurslätts Torg, Slätta Damm, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 26, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Bjurslätts Torg, Göteborg"
+  },
+  "Blå Stråket 7. Sahlgrenska sjukhuset": {
+    "lat": 57.6823397,
+    "lon": 11.9624443,
+    "display_name": "7, Blå stråket, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 45, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Blå Stråket 7, Göteborg"
+  },
+  "Bokgården 27, Gårdsten": {
+    "lat": 57.8056852,
+    "lon": 12.0244695,
+    "display_name": "Bokgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Bokgården 27, Göteborg"
+  },
+  "Bollplansgatan 1, Hjällbo": {
+    "lat": 57.7673204,
+    "lon": 12.0256468,
+    "display_name": "Bollplansgatan, Hjällbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 33, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bollplansgatan 1, Hjällbo, Göteborg"
+  },
+  "Bondegärdet 49, Hjällbo": {
+    "lat": 57.7703763,
+    "lon": 12.0277281,
+    "display_name": "Bondegärdet, Hjällbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 33, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bondegärdet 49, Hjällbo, Göteborg"
+  },
+  "Botaniska Trädgården": {
+    "lat": 57.6801174,
+    "lon": 11.9540754,
+    "display_name": "Botaniska trädgården, 22A, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 19, Sverige",
+    "importance": 0.4294998771350777,
+    "matched_query": "Botaniska Trädgården, Göteborg"
+  },
+  "Börshuset, Gustav Adolfs Torg": null,
+  "Brunns- parken": null,
+  "Brunnsbotorget": {
+    "lat": 57.728318,
+    "lon": 11.9706343,
+    "display_name": "Brunnsbotorget, Brunnsbo, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 422 42, Sverige",
+    "importance": 0.12743869505990896,
+    "matched_query": "Brunnsbotorget, Göteborg"
+  },
+  "Brunnsparken": {
+    "lat": 57.7068093,
+    "lon": 11.9691756,
+    "display_name": "Brunnsparken, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.38037835405938786,
+    "matched_query": "Brunnsparken, Göteborg"
+  },
+  "Bryggan Eriksberg": null,
+  "Burgårdens Utbildningscentrum": null,
+  "Bymolnsgatan 7, Biskopsgården": {
+    "lat": 57.7348566,
+    "lon": 11.8994234,
+    "display_name": "7, Bymolnsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Bymolnsgatan 7, Göteborg"
+  },
+  "Campus Linné, Seminariegatan 1, Annedal": {
+    "lat": 57.6914082,
+    "lon": 11.9560277,
+    "display_name": "Studietorget Campus Linné, 1D, Seminariegatan, Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 13, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Campus Linné, Göteborg"
+  },
+  "Centralstationen": {
+    "lat": 57.7076908,
+    "lon": 11.9730128,
+    "display_name": "Centralstationen, Stampgatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 03, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Centralstationen, Göteborg"
+  },
+  "Chalmers": {
+    "lat": 57.6897462,
+    "lon": 11.9765259,
+    "display_name": "Chalmers Tekniska Högskola, Johannebergsgatan, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 405 30, Sverige",
+    "importance": 0.530721975336089,
+    "matched_query": "Chalmers, Göteborg"
+  },
+  "Chalmers Samhällsbyggnad": null,
+  "Chalmers Tvärgata 3": {
+    "lat": 57.6898139,
+    "lon": 11.9796133,
+    "display_name": "Chalmers Tvärgata, Johanneberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 58, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Chalmers Tvärgata 3, Göteborg"
+  },
+  "Chapmans Torg": {
+    "lat": 57.6937456,
+    "lon": 11.9197722,
+    "display_name": "Chapmans Torg, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.13618373728802152,
+    "matched_query": "Chapmans Torg, Göteborg"
+  },
+  "Dalheimers hus, Majorna": {
+    "lat": 57.689702,
+    "lon": 11.9182784,
+    "display_name": "Dalheimers hus, 12, Slottsskogsgatan, Kungsladugård, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 53, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Dalheimers hus, Göteborg"
+  },
+  "Diagnosvägen 10, Östra Sjukhuset": {
+    "lat": 57.7224485,
+    "lon": 12.0511209,
+    "display_name": "Simulatorcentrum i Väst, 10, Diagnosvägen, Smörslätten, Björkekärr, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 76, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Diagnosvägen 10, Göteborg"
+  },
+  "Doktor Fries Torg, Guldheden": {
+    "lat": 57.6838035,
+    "lon": 11.9716835,
+    "display_name": "Doktor Fries Torg, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Doktor Fries Torg, Guldheden, Göteborg"
+  },
+  "Domkyrkan": {
+    "lat": 57.7045442,
+    "lon": 11.9653066,
+    "display_name": "Göteborgs domkyrka, 10B, Västra Hamngatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 17, Sverige",
+    "importance": 0.42790132098722905,
+    "matched_query": "Domkyrkan, Göteborg"
+  },
+  "Domkyrkoplan": null,
+  "Donerad till staden av Caroline Wijk. Pelare med skulptur är placerad vid Konstmuseet": null,
+  "Dr. Allards Gata 5. Guldheden": {
+    "lat": 57.6790817,
+    "lon": 11.9750449,
+    "display_name": "Doktor Allards Gata, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 24, Sverige",
+    "importance": 0.10540294855860563,
+    "matched_query": "Allards Gata 5, Göteborg"
+  },
+  "Dr. Allards Gata. Södra Guldheden": {
+    "lat": 57.6809939,
+    "lon": 11.9822882,
+    "display_name": "Guldheden Södra, Gibraltargatan, Krokslätt, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 79, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Södra Guldheden, Göteborg"
+  },
+  "Dr. Billquist Gata 3. Guldhedsdalen": {
+    "lat": 57.6831375,
+    "lon": 11.967941,
+    "display_name": "Guldhedsdalen, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Guldhedsdalen, Göteborg"
+  },
+  "Dr. Wengbergs Gata 16-21, Guldheden": {
+    "lat": 57.678559,
+    "lon": 11.9732766,
+    "display_name": "Doktor Wengbergs Gata, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 24, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Wengbergs Gata 16-21, Guldheden, Göteborg"
+  },
+  "Drottningtorget": {
+    "lat": 57.707926,
+    "lon": 11.97315,
+    "display_name": "Drottningtorget, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.35263345776344923,
+    "matched_query": "Drottningtorget, Göteborg"
+  },
+  "Dunfins Gata 22, Selma Lagerlöfs Torg, Hisings Backa": {
+    "lat": 57.7502715,
+    "lon": 11.9833743,
+    "display_name": "Dunfins Gata, Backatorp, Skälltorp, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 422 48, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Dunfins Gata 22, Göteborg"
+  },
+  "Egnahemsgatan 7, Landala": null,
+  "Eketrägatan 15. Kyrkbyn": {
+    "lat": 57.7127432,
+    "lon": 11.9087833,
+    "display_name": "15, Eketrägatan, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 73, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Eketrägatan 15. Kyrkbyn, Göteborg"
+  },
+  "Eketrägatan 23": {
+    "lat": 57.7090589,
+    "lon": 11.9066085,
+    "display_name": "Eketrägatan, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 73, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Eketrägatan 23, Göteborg"
+  },
+  "Ekgården 44, Gårdsten": {
+    "lat": 57.8075963,
+    "lon": 12.024669,
+    "display_name": "Ekgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 42, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Ekgården 44, Göteborg"
+  },
+  "Engelbrektsgatan 33": {
+    "lat": 57.6977184,
+    "lon": 11.9751575,
+    "display_name": "33, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Engelbrektsgatan 33, Göteborg"
+  },
+  "Entrén Liseberg. (kopia)": null,
+  "Entrén till Konstmuseet": null,
+  "Entrén, Gamla Ullevi": {
+    "lat": 57.7108777,
+    "lon": 11.9693133,
+    "display_name": "Norra entrén, Hisingsbron, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Entrén, Göteborg"
+  },
+  "Entrén, Nya Ullevi": {
+    "lat": 57.7108777,
+    "lon": 11.9693133,
+    "display_name": "Norra entrén, Hisingsbron, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Entrén, Göteborg"
+  },
+  "Erik Dahlberg, Aschebergsgatan": {
+    "lat": 57.6950588,
+    "lon": 11.9714817,
+    "display_name": "Erik Dahlberg, Erik Dahlbergstrappan, Landala, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 31, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Erik Dahlberg, Göteborg"
+  },
+  "Eriksberg": {
+    "lat": 57.7028288,
+    "lon": 11.9156608,
+    "display_name": "Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Eriksberg, Göteborg"
+  },
+  "Eriksbo Östergärde 1-14": {
+    "lat": 57.7719605,
+    "lon": 12.0444486,
+    "display_name": "Eriksbo Östergärde, Eriksbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 34, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Eriksbo Östergärde 1-14, Göteborg"
+  },
+  "Eriksbo Östergärde 15-17": {
+    "lat": 57.7719605,
+    "lon": 12.0444486,
+    "display_name": "Eriksbo Östergärde, Eriksbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 34, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Eriksbo Östergärde 15-17, Göteborg"
+  },
+  "Eriksbo Västergärde 34": {
+    "lat": 57.7718165,
+    "lon": 12.0403461,
+    "display_name": "34, Eriksbo Västergärde, Eriksbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 34, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Eriksbo Västergärde 34, Göteborg"
+  },
+  "Eriksbo, Östergärde 4": {
+    "lat": 57.7712537,
+    "lon": 12.0405709,
+    "display_name": "Eriksbo, Nordost, Göteborgs Stad, Västra Götalands län, 424 34, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Eriksbo, Göteborg"
+  },
+  "Esperantoplatsen": {
+    "lat": 57.7023923,
+    "lon": 11.9558344,
+    "display_name": "Esperantoplatsen, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.16273786379520622,
+    "matched_query": "Esperantoplatsen, Göteborg"
+  },
+  "Fagottgatan 4, V. Frölunda": {
+    "lat": 57.6587627,
+    "lon": 11.9171311,
+    "display_name": "4, Fagottgatan, Ruddalen, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 39, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Fagottgatan 4, V, Göteborg"
+  },
+  "Färjenäsparken": {
+    "lat": 57.6972459,
+    "lon": 11.904048,
+    "display_name": "Färjenäsparken, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.11734328469919902,
+    "matched_query": "Färjenäsparken, Göteborg"
+  },
+  "Figur. Paprikagatan, Lövgärdet": {
+    "lat": 57.8192234,
+    "lon": 12.0319083,
+    "display_name": "Paprikagatan, Lövgärdet, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 47, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Paprikagatan, Lövgärdet, Göteborg"
+  },
+  "Fiolgatan 4, V. Frölunda": {
+    "lat": 57.6609356,
+    "lon": 11.9134373,
+    "display_name": "4, Fiolgatan, Ruddalen, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 41, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Fiolgatan 4, V, Göteborg"
+  },
+  "Fisketorget, Pustervik": null,
+  "Flaggmast. Bild 2": null,
+  "Flaggmast. Bild 3": null,
+  "Flaggmast. Bild 4": null,
+  "Flaggmast. Bild 5": null,
+  "Flaggmast. Bild 6": null,
+  "Flaggmast. Bild 7": null,
+  "Flaggmast. Bild 8": null,
+  "Forskningsgången 6, Lindholmen": {
+    "lat": 57.7064101,
+    "lon": 11.9370748,
+    "display_name": "Forskningsgången, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 56, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Forskningsgången 6, Lindholmen, Göteborg"
+  },
+  "Föreningsgatan 16": {
+    "lat": 57.6952346,
+    "lon": 11.9662602,
+    "display_name": "16A, Föreningsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 27, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Föreningsgatan 16, Göteborg"
+  },
+  "Föreningsgatan 18. Vasastaden": {
+    "lat": 57.695376,
+    "lon": 11.9669393,
+    "display_name": "18A, Föreningsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 27, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Föreningsgatan 18. Vasastaden, Göteborg"
+  },
+  "Förskola vid Levgrensvägen 3. Katrinelund": {
+    "lat": 57.7041676,
+    "lon": 11.9880737,
+    "display_name": "Stora Katrinelund, Katrinelundsstigen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 402 25, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Katrinelund, Göteborg"
+  },
+  "Förskola, Södra Victoriagatan 45, Landala": {
+    "lat": 57.7140435,
+    "lon": 12.0567703,
+    "display_name": "Ny förskola Smörslottsgatan 69, Skatås, Björkekärr, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Förskola, Göteborg"
+  },
+  "Förskolan Polar,Syster Ainas Gata 2, Guldheden": null,
+  "Första Majgatan 2, Kortedala": null,
+  "Förvaltningen för kretslopp och vatten. Gamlestadsvägen 317, Alelyckan": null,
+  "Framnäsgatan 35, Krokslätt": {
+    "lat": 57.6830976,
+    "lon": 11.9883392,
+    "display_name": "35, Framnäsgatan, Krokslätt, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 80, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Framnäsgatan 35, Krokslätt, Göteborg"
+  },
+  "Fräntorpsgatan 10": {
+    "lat": 57.726688,
+    "lon": 12.0517943,
+    "display_name": "Fräntorpsgatan, Torpa, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 76, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Fräntorpsgatan 10, Göteborg"
+  },
+  "Fredrikas Gård 11, Högsbohöjd": {
+    "lat": 57.672503,
+    "lon": 11.9166087,
+    "display_name": "11, Fredrikas Gård, Elins gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 83, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Fredrikas Gård 11, Högsbohöjd, Göteborg"
+  },
+  "Fridkullagatan 19, Krokslätt": {
+    "lat": 57.6848633,
+    "lon": 11.9848107,
+    "display_name": "Fridkullagatan, Krokslätt, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 59, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Fridkullagatan 19, Krokslätt, Göteborg"
+  },
+  "Frölunda Torg": {
+    "lat": 57.6527834,
+    "lon": 11.9115297,
+    "display_name": "Frölunda Torg, Mandolingatan, Västra Frölunda, Frölunda Torg, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 45, Sverige",
+    "importance": 0.21337448257116948,
+    "matched_query": "Frölunda Torg, Göteborg"
+  },
+  "Gamla Rådhusets innergård, Gustav Adolfs Torg": null,
+  "Garage med ljussatta mässingsplåtar. Syster Estrid gata 2-4, Guldheden": null,
+  "Gatenhielmska Trädgården. Bangatan 1-9": {
+    "lat": 57.6986895,
+    "lon": 11.9346774,
+    "display_name": "Bangatan, Masthugget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 63, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Bangatan 1-9, Göteborg"
+  },
+  "Gathenhielmska reservatet": null,
+  "Gångtunnel från Centralstationen till Nordstan": null,
+  "Gåva till Botaniska Trädgårdens Vänner": null,
+  "Gitarrgatans Förskola, Gitarrgatan 5, V. Fröunda": null,
+  "Glasmästaregatan 4-6, Krokslätt": {
+    "lat": 57.6813793,
+    "lon": 11.9910684,
+    "display_name": "Glasmästaregatan, Krokslätt, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 62, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Glasmästaregatan 4-6, Krokslätt, Göteborg"
+  },
+  "Götaplatsen": {
+    "lat": 57.697123,
+    "lon": 11.9799552,
+    "display_name": "Götaplatsen, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4039139493366902,
+    "matched_query": "Götaplatsen, Göteborg"
+  },
+  "Göteborg Energi": {
+    "lat": 57.7239,
+    "lon": 12.035,
+    "display_name": "Göteborg Energi, Uddeholmsgatan, Torpa, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 75, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Göteborg Energi, Göteborg"
+  },
+  "Göteborgs Tingsrätt": {
+    "lat": 57.7066665,
+    "lon": 11.9823289,
+    "display_name": "Göteborgs tingsrätt, 15, Ullevigatan, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 39, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Göteborgs Tingsrätt, Göteborg"
+  },
+  "Göteborgs Universitet, Vasaplatsen": {
+    "lat": 57.6864579,
+    "lon": 11.9589874,
+    "display_name": "Göteborgs universitet, Vasaplatsen, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 26, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Göteborgs Universitet, Göteborg"
+  },
+  "Granitskulptur vid Kulturhuset Kåken i Härlanda Park, Kålltorpsgatan 2": null,
+  "Grevegårdsvägen 40-60, Tynnered": {
+    "lat": 57.6373703,
+    "lon": 11.8980152,
+    "display_name": "Grevegårdsvägen, Tynnered, Önnered, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 63, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Grevegårdsvägen 40-60, Tynnered, Göteborg"
+  },
+  "Gröna Stråket, Sahlgrenska": {
+    "lat": 57.6831633,
+    "lon": 11.9575971,
+    "display_name": "Gröna stråket, Medicinareberget, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 46, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Gröna Stråket, Göteborg"
+  },
+  "Grundare av ESAB. Sjöfartsmuseet": {
+    "lat": 57.699182,
+    "lon": 11.9320963,
+    "display_name": "Sjöfartsmuseet Akvariet, 1-3, Karl Johansgatan, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 59, Sverige",
+    "importance": 0.3508056963223209,
+    "matched_query": "Sjöfartsmuseet, Göteborg"
+  },
+  "Guldhedsgatan 5 c": {
+    "lat": 57.6857977,
+    "lon": 11.9648137,
+    "display_name": "Guldhedsgatan, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 22, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Guldhedsgatan 5 c, Göteborg"
+  },
+  "Guldhedstorget 1": {
+    "lat": 57.6891249,
+    "lon": 11.9672746,
+    "display_name": "Tempo Guldheden, 1, Guldhedstorget, Norra Guldheden, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Guldhedstorget 1, Göteborg"
+  },
+  "Gustav Adolfs Torg": {
+    "lat": 57.7077764,
+    "lon": 11.9673129,
+    "display_name": "Lejontrappan/Gustav Adolfs Torg (7), Östra Hamngatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 05, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Gustav Adolfs Torg, Göteborg"
+  },
+  "Gustav Adolfs Torg. De ilustrerar Göteborg, dess verksamheter, sjöfart, kultur och ekonomi. Relieferna är gjutna av hovkonstgjutaren Herman Bergman 1932": {
+    "lat": 57.7077764,
+    "lon": 11.9673129,
+    "display_name": "Lejontrappan/Gustav Adolfs Torg (7), Östra Hamngatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 05, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Gustav Adolfs Torg, Göteborg"
+  },
+  "Gustav Adolfs torg": {
+    "lat": 57.7077764,
+    "lon": 11.9673129,
+    "display_name": "Lejontrappan/Gustav Adolfs Torg (7), Östra Hamngatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 05, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Gustav Adolfs torg, Göteborg"
+  },
+  "Haga": {
+    "lat": 57.6983524,
+    "lon": 11.9558136,
+    "display_name": "Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Haga, Göteborg"
+  },
+  "Haga Kyrkoplan": {
+    "lat": 57.6983454,
+    "lon": 11.9617733,
+    "display_name": "Haga Kyrkoplan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 405 21, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Haga Kyrkoplan, Göteborg"
+  },
+  "Haga Nygata 19": {
+    "lat": 57.6983949,
+    "lon": 11.9574006,
+    "display_name": "Haga Trätoffelfabrik, 19, Haga Nygata, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 01, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Haga Nygata 19, Göteborg"
+  },
+  "Haga kyrkoplan": {
+    "lat": 57.6983454,
+    "lon": 11.9617733,
+    "display_name": "Haga Kyrkoplan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 405 21, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Haga kyrkoplan, Göteborg"
+  },
+  "Hammarkullen": {
+    "lat": 57.7800406,
+    "lon": 12.0366009,
+    "display_name": "Hammarkullen, Hammarkulletorget, Hammarkullen, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 35, Sverige",
+    "importance": 0.2548773901198179,
+    "matched_query": "Hammarkullen, Göteborg"
+  },
+  "Hammarkullen Park": null,
+  "Hammarparken, Hammarkullen": {
+    "lat": 57.7798222,
+    "lon": 12.0334636,
+    "display_name": "Hammarparken, Hammarkullen, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Hammarparken, Hammarkullen, Göteborg"
+  },
+  "Handelshögskolan": {
+    "lat": 57.696179,
+    "lon": 11.9624549,
+    "display_name": "Handelshögskolan, Västergatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 405 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Handelshögskolan, Göteborg"
+  },
+  "Handklippt djur. Seminarieparken, Övre Husargatan": null,
+  "Härlanda Park, Kålltorpsgatan 2": {
+    "lat": 57.7173338,
+    "lon": 12.0171976,
+    "display_name": "Härlanda Park, Kålltorp, Härlanda, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 52, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Härlanda Park, Göteborg"
+  },
+  "Herkulesgatan 1, Kvillebäcken": {
+    "lat": 57.7197238,
+    "lon": 11.9506644,
+    "display_name": "1, Herkulesgatan, Backaplan, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 01, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Herkulesgatan 1, Kvillebäcken, Göteborg"
+  },
+  "Hjällbogärdet 4-6. Trädet samlar in energi genom 20 små solpaneler på bladen": {
+    "lat": 57.7698372,
+    "lon": 12.034298,
+    "display_name": "Hjällbogärdet, Eriksbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 34, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hjällbogärdet 4-6, Göteborg"
+  },
+  "Holländareplatsen, Gamlestaden": {
+    "lat": 57.7295268,
+    "lon": 12.0116847,
+    "display_name": "Holländareplatsen, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 01, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Holländareplatsen, Gamlestaden, Göteborg"
+  },
+  "Hotell Novotel, Klippan": null,
+  "Hotellplatsen. \"Jordbrukets kvinna\", av Johan Axel Wetterlund, 1922. ": {
+    "lat": 57.7072499,
+    "lon": 11.9716134,
+    "display_name": "Hotellplatsen, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 06, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hotellplatsen, Göteborg"
+  },
+  "Hotellplatsen. \"Sjöfartens kvinna med roder\", av Johan Axel Wetterlund. 1922. ": {
+    "lat": 57.7072499,
+    "lon": 11.9716134,
+    "display_name": "Hotellplatsen, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 06, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hotellplatsen, Göteborg"
+  },
+  "Hotellplatsen. \"Teknikens kvinna\", av Johan Axel Wetterlund, 1922. ": {
+    "lat": 57.7072499,
+    "lon": 11.9716134,
+    "display_name": "Hotellplatsen, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 06, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hotellplatsen, Göteborg"
+  },
+  "Hotellplatsen.\"Handelskvinna med penningspung\", av Johan Axel Wetterlund. 1922.": {
+    "lat": 57.7072499,
+    "lon": 11.9716134,
+    "display_name": "Hotellplatsen, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 06, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hotellplatsen, Göteborg"
+  },
+  "Högsbo Sjukhus, Lilla Kapplandsgatan 4-6, Högsbo": {
+    "lat": 57.6670829,
+    "lon": 11.9310321,
+    "display_name": "Högsbo sjukhus, Lilla Kapplandsgatan, Flatås, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 80, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Högsbo Sjukhus, Göteborg"
+  },
+  "Husargatan 24, Haga": {
+    "lat": 57.6975047,
+    "lon": 11.9592418,
+    "display_name": "Husargatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 96, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Husargatan 24, Haga, Göteborg"
+  },
+  "Husargatan 39, Haga": {
+    "lat": 57.696599,
+    "lon": 11.9585605,
+    "display_name": "39, Husargatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 22, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Husargatan 39, Haga, Göteborg"
+  },
+  "Huvudentrén, Gamla Ullevi": null,
+  "Inägogatan 25, Kyrkbyn": {
+    "lat": 57.713725,
+    "lon": 11.9123756,
+    "display_name": "25B, Inägogatan, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 74, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Inägogatan 25, Kyrkbyn, Göteborg"
+  },
+  "Insti-tutet för stress-medicin, Carl Skottbergs gata 22": null,
+  "JE var uppfinnare och konstruerade bl.a. båtpropellern och krigsfartyget \"Monitor\" under amerikanska inbördeskriget": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "a, Göteborg"
+  },
+  "Järntorget": {
+    "lat": 57.6998935,
+    "lon": 11.952503,
+    "display_name": "Järntorget, Pustervik, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 03, Sverige",
+    "importance": 0.3876315200642101,
+    "matched_query": "Järntorget, Göteborg"
+  },
+  "Jens Mathiasson, grundare av Konstepidemin.": null,
+  "Johan Eillins Gata 3, Göteborg Energi": null,
+  "Jordhyttegatan 2, Majorna": {
+    "lat": 57.6836277,
+    "lon": 11.9144266,
+    "display_name": "2B, Jordhyttegatan, Sanna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 73, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Jordhyttegatan 2, Göteborg"
+  },
+  "Journalist, politiker, fredsaktivist, försvarare av människorätt. Haga Kyrkoplan": {
+    "lat": 57.6983454,
+    "lon": 11.9617733,
+    "display_name": "Haga Kyrkoplan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 405 21, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Haga Kyrkoplan, Göteborg"
+  },
+  "Jubileumsgåva från Botaniska Trädgårdens Vänner": null,
+  "Julaftonsgatan 2, Kortedala": {
+    "lat": 57.7586039,
+    "lon": 12.0374706,
+    "display_name": "2, Julaftonsgatan, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 13, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Julaftonsgatan 2, Kortedala, Göteborg"
+  },
+  "Julianas Gård 1, Högsbohöjd": {
+    "lat": 57.6716179,
+    "lon": 11.9177647,
+    "display_name": "1, Julianas Gård, Elins gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 85, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Julianas Gård 1, Högsbohöjd, Göteborg"
+  },
+  "Julianska Gatan 16, Kortedala": {
+    "lat": 57.7493599,
+    "lon": 12.0247554,
+    "display_name": "16, Julianska Gatan, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 09, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Julianska Gatan 16, Kortedala, Göteborg"
+  },
+  "Kaggeledsgatan 36, Torpa": {
+    "lat": 57.7216843,
+    "lon": 12.0346994,
+    "display_name": "Kaggeleds Vård- och omsorgsboende, 36, Kaggeledsgatan, Kålltorp, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 74, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kaggeledsgatan 36, Torpa, Göteborg"
+  },
+  "Kaggeledstorget 1-3, Torpa": {
+    "lat": 57.7230024,
+    "lon": 12.035016,
+    "display_name": "Kaggeledstorget, Torpa, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 74, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kaggeledstorget 1-3, Torpa, Göteborg"
+  },
+  "Kalendervägen 28, Kortedala": {
+    "lat": 57.751689,
+    "lon": 12.0356965,
+    "display_name": "28, Kalendervägen, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kalendervägen 28, Kortedala, Göteborg"
+  },
+  "Kalendervägen 32-34, Kortedala": {
+    "lat": 57.7513652,
+    "lon": 12.0359981,
+    "display_name": "Kalendervägen, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kalendervägen 32-34, Kortedala, Göteborg"
+  },
+  "Kalendervägen 34, Kortedala": {
+    "lat": 57.7530604,
+    "lon": 12.03693,
+    "display_name": "34, Kalendervägen, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kalendervägen 34, Kortedala, Göteborg"
+  },
+  "Kalendervägen 34-36, Kortedala": {
+    "lat": 57.7513652,
+    "lon": 12.0359981,
+    "display_name": "Kalendervägen, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kalendervägen 34-36, Kortedala, Göteborg"
+  },
+  "Kaneltordet 3, Gårdsten": null,
+  "Kaptensgatan 14, Majorna": {
+    "lat": 57.6969162,
+    "lon": 11.9295069,
+    "display_name": "14A, Kaptensgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 59, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kaptensgatan 14, Majorna, Göteborg"
+  },
+  "Karl Johansskolan, Majorna": {
+    "lat": 57.694778,
+    "lon": 11.9295939,
+    "display_name": "Karl Johansskolan, 22, Amiralitetsgatan, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 40, Sverige",
+    "importance": 0.14389741120638372,
+    "matched_query": "Karl Johansskolan, Göteborg"
+  },
+  "Kasernplatsen": null,
+  "Kaserntorget": {
+    "lat": 57.7029978,
+    "lon": 11.961548,
+    "display_name": "Kaserntorget, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 18, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kaserntorget, Göteborg"
+  },
+  "Kastellgatan 7, Linnéstaden": {
+    "lat": 57.6945572,
+    "lon": 11.95548,
+    "display_name": "Galleri Uddenberg, 7, Kastellgatan, Kommendantsängen, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 07, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kastellgatan 7, Göteborg"
+  },
+  "Kastenjegården 3, Gårdsten": null,
+  "Kastenjegården, Gårdsten": null,
+  "Keillers Park, Kville": {
+    "lat": 57.7164388,
+    "lon": 11.9343559,
+    "display_name": "Keillers park, Rambergsstaden, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 01, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Keillers Park, Göteborg"
+  },
+  "Kemigården, Chalmers": {
+    "lat": 57.6904875,
+    "lon": 11.9772125,
+    "display_name": "Kemigården, Johanneberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Kemigården, Göteborg"
+  },
+  "Kjellmansgatan 1": {
+    "lat": 57.6983742,
+    "lon": 11.9376108,
+    "display_name": "Kjellmansgatan, Masthugget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 63, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kjellmansgatan 1, Göteborg"
+  },
+  "Klippan": {
+    "lat": 57.6908617,
+    "lon": 11.9102734,
+    "display_name": "Klippan, Kungsladugård, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 48, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Klippan, Göteborg"
+  },
+  "Klippträdgården, Botaniska Trädgården": {
+    "lat": 57.6783262,
+    "lon": 11.954289,
+    "display_name": "Klippträdgården, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 19, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Klippträdgården, Göteborg"
+  },
+  "Kobbegårds-vägen 11, Askim": {
+    "lat": 57.6428751,
+    "lon": 11.9401115,
+    "display_name": "Kobbegårdsvägen, Pilegården, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 34, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kobbegårds-vägen 11, Askim, Göteborg"
+  },
+  "Konstepidemin": {
+    "lat": 57.6904566,
+    "lon": 11.9567644,
+    "display_name": "Konstepidemin, Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 13, Sverige",
+    "importance": 0.18929199030239088,
+    "matched_query": "Konstepidemin, Göteborg"
+  },
+  "Konstmuseet": null,
+  "Kopia av original i Berlin. Trädgårdsföreningen": {
+    "lat": 57.7050956,
+    "lon": 11.9751435,
+    "display_name": "Trädgårdsföreningen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4376968782224089,
+    "matched_query": "Trädgårdsföreningen, Göteborg"
+  },
+  "Korea. Botaniska Trädgården": {
+    "lat": 57.6801174,
+    "lon": 11.9540754,
+    "display_name": "Botaniska trädgården, 22A, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 19, Sverige",
+    "importance": 0.4294998771350777,
+    "matched_query": "Botaniska Trädgården, Göteborg"
+  },
+  "Kortedala Torg": {
+    "lat": 57.7515465,
+    "lon": 12.0317591,
+    "display_name": "Kortedala Torg, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 0.2702882353650111,
+    "matched_query": "Kortedala Torg, Göteborg"
+  },
+  "Kungshöjd, Rosenlund": {
+    "lat": 57.7012634,
+    "lon": 11.9597764,
+    "display_name": "Guidance center Göteborg, Rosenlundsplatsen, Rosenlund, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 20, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kungshöjd, Rosenlund, Göteborg"
+  },
+  "Kungsladugårds-skolan, Majorna": null,
+  "Kungsparken": {
+    "lat": 57.7003911,
+    "lon": 11.9629216,
+    "display_name": "Kungsparken, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.3294460664555125,
+    "matched_query": "Kungsparken, Göteborg"
+  },
+  "Kungsportplatsen": {
+    "lat": 57.7027842,
+    "lon": 11.9712644,
+    "display_name": "Kungsportplatsen/Stora teatern (1), Kungsportsavenyen, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 38, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kungsportplatsen, Göteborg"
+  },
+  "Kungsportsplatsen": {
+    "lat": 57.7043702,
+    "lon": 11.9697598,
+    "display_name": "Kungsportsplatsen, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 22, Sverige",
+    "importance": 0.38815755127900875,
+    "matched_query": "Kungsportsplatsen, Göteborg"
+  },
+  "Kungstorget": {
+    "lat": 57.7031056,
+    "lon": 11.96725,
+    "display_name": "Kungstorget, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 17, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kungstorget, Göteborg"
+  },
+  "Kunskapscentrum, Eriksberg": {
+    "lat": 57.7530612,
+    "lon": 12.0349126,
+    "display_name": "Kortedala kunskapscentrum, Tusenårsgatan, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kunskapscentrum, Göteborg"
+  },
+  "Kunskapsgatan, Lindhomen": {
+    "lat": 57.7044644,
+    "lon": 11.9332196,
+    "display_name": "Kunskapsgatan, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 57, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kunskapsgatan, Göteborg"
+  },
+  "Kustgatan 3": {
+    "lat": 57.6929384,
+    "lon": 11.9163862,
+    "display_name": "3B, Kustgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 56, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kustgatan 3, Göteborg"
+  },
+  "Kustgatan 3. Majorna": {
+    "lat": 57.6929703,
+    "lon": 11.9164402,
+    "display_name": "3A, Kustgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 56, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kustgatan 3. Majorna, Göteborg"
+  },
+  "Kustgatan 3.Majorna": {
+    "lat": 57.6929384,
+    "lon": 11.9163862,
+    "display_name": "3B, Kustgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 56, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kustgatan 3.Majorna, Göteborg"
+  },
+  "Kvibergsskolan": {
+    "lat": 57.7348559,
+    "lon": 12.0369212,
+    "display_name": "Kvibergsskolan, Kvibergsvägen, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 33, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Kvibergsskolan, Göteborg"
+  },
+  "Kvilletorget 18": {
+    "lat": 57.7194301,
+    "lon": 11.9482288,
+    "display_name": "Kvilletorget, Rambergsstaden, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 03, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Kvilletorget 18, Göteborg"
+  },
+  "Kyrkbyn": {
+    "lat": 57.709047,
+    "lon": 11.904928,
+    "display_name": "Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.13341108339055466,
+    "matched_query": "Kyrkbyn, Göteborg"
+  },
+  "Kyrkbytorget": {
+    "lat": 57.7118037,
+    "lon": 11.9073876,
+    "display_name": "Kyrkbytorget, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.1570394422394589,
+    "matched_query": "Kyrkbytorget, Göteborg"
+  },
+  "Kyrkoparken, Redbergsplatsen": null,
+  "Landala Torg": {
+    "lat": 57.6934448,
+    "lon": 11.9711606,
+    "display_name": "Landala Torg, Landala, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 31, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Landala Torg, Göteborg"
+  },
+  "Landalaberget 38": null,
+  "Landsvägsgatan 19, Haga": {
+    "lat": 57.6977329,
+    "lon": 11.9524761,
+    "display_name": "19, Landsvägsgatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 04, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Landsvägsgatan 19, Haga, Göteborg"
+  },
+  "Landsvägsgatan 35, Haga": {
+    "lat": 57.6965554,
+    "lon": 11.9519311,
+    "display_name": "35, Landsvägsgatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 04, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Landsvägsgatan 35, Haga, Göteborg"
+  },
+  "Länkharvsgatan 120, Angered": {
+    "lat": 57.7981868,
+    "lon": 12.0534944,
+    "display_name": "Länkharvsgatan, Rappedalen, Angered, Angereds Centrum, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 65, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Länkharvsgatan 120, Angered, Göteborg"
+  },
+  "Lejontrappan, Stora Hamnkanalen. Gustav Adolfs Torg": {
+    "lat": 57.7077764,
+    "lon": 11.9673129,
+    "display_name": "Lejontrappan/Gustav Adolfs Torg (7), Östra Hamngatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 05, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Gustav Adolfs Torg, Göteborg"
+  },
+  "Lilla Bommen 4b": {
+    "lat": 57.7119435,
+    "lon": 11.968313,
+    "display_name": "4B, Lilla Bommen, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lilla Bommen 4b, Göteborg"
+  },
+  "Lilla Bommens torg": {
+    "lat": 57.7120718,
+    "lon": 11.9662857,
+    "display_name": "Lilla Bommens Torg, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.10540294855860563,
+    "matched_query": "Lilla Bommens torg, Göteborg"
+  },
+  "Lilla Torget": {
+    "lat": 57.7056352,
+    "lon": 11.9620462,
+    "display_name": "Lilla Torget, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.2713361062662927,
+    "matched_query": "Lilla Torget, Göteborg"
+  },
+  "Lillövägen,Lilla Amundön, Hovås": {
+    "lat": 57.5972947,
+    "lon": 11.9162141,
+    "display_name": "Lillövägen, Billdal, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 58, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Lillövägen, Göteborg"
+  },
+  "Lindåshallen, Sjöbacken 1, Billdal": {
+    "lat": 57.5684896,
+    "lon": 11.9388473,
+    "display_name": "Lindåshallen, 1, Sjöbackevägen, Västra Lindås, Billdal, Sydväst, Göteborgs Stad, Västra Götalands län, 427 37, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lindåshallen, Göteborg"
+  },
+  "Lindgården 31, Gårdsten": {
+    "lat": 57.8066354,
+    "lon": 12.024086,
+    "display_name": "Lindgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Lindgården 31, Göteborg"
+  },
+  "Lindgården 37, Gårdsten": {
+    "lat": 57.8066354,
+    "lon": 12.024086,
+    "display_name": "Lindgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Lindgården 37, Göteborg"
+  },
+  "Lindholmen": {
+    "lat": 57.7068593,
+    "lon": 11.934067,
+    "display_name": "Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Lindholmen, Göteborg"
+  },
+  "Lindholmshamnen 19": {
+    "lat": 57.7085204,
+    "lon": 11.9409418,
+    "display_name": "19, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 402 71, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lindholmshamnen 19, Göteborg"
+  },
+  "Lindholmshamnen 19. Lindholmen": {
+    "lat": 57.7085204,
+    "lon": 11.9409418,
+    "display_name": "19, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 402 71, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lindholmshamnen 19. Lindholmen, Göteborg"
+  },
+  "Lindholmshamnen 8": {
+    "lat": 57.7086354,
+    "lon": 11.9421212,
+    "display_name": "8, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 402 71, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lindholmshamnen 8, Göteborg"
+  },
+  "Lindholmspiren": {
+    "lat": 57.7066083,
+    "lon": 11.9409449,
+    "display_name": "Lindholmspiren, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 402 78, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Lindholmspiren, Göteborg"
+  },
+  "Linjespringarens Väg 17, Angered": {
+    "lat": 57.7951643,
+    "lon": 12.0550892,
+    "display_name": "Linjespringarens Väg, Angered, Angereds Centrum, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 65, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Linjespringarens Väg 17, Angered, Göteborg"
+  },
+  "Linnégatan 45": {
+    "lat": 57.693885,
+    "lon": 11.9519755,
+    "display_name": "45, Linnégatan, Kommendantsängen, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 08, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Linnégatan 45, Göteborg"
+  },
+  "Linnéplatsen": {
+    "lat": 57.6896696,
+    "lon": 11.9527459,
+    "display_name": "Linnéplatsen, Medicinareberget, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Linnéplatsen, Göteborg"
+  },
+  "Liseberg": {
+    "lat": 57.6945173,
+    "lon": 11.9936954,
+    "display_name": "Liseberg, 5, Örgrytevägen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 51, Sverige",
+    "importance": 0.474661807552517,
+    "matched_query": "Liseberg, Göteborg"
+  },
+  "Lorensbergparken": null,
+  "Lorensbergsparken": {
+    "lat": 57.6988039,
+    "lon": 11.9796082,
+    "display_name": "Lorensbergsparken, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Lorensbergsparken, Göteborg"
+  },
+  "Lönngården 29, Gårdsten": {
+    "lat": 57.8010634,
+    "lon": 12.0258465,
+    "display_name": "Lönngården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Lönngården 29, Göteborg"
+  },
+  "Lövgärdesgatan-Fänkålsgatan": null,
+  "Lövgärdesvägen-Paprikagatan": null,
+  "Lövgårdsvägen-Vaniljgatan": null,
+  "Lundbyskolan": {
+    "lat": 57.7206732,
+    "lon": 11.9273451,
+    "display_name": "Lundbyskolan, 30, Munkedalsgatan, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 12, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Lundbyskolan, Göteborg"
+  },
+  "Marketenterivägen 1, Kvibergs Park": {
+    "lat": 57.7351017,
+    "lon": 12.0338732,
+    "display_name": "Kompani 415, 1, Marketenterivägen, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 28, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Marketenterivägen 1, Göteborg"
+  },
+  "Masthuggsterassen 4": null,
+  "Masthuggstorget": {
+    "lat": 57.6989475,
+    "lon": 11.9431712,
+    "display_name": "Masthuggstorget, Masthugget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.2763378134411431,
+    "matched_query": "Masthuggstorget, Göteborg"
+  },
+  "Medicinaregatan 3": {
+    "lat": 57.6844152,
+    "lon": 11.9609543,
+    "display_name": "Servicecenter Academicum, 3, Medicinaregatan, Medicinareberget, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 90, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Medicinaregatan 3, Göteborg"
+  },
+  "Minneslunden, Västra kyrkogården": null,
+  "Minnesplats av förintelsen,Bastionsplatsen": null,
+  "Monsungatan 34, Eriksberg": {
+    "lat": 57.6997046,
+    "lon": 11.9079693,
+    "display_name": "34, Monsungatan, Färjenäs, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 66, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Monsungatan 34, Eriksberg, Göteborg"
+  },
+  "Monsungatan 89, Eriksberg": {
+    "lat": 57.6957816,
+    "lon": 11.9052962,
+    "display_name": "89, Monsungatan, Färjenäs, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 68, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Monsungatan 89, Eriksberg, Göteborg"
+  },
+  "Näckrosdammen": {
+    "lat": 57.6950606,
+    "lon": 11.9828857,
+    "display_name": "Näckrosdammen, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.13341108339055466,
+    "matched_query": "Näckrosdammen, Göteborg"
+  },
+  "Nergårdsvägen 53, Askim": {
+    "lat": 57.6427811,
+    "lon": 11.9380067,
+    "display_name": "53, Nergårdsvägen, Pilegården, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 36, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Nergårdsvägen 53, Askim, Göteborg"
+  },
+  "Nilssons Berg 13, Annedal": null,
+  "Norra Dragspelsfaran 20, Frölunda": null,
+  "Norra Fjädermolnsgatan 20, Biskopsgården": {
+    "lat": 57.7348517,
+    "lon": 11.8989201,
+    "display_name": "Norra Fjädermolnsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Norra Fjädermolnsgatan 20, Göteborg"
+  },
+  "Norra Fjädermolnsgatan 24, Biskopsgården": {
+    "lat": 57.7348517,
+    "lon": 11.8989201,
+    "display_name": "Norra Fjädermolnsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Norra Fjädermolnsgatan 24, Göteborg"
+  },
+  "Nya Lundenskolan, Kärralundsgatan 3": {
+    "lat": 57.7073441,
+    "lon": 12.0107891,
+    "display_name": "Nya Lundenskolan, Kärralundsgatan, Prästgårdsängen, Lunden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 71, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Nya Lundenskolan, Göteborg"
+  },
+  "Nya Rosenlundsverket. Stora Badhusgatan": {
+    "lat": 57.7051907,
+    "lon": 11.9586429,
+    "display_name": "Stora Badhusgatan, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 19, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Stora Badhusgatan, Göteborg"
+  },
+  "Olof Pales Plats": null,
+  "Olof Palmes Plats": {
+    "lat": 57.7007587,
+    "lon": 11.9532499,
+    "display_name": "Olof Palmes Plats, Pustervik, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Olof Palmes Plats, Göteborg"
+  },
+  "Olof Palmes Plats, Järntorgsgatan 14. Charles Lindley grundade fackföreningen Svenska Transportarbetarför-bundet och var en av grundarna av Internationells Transportfedera-tionen": {
+    "lat": 57.7007587,
+    "lon": 11.9532499,
+    "display_name": "Olof Palmes Plats, Pustervik, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Olof Palmes Plats, Göteborg"
+  },
+  "Opalparken, Tynnered": {
+    "lat": 57.6433061,
+    "lon": 11.8986958,
+    "display_name": "Opalparken, Grevegården, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Opalparken, Göteborg"
+  },
+  "Operakajen": null,
+  "Ornament i sten, Hvitfeldtska Gymnasiet, Röhssgatan, Lorensberg": null,
+  "Otterhällegatan 3, Sjöräddningssällskapets hus": {
+    "lat": 57.7050771,
+    "lon": 11.9596242,
+    "display_name": "3, Otterhällegatan, Otterhällan, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 18, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Otterhällegatan 3, Göteborg"
+  },
+  "Oxelgården 33, Gårdsten": {
+    "lat": 57.8021112,
+    "lon": 12.0258495,
+    "display_name": "Oxelgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Oxelgården 33, Göteborg"
+  },
+  "Oxelgården 37, Gårdsten": {
+    "lat": 57.8021112,
+    "lon": 12.0258495,
+    "display_name": "Oxelgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Oxelgården 37, Göteborg"
+  },
+  "Örgryte gamla kyrka": {
+    "lat": 57.6985467,
+    "lon": 11.9968946,
+    "display_name": "Örgryte gamla kyrka, Danska Vägen, Örgryte, Skår, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 51, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Örgryte gamla kyrka, Göteborg"
+  },
+  "Östra Sannegårdskajen": {
+    "lat": 57.7064598,
+    "lon": 11.9274371,
+    "display_name": "Östra Sannegårdskajen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 58, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Östra Sannegårdskajen, Göteborg"
+  },
+  "Överskeppsbyggmästare, adlad av Gustav III 1772": null,
+  "Palmhuset, Trädgårdsföreningen": {
+    "lat": 57.7055694,
+    "lon": 11.9757758,
+    "display_name": "Palmhuset, Nya Allén, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 40, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Palmhuset, Göteborg"
+  },
+  "Paprikagatan, Lövgärdet": {
+    "lat": 57.8192234,
+    "lon": 12.0319083,
+    "display_name": "Paprikagatan, Lövgärdet, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 47, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Paprikagatan, Lövgärdet, Göteborg"
+  },
+  "Petter-Jonas Gränd 1, Nya Hovås": null,
+  "Pilegården Askim": {
+    "lat": 57.6426945,
+    "lon": 11.9357988,
+    "display_name": "Pilegården, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 35, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Pilegården Askim, Göteborg"
+  },
+  "Pilegården, Askim": {
+    "lat": 57.6426945,
+    "lon": 11.9357988,
+    "display_name": "Pilegården, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 35, Sverige",
+    "importance": 0.0800777500572213,
+    "matched_query": "Pilegården, Askim, Göteborg"
+  },
+  "Placerad i Ekebäckshöjd, Högsbo": null,
+  "Placerad vid Institutionen för Industri- och Materialvetenskap. Hörsalsvägen 5, Chalmers": null,
+  "Polishuset, Tredje Långgatan 18. Linnéstaden. Konstnär okänd": {
+    "lat": 57.6944419,
+    "lon": 11.9523257,
+    "display_name": "Linnéstaden, Kommendantsängen, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 08, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Linnéstaden, Göteborg"
+  },
+  "Poppelgården 16-10, Gårdsten": {
+    "lat": 57.7995676,
+    "lon": 12.0258487,
+    "display_name": "Poppelgården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 39, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Poppelgården 16-10, Göteborg"
+  },
+  "Poseidon 1931, av Carl Milles.": {
+    "lat": 57.6971779,
+    "lon": 11.979591,
+    "display_name": "Poseidon, Götaplatsen, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 56, Sverige",
+    "importance": 0.28008114849440524,
+    "matched_query": "Poseidon 1931, Göteborg"
+  },
+  "Radiobildsgatan 17, Järnbrott": null,
+  "Radiotorget, V Frölunda. 1": {
+    "lat": 57.6571782,
+    "lon": 11.9320321,
+    "display_name": "1, Radiotorget, Järnbrott, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 33, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Radiotorget, V Frölunda. 1, Göteborg"
+  },
+  "Rävstensvägen, Donsö": {
+    "lat": 57.6027804,
+    "lon": 11.7986107,
+    "display_name": "Rävstensvägen, Södra Skärgården, Sydväst, Donsö, Göteborgs Stad, Västra Götalands län, 430 82, Sverige",
+    "importance": 0.05339311284046689,
+    "matched_query": "Rävstensvägen, Donsö, Göteborg"
+  },
+  "Redbergsplatsen": {
+    "lat": 57.7163078,
+    "lon": 12.0047798,
+    "display_name": "Redbergsplatsen, Redbergslid, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 67, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Redbergsplatsen, Göteborg"
+  },
+  "Robert Jonsvik, grundare av Konstepidemin.": null,
+  "Rosendalsskolan. Björkekärr": {
+    "lat": 57.7141218,
+    "lon": 12.0484562,
+    "display_name": "Rosendalsskolan, 2, Sörensens Gata, Skatås, Björkekärr, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 80, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Rosendalsskolan. Björkekärr, Göteborg"
+  },
+  "Rosenlundsgatan 4": {
+    "lat": 57.701284,
+    "lon": 11.957385,
+    "display_name": "Ai Sushi, 4, Rosenlundsgatan, Rosenlund, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 20, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Rosenlundsgatan 4, Göteborg"
+  },
+  "Röda Sten 1, Klippan": {
+    "lat": 57.6891735,
+    "lon": 11.9016288,
+    "display_name": "Röda Sten Konsthall, 1, Röda Sten, Sanna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 51, Sverige",
+    "importance": 0.3446563915113022,
+    "matched_query": "Röda Sten 1, Göteborg"
+  },
+  "Röda Sten, Klippan": {
+    "lat": 57.6885991,
+    "lon": 11.8988786,
+    "display_name": "Röda sten, Harry Martinsons Väg, Sanna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 47, Sverige",
+    "importance": 0.2733828520337679,
+    "matched_query": "Röda Sten, Göteborg"
+  },
+  "Röda Sten-Klippan": null,
+  "Rönnerdahls Gata 1-3, Eriksberg": {
+    "lat": 57.6990653,
+    "lon": 11.9040985,
+    "display_name": "Rönnerdahls Gata, Färjenäs, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 67, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Rönnerdahls Gata 1-3, Eriksberg, Göteborg"
+  },
+  "Rymdtorget, Bergsjön": {
+    "lat": 57.7569769,
+    "lon": 12.0745599,
+    "display_name": "Rymdtorget, Bergsjön, Östra Bergsjön, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 68, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Rymdtorget, Bergsjön, Göteborg"
+  },
+  "S.A. Hedlund, publicist - huvudredaktör för Göteborgs Handels- och Sjöfartstidning mellan 1852-1900. Riksdagsman och kommunalpolitiker. Byst av Per Hasselberg 1906.": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "A, Göteborg"
+  },
+  "Sahlgrenska sjukhus, Vita Stråket nr 11": {
+    "lat": 57.6816542,
+    "lon": 11.9609871,
+    "display_name": "Sahlgrenska Universitetssjukhuset, Guldhedsgatan, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 22, Sverige",
+    "importance": 0.42336934103650703,
+    "matched_query": "Sahlgrenska sjukhus, Göteborg"
+  },
+  "Sahlgrenska sjukhuset, Blå Stråket": null,
+  "Sahlgrenska sjukhuset, Blå stråket 23-25": null,
+  "Sahlgrenska, Odontologen, Medicinareberget": {
+    "lat": 57.6816542,
+    "lon": 11.9609871,
+    "display_name": "Sahlgrenska Universitetssjukhuset, Bruna stråket, Medicinareberget, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 46, Sverige",
+    "importance": 0.42336934103650703,
+    "matched_query": "Sahlgrenska, Göteborg"
+  },
+  "Samhällsvetenskapliga fakulteten. Övre Husargatan 2 A": {
+    "lat": 57.6949335,
+    "lon": 11.9584187,
+    "display_name": "skistore, 2, Övre Husargatan, Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 22, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Övre Husargatan 2 A, Göteborg"
+  },
+  "Sankt Sigfrids Plan, Örsgryte": {
+    "lat": 57.6985036,
+    "lon": 11.9986436,
+    "display_name": "Sankt Sigfrids Plan, Örgryte, Skår, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 66, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sankt Sigfrids Plan, Göteborg"
+  },
+  "Sannaskolan, Majorna": {
+    "lat": 57.6849306,
+    "lon": 11.9143259,
+    "display_name": "Sannaskolan, 5, Jordhyttegatan, Sanna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 74, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sannaskolan, Göteborg"
+  },
+  "Sannegårdshamnen": {
+    "lat": 57.7077876,
+    "lon": 11.9310095,
+    "display_name": "Sannegårdshamnen, Ceresgatan, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 57, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sannegårdshamnen, Göteborg"
+  },
+  "Scandic Hotell, korsningen mellan Skånegatan-Engelbrektsgatan. (kopia)": {
+    "lat": 57.7122553,
+    "lon": 11.9678446,
+    "display_name": "Scandic Go, Lilla Bommen 5, 5, Lilla Bommen, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Scandic Hotell, Göteborg"
+  },
+  "Scandinavium, Valhallagatan 2-4": {
+    "lat": 57.6993186,
+    "lon": 11.9876652,
+    "display_name": "Scandinavium, Mässans Gata, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 52, Sverige",
+    "importance": 0.5274741808224364,
+    "matched_query": "Scandinavium, Göteborg"
+  },
+  "Selma Lagerlöfs Torg, Hisings Backa": {
+    "lat": 57.7495978,
+    "lon": 11.981817,
+    "display_name": "Hemköp, Selma Lagerlöfs Torg, Backatorp, Skälltorp, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 422 48, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Selma Lagerlöfs Torg, Hisings Backa, Göteborg"
+  },
+  "Siriusgatan, Bergsjön": {
+    "lat": 57.7565136,
+    "lon": 12.0506802,
+    "display_name": "Siriusgatan, Gärdsås, Västra Bergsjön, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 52, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Siriusgatan, Bergsjön, Göteborg"
+  },
+  "Sisjöbäckens väg 12-14. Sisjön": {
+    "lat": 57.6365419,
+    "lon": 11.9603126,
+    "display_name": "Sisjöbäckens Väg, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 38, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sisjöbäckens väg 12-14, Göteborg"
+  },
+  "Sisjöbäckens väg 12-16": {
+    "lat": 57.6365419,
+    "lon": 11.9603126,
+    "display_name": "Sisjöbäckens Väg, Askim, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 436 38, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sisjöbäckens väg 12-16, Göteborg"
+  },
+  "Sjöfartsmuseet": {
+    "lat": 57.699182,
+    "lon": 11.9320963,
+    "display_name": "Sjöfartsmuseet Akvariet, 1-3, Karl Johansgatan, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 59, Sverige",
+    "importance": 0.3508056963223209,
+    "matched_query": "Sjöfartsmuseet, Göteborg"
+  },
+  "Sjöporten 4, Eriksberg": {
+    "lat": 57.701109,
+    "lon": 11.9156633,
+    "display_name": "4, Sjöporten, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 64, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sjöporten 4, Eriksberg, Göteborg"
+  },
+  "Sjöportsgatan, Eriksberg": {
+    "lat": 57.7016118,
+    "lon": 11.9150564,
+    "display_name": "Sjöportsgatan, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 64, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sjöportsgatan, Eriksberg, Göteborg"
+  },
+  "Skånegatan 23": {
+    "lat": 57.7005431,
+    "lon": 11.9850999,
+    "display_name": "Coop Skånegatan, 23, Skånegatan, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 52, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Skånegatan 23, Göteborg"
+  },
+  "Skårs Allé, Örgryte": {
+    "lat": 57.6914345,
+    "lon": 12.0088914,
+    "display_name": "Skårs Allé, Skår, Örgryte, Skår, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 70, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Skårs Allé, Örgryte, Göteborg"
+  },
+  "Skeppsbyggare och grundare av Götaverken": null,
+  "Skeppsredare och politiker. Sjöfartsmuseet": {
+    "lat": 57.699182,
+    "lon": 11.9320963,
+    "display_name": "Sjöfartsmuseet Akvariet, 1-3, Karl Johansgatan, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 59, Sverige",
+    "importance": 0.3508056963223209,
+    "matched_query": "Sjöfartsmuseet, Göteborg"
+  },
+  "Skolspåret 29. Hjällbo": {
+    "lat": 57.7697785,
+    "lon": 12.0156515,
+    "display_name": "29, Skolspåret, Hjällbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 31, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Skolspåret 29. Hjällbo, Göteborg"
+  },
+  "Skolspåret 35, Angered": {
+    "lat": 57.7695028,
+    "lon": 12.0180645,
+    "display_name": "35, Skolspåret, Hjällbo, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 31, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Skolspåret 35, Angered, Göteborg"
+  },
+  "Skolspåret 63, 65, 67. Hjällbo": {
+    "lat": 57.7691873,
+    "lon": 12.0209515,
+    "display_name": "Hjällbo, Nordost, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.37222067481901694,
+    "matched_query": "Hjällbo, Göteborg"
+  },
+  "Skulptur med stolar, lilla dammen i Slottsskogen, av Evelina Nilsson Åhrman, elev på Domens Konstskola.2009.": {
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "display_name": "Göteborg, Göteborgs Stad, Västra Götalands län, 411 10, Sverige",
+    "importance": 0.7363129580990815,
+    "matched_query": "2009, Göteborg"
+  },
+  "Skulptur vid Swedish Match, Torsgatan 1, Gullbergsvass": null,
+  "Skulpturgrupp ,Lilla Bommen": null,
+  "Skulpturgrupp, Lilla Bommen": null,
+  "Slipad sten, Gothia Towers, Mässans Gata 24": null,
+  "Slottsskogen": {
+    "lat": 57.687035,
+    "lon": 11.9419401,
+    "display_name": "Slottsskogen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4212966827966051,
+    "matched_query": "Slottsskogen, Göteborg"
+  },
+  "Slottsskogen, Göteborg": {
+    "lat": 57.687035,
+    "lon": 11.9419401,
+    "display_name": "Slottsskogen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4212966827966051,
+    "matched_query": "Slottsskogen, Göteborg, Göteborg"
+  },
+  "Slottsskogen, lilla dammen": {
+    "lat": 57.687035,
+    "lon": 11.9419401,
+    "display_name": "Slottsskogen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4212966827966051,
+    "matched_query": "Slottsskogen, Göteborg"
+  },
+  "Slottsskogen, utsikt mot lekparken Plikta": {
+    "lat": 57.687035,
+    "lon": 11.9419401,
+    "display_name": "Slottsskogen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4212966827966051,
+    "matched_query": "Slottsskogen, Göteborg"
+  },
+  "Slottsskogsgatan 49a, Majorna": {
+    "lat": 57.6870919,
+    "lon": 11.9251807,
+    "display_name": "Slottsskogsgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 70, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Slottsskogsgatan 49a, Majorna, Göteborg"
+  },
+  "Slottsskogsvallen": {
+    "lat": 57.6777131,
+    "lon": 11.9395039,
+    "display_name": "Slottsskogsvallen, Lars Israel Wahlmans Väg, Änggården, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 76, Sverige",
+    "importance": 0.37653081765694324,
+    "matched_query": "Slottsskogsvallen, Göteborg"
+  },
+  "Slottssskogvallen": null,
+  "Solfångare värmer 3 sittplatser framför huset. Radiotorget, V Frölunda": null,
+  "Söderlingska Parken, Majorna": null,
+  "Söderlingska Parken. Majorna": {
+    "lat": 57.6912652,
+    "lon": 11.9220376,
+    "display_name": "Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.14674441672388797,
+    "matched_query": "Majorna, Göteborg"
+  },
+  "Södra Fjädermolnsgatan 12, Biskopsgården": {
+    "lat": 57.7333527,
+    "lon": 11.8987437,
+    "display_name": "12, Södra Fjädermolnsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Södra Fjädermolnsgatan 12, Göteborg"
+  },
+  "Södra Fjädermolnsgatan 2, Länsmansgården": {
+    "lat": 57.7320991,
+    "lon": 11.8980945,
+    "display_name": "2, Södra Fjädermolnsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 42, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Södra Fjädermolnsgatan 2, Göteborg"
+  },
+  "Sörhallskajen 31, Eriksberg": {
+    "lat": 57.7019923,
+    "lon": 11.9210044,
+    "display_name": "Sörhallskajen, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 63, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sörhallskajen 31, Eriksberg, Göteborg"
+  },
+  "Sörhallstorget 21-31, Eriksberg": {
+    "lat": 57.7026958,
+    "lon": 11.9208286,
+    "display_name": "Sörhallstorget, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 63, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sörhallstorget 21-31, Eriksberg, Göteborg"
+  },
+  "Spårvagnshållplats, Kaverös": null,
+  "Sprängkullsgatan 19": {
+    "lat": 57.6977213,
+    "lon": 11.9604687,
+    "display_name": "19, Sprängkullsgatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 23, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sprängkullsgatan 19, Göteborg"
+  },
+  "Sprängkullsgatan 19. Haga": {
+    "lat": 57.6977213,
+    "lon": 11.9604687,
+    "display_name": "19, Sprängkullsgatan, Haga, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 23, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sprängkullsgatan 19. Haga, Göteborg"
+  },
+  "Stabbetorget, Östra Göteborg": {
+    "lat": 57.7149591,
+    "lon": 12.0473031,
+    "display_name": "Stabbetorget, Skatås, Björkekärr, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 80, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Stabbetorget, Göteborg"
+  },
+  "Stadsbiblioteket": {
+    "lat": 57.6979447,
+    "lon": 11.9795736,
+    "display_name": "Stadsbiblioteket på Götaplatsen, 3, Götaplatsen, Lorensberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 56, Sverige",
+    "importance": 0.27236747457604304,
+    "matched_query": "Stadsbiblioteket, Göteborg"
+  },
+  "Stadsteatern": null,
+  "Ståthållaregatan 23, Majorna": {
+    "lat": 57.683249,
+    "lon": 11.9249315,
+    "display_name": "23, Ståthållaregatan, Kungsladugård, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 69, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Ståthållaregatan 23, Göteborg"
+  },
+  "Stenar, vatten och ljus. Krokslätts fabriker, Mölndal": null,
+  "Stenpiren. Replika av original i Christina State Park i Wilmington, Delaware": {
+    "lat": 57.7063768,
+    "lon": 11.9577204,
+    "display_name": "Stenpiren, Kungshöjd, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 21, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Stenpiren, Göteborg"
+  },
+  "Stigbergstorget": {
+    "lat": 57.6987974,
+    "lon": 11.9341065,
+    "display_name": "Stigbergstorget, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.29322317952748045,
+    "matched_query": "Stigbergstorget, Göteborg"
+  },
+  "Stora Nygatan 7": {
+    "lat": 57.7065417,
+    "lon": 11.9742269,
+    "display_name": "7A, Stora Nygatan, Nordstaden, Inom Vallgraven, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 08, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Stora Nygatan 7, Göteborg"
+  },
+  "Stora djur, träskulpturer i lekparken, Botaniska Trädgråden": null,
+  "Stortoppsgatan 1, Majorna": {
+    "lat": 57.6895704,
+    "lon": 11.9239499,
+    "display_name": "1, Stortoppsgatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 414 57, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Stortoppsgatan 1, Majorna, Göteborg"
+  },
+  "Sturegatan 22": {
+    "lat": 57.7030364,
+    "lon": 11.9802762,
+    "display_name": "Sten Sturegatan, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 39, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Sturegatan 22, Göteborg"
+  },
+  "Stureplatsen 5": {
+    "lat": 57.7044998,
+    "lon": 11.9789122,
+    "display_name": "5, Stureplatsen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 39, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Stureplatsen 5, Göteborg"
+  },
+  "Styrfarten 23, Eriksberg": {
+    "lat": 57.6989093,
+    "lon": 11.9115756,
+    "display_name": "23, Styrfarten, Färjenäs, Sannegården, Eriksberg, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 64, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Styrfarten 23, Eriksberg, Göteborg"
+  },
+  "Sven Hultins Gata 6, Chalmers": {
+    "lat": 57.6873288,
+    "lon": 11.976455,
+    "display_name": "6, Sven Hultins Gata, Johanneberg, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 21, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sven Hultins Gata 6, Göteborg"
+  },
+  "Sven Rydells Plats, Nya Ullevi": {
+    "lat": 57.7049741,
+    "lon": 11.9857499,
+    "display_name": "Sven Rydells Plats, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Sven Rydells Plats, Göteborg"
+  },
+  "Sven-Agne Larssons väg 1, Bjurslätt": {
+    "lat": 57.7242924,
+    "lon": 11.9337828,
+    "display_name": "1, Sven-Agne Larssons Väg, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 17, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Sven-Agne Larssons väg 1, Göteborg"
+  },
+  "Svenska Mässan": {
+    "lat": 57.6982846,
+    "lon": 11.9891257,
+    "display_name": "Svenska mässan, Korsvägen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 412 55, Sverige",
+    "importance": 0.36541948668891217,
+    "matched_query": "Svenska Mässan, Göteborg"
+  },
+  "Syrengården 49, Gårdsten": {
+    "lat": 57.8084203,
+    "lon": 12.0245421,
+    "display_name": "Syrengården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 42, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Syrengården 49, Göteborg"
+  },
+  "Syrengården 52, Gårdsten": {
+    "lat": 57.8084203,
+    "lon": 12.0245421,
+    "display_name": "Syrengården, Gårdstensberget, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 42, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Syrengården 52, Göteborg"
+  },
+  "Syster Annas Gata 1, Guldheden": null,
+  "Tankegången. Lindholmen": {
+    "lat": 57.7046507,
+    "lon": 11.9365656,
+    "display_name": "Tankegången, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 56, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Tankegången. Lindholmen, Göteborg"
+  },
+  "Taubegatan 3, Majorna": {
+    "lat": 57.6950343,
+    "lon": 11.9173799,
+    "display_name": "Taubehuset, 3, Taubegatan, Majorna, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 54, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Taubegatan 3, Majorna, Göteborg"
+  },
+  "Timgatan 2, Kortedala": {
+    "lat": 57.7465616,
+    "lon": 12.030822,
+    "display_name": "2, Timgatan, Kortedala, Södra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 34, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Timgatan 2, Kortedala, Göteborg"
+  },
+  "Torpagatan 24-26,Vidkärr": {
+    "lat": 57.7203283,
+    "lon": 12.0463149,
+    "display_name": "Torpagatan, Skatås, Björkekärr, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 80, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Torpagatan 24-26, Göteborg"
+  },
+  "Traktören, Köpmansgatan 20": null,
+  "Transatlantic, Packhusplatsen": null,
+  "Transatlantics gård, Packhusplatsen 3": null,
+  "Trädgårdsföreningen": {
+    "lat": 57.7050956,
+    "lon": 11.9751435,
+    "display_name": "Trädgårdsföreningen, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.4376968782224089,
+    "matched_query": "Trädgårdsföreningen, Göteborg"
+  },
+  "Träskulptur, Masthuggsliden 5, av Baengt Dimming.": null,
+  "Trätorget, Bjärkekärr": {
+    "lat": 57.6998935,
+    "lon": 11.952503,
+    "display_name": "Järntorget, Pustervik, Olivedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 03, Sverige",
+    "importance": 0.3876315200642101,
+    "matched_query": "Trätorget, Göteborg"
+  },
+  "Tredje Långgatan 35": {
+    "lat": 57.6986122,
+    "lon": 11.945359,
+    "display_name": "35, Tredje Långgatan, Masthugget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 27, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Tredje Långgatan 35, Göteborg"
+  },
+  "Tunnlandsgatan 5 Kaverös. V.Frölunda": {
+    "lat": 57.6659786,
+    "lon": 11.9234603,
+    "display_name": "5, Tunnlandsgatan, Kaverös, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 421 37, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Tunnlandsgatan 5 Kaverös, Göteborg"
+  },
+  "Tuve Torg, Hisingen": {
+    "lat": 57.7551743,
+    "lon": 11.9274675,
+    "display_name": "Tuve Torg, Tuve, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 45, Sverige",
+    "importance": 0.10540294855860563,
+    "matched_query": "Tuve Torg, Hisingen, Göteborg"
+  },
+  "Ulla Jacobssons Plats, Mölndal": null,
+  "Ullevi": {
+    "lat": 57.7059197,
+    "lon": 11.9873276,
+    "display_name": "Ullevi, Sven Rydells Plats, Heden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 402 25, Sverige",
+    "importance": 0.5587705947073385,
+    "matched_query": "Ullevi, Göteborg"
+  },
+  "Ullevimotet": {
+    "lat": 57.7073886,
+    "lon": 11.9959002,
+    "display_name": "Ullevimotet, E 6;E 20, Gårda, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 48, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Ullevimotet, Göteborg"
+  },
+  "Universitetbiblioteket. Näckdrosdamman": null,
+  "Utmarksgatan 43, Bräcke": {
+    "lat": 57.7040682,
+    "lon": 11.8970346,
+    "display_name": "43, Utmarksgatan, Pölsebo, Bräcke, Kyrkbyn, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 77, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Utmarksgatan 43, Bräcke, Göteborg"
+  },
+  "Utvecklingsgatan 4. Lindholmen": {
+    "lat": 57.7047882,
+    "lon": 11.9367009,
+    "display_name": "Utvecklingsgatan, Lindholmshamnen, Lindholmen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 56, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Utvecklingsgatan 4. Lindholmen, Göteborg"
+  },
+  "Valand, Kristinelundsgatan": {
+    "lat": 57.7004526,
+    "lon": 11.9736913,
+    "display_name": "Valand, Vasagatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 35, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Valand, Göteborg"
+  },
+  "Vasaparken": {
+    "lat": 57.6984032,
+    "lon": 11.9715566,
+    "display_name": "Vasaparken, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.2432038182346074,
+    "matched_query": "Vasaparken, Göteborg"
+  },
+  "Vasaplatsen": {
+    "lat": 57.6993683,
+    "lon": 11.9697052,
+    "display_name": "Vasaplatsen, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.3022467077917196,
+    "matched_query": "Vasaplatsen, Göteborg"
+  },
+  "Väderilsgatan 50, Biskopsgården": {
+    "lat": 57.7277568,
+    "lon": 11.8948792,
+    "display_name": "Väderilsgatan, Svartedalen, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 418 37, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Väderilsgatan 50, Biskopsgården, Göteborg"
+  },
+  "Väggmålning, Såggatan 62, Majorna. Konstnär?": null,
+  "Västerhedsskolan, Högsbohöjd": {
+    "lat": 57.6721504,
+    "lon": 11.920886,
+    "display_name": "Västerhedsskolan, 28, Sjupundsgatan, Elins gård, Högsbohöjd, Sydväst, Göteborg, Göteborgs Stad, Västra Götalands län, 414 84, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Västerhedsskolan, Högsbohöjd, Göteborg"
+  },
+  "Vårfrugatan 2, Kortedala": {
+    "lat": 57.7609083,
+    "lon": 12.0318161,
+    "display_name": "2, Vårfrugatan, Norra Kortedala, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 43, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Vårfrugatan 2, Kortedala, Göteborg"
+  },
+  "Victor Rydbergsgatan 7": null,
+  "Victoriagatan 19": null,
+  "Victoriagatan 34": null,
+  "Viloplatsen, Strömmensberg": {
+    "lat": 57.7174157,
+    "lon": 12.0112348,
+    "display_name": "Viloplatsen, Redbergslid, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 70, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Viloplatsen, Göteborg"
+  },
+  "Virvelvindsgatan 4, Vågmästareplatsen, Hisingen": {
+    "lat": 57.7202066,
+    "lon": 11.9426786,
+    "display_name": "4, Virvelvindsgatan, Rambergsstaden, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 09, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Virvelvindsgatan 4, Göteborg"
+  },
+  "Vita Björn, Bangatan. Konstnär?": {
+    "lat": 57.6954367,
+    "lon": 11.9349113,
+    "display_name": "Vita Björn, Stigberget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.06674441672388799,
+    "matched_query": "Vita Björn, Göteborg"
+  },
+  "Wavrinskys Plats, Guldheden": {
+    "lat": 57.6888651,
+    "lon": 11.9682852,
+    "display_name": "Wavrinskys Plats, Guldheden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 22, Sverige",
+    "importance": 0.2636224323479305,
+    "matched_query": "Wavrinskys Plats, Guldheden, Göteborg"
+  },
+  "Wieselgrensgatan 11. Kvillebäcken": {
+    "lat": 57.7230566,
+    "lon": 11.9346488,
+    "display_name": "Wieselgrensgatan, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 17, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Wieselgrensgatan 11. Kvillebäcken, Göteborg"
+  },
+  "början av 70-talet. Verket var tidigare klädd i koppar som stals och nu ersatts med kortén. Masthuggsliden 5": {
+    "lat": 57.6970511,
+    "lon": 11.942766,
+    "display_name": "Masthuggsliden, Masthugget, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 413 27, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Masthuggsliden 5, Göteborg"
+  },
+  "död 16 januari 1703. Fästningsarkitekt, militär, tecknare. Erik Dahlbergsgatan 2-4": {
+    "lat": 57.6976949,
+    "lon": 11.9688087,
+    "display_name": "Erik Dahlbergsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 26, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Erik Dahlbergsgatan 2-4, Göteborg"
+  },
+  "en, Slottsskogen": null,
+  "fransk gatukonstnär. Övre Husargatan 2": {
+    "lat": 57.6949335,
+    "lon": 11.9584187,
+    "display_name": "skistore, 2, Övre Husargatan, Annedal, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 22, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Övre Husargatan 2, Göteborg"
+  },
+  "gården": null,
+  "i Burgårdsparken. Okänd konstnär": null,
+  "i samarbete med Bostadsbolaget. Hammarkulletorget": {
+    "lat": 57.7800497,
+    "lon": 12.0351235,
+    "display_name": "Hammarkulletorget, Hammarkullen, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 424 35, Sverige",
+    "importance": 0.05341108339055463,
+    "matched_query": "Hammarkulletorget, Göteborg"
+  },
+  "i samverkan med årskurs 2-6 i Hagaskolan": null,
+  "kommunal installation. Lilla Bommen 6": {
+    "lat": 57.7118803,
+    "lon": 11.9675448,
+    "display_name": "Lilla Bommen, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 404 21, Sverige",
+    "importance": 0.04007775005722132,
+    "matched_query": "Lilla Bommen 6, Göteborg"
+  },
+  "konstnär okänd. Helleforsgatan 5, Torpa. Bostadsbolaget": {
+    "lat": 57.7224792,
+    "lon": 12.0386399,
+    "display_name": "5C, Helleforsgatan, Torpa, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 75, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Helleforsgatan 5, Torpa, Göteborg"
+  },
+  "nen till Nordstan": null,
+  "professor vid Konstakademin i Düsseldorf. Olskroksmotet": {
+    "lat": 57.7159767,
+    "lon": 11.993223,
+    "display_name": "Olskroksmotet, E 6, Gårda, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 416 47, Sverige",
+    "importance": 7.775005722128661e-05,
+    "matched_query": "Olskroksmotet, Göteborg"
+  },
+  "r kopioar": null,
+  "svenska sjömän dog i andra världskriget. Lilla Bommens Torg": {
+    "lat": 57.7120718,
+    "lon": 11.9662857,
+    "display_name": "Lilla Bommens Torg, Gullbergsvass, Stampen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige",
+    "importance": 0.10540294855860563,
+    "matched_query": "Lilla Bommens Torg, Göteborg"
+  }
+}
