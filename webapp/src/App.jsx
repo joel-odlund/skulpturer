@@ -8,6 +8,7 @@ import Gallery from './Gallery.jsx'
 import Book from './Book.jsx'
 import DetailOverlay from './DetailOverlay.jsx'
 import { thumb } from './thumb.js'
+import { isTouch } from './touch.js'
 import './App.css'
 
 const GOTHENBURG_CENTER = [57.7089, 11.9746]
@@ -160,7 +161,9 @@ function MapView() {
           <div className="unplaced-panel">
             <div className="unplaced-header">
               <h3>Kunde inte placeras automatiskt</h3>
-              <button onClick={() => setShowUnplaced(false)}>✕</button>
+              <button onClick={() => setShowUnplaced(false)} aria-label="Stäng">
+                ✕
+              </button>
             </div>
             <ul>
               {unplaced.map((s, i) => (
@@ -169,7 +172,7 @@ function MapView() {
                   <div>
                     <strong>{s.title || 'Namnlös'}</strong>
                     <div className="muted">
-                      {s.artistWikiUrl ? (
+                      {s.artistWikiUrl && !isTouch ? (
                         <a
                           href={s.artistWikiUrl}
                           target="_blank"

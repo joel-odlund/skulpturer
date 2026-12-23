@@ -1,12 +1,14 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import DetailOverlay from './DetailOverlay.jsx'
 import { thumb } from './thumb.js'
+import { isTouch, useSwipe } from './touch.js'
 
 const PAGE_SIZE = 9
 
 function BookCard({ item, onOpen }) {
   return (
-    <button className="book-card" onClick={onOpen}>
+    <div className="book-card">
+      <button className="book-card-open" onClick={onOpen} aria-label={item.title || 'Namnlös'} />
       <div className="book-card-image">
         <img src={thumb(item, 640)} alt={item.title || 'Skulptur'} loading="lazy" />
       </div>
@@ -14,13 +16,12 @@ function BookCard({ item, onOpen }) {
         <h3>{item.title || 'Namnlös'}</h3>
         <p className="detail-meta">
           {item.artist &&
-            (item.artistWikiUrl ? (
+            (item.artistWikiUrl && !isTouch ? (
               <a
                 className="artist artist-link"
                 href={item.artistWikiUrl}
                 target="_blank"
                 rel="noreferrer"
-                onClick={(e) => e.stopPropagation()}
               >
                 {item.artist}
               </a>
@@ -32,7 +33,7 @@ function BookCard({ item, onOpen }) {
         {item.location && <p className="detail-location">📍 {item.location}</p>}
         {item.raw && <p className="book-card-raw">{item.raw}</p>}
       </div>
-    </button>
+    </div>
   )
 }
 
@@ -72,6 +73,15 @@ export default function Book({ sculptures }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [pageCount, selectedIndex])
 
+  const pageRef = useRef(null)
+  useEffect(() => {
+    pageRef.current.scrollTop = 0
+  }, [clampedPage])
+
+  const prevPage = () => setPage(Math.max(0, clampedPage - 1))
+  const nextPage = () => setPage(Math.min(pageCount - 1, clampedPage + 1))
+  const swipe = useSwipe(prevPage, nextPage)
+
   const pageItems = items.slice(clampedPage * PAGE_SIZE, clampedPage * PAGE_SIZE + PAGE_SIZE)
 
   const selected = selectedIndex === null ? null : items[selectedIndex] ?? null
@@ -88,6 +98,28 @@ export default function Book({ sculptures }) {
       return next
     })
 
+  // Shown beside the grid, or in the footer where the page scrolls (see App.css)
+  const prevButton = (
+    <button
+      className="gallery-nav gallery-nav-prev"
+      disabled={clampedPage === 0}
+      onClick={prevPage}
+      aria-label="Föregående sida"
+    >
+      ‹
+    </button>
+  )
+  const nextButton = (
+    <button
+      className="gallery-nav gallery-nav-next"
+      disabled={clampedPage >= pageCount - 1}
+      onClick={nextPage}
+      aria-label="Nästa sida"
+    >
+      ›
+    </button>
+  )
+
   return (
     <div className="book">
       <div className="gallery-toolbar">
@@ -101,16 +133,8 @@ export default function Book({ sculptures }) {
         <span className="gallery-count">{items.length} bilder</span>
       </div>
 
-      <div className="book-page-wrap">
-        <button
-          className="gallery-nav gallery-nav-prev"
-          disabled={clampedPage === 0}
-          onClick={() => setPage((p) => Math.max(0, p - 1))}
-          aria-label="Föregående sida"
-        >
-          ‹
-        </button>
-
+      <div className="book-page-wrap" ref={pageRef} {...swipe}>
+        {prevButton}
         <div className="book-grid">
           {pageItems.map((item) => (
             <BookCard
@@ -120,19 +144,15 @@ export default function Book({ sculptures }) {
             />
           ))}
         </div>
-
-        <button
-          className="gallery-nav gallery-nav-next"
-          disabled={clampedPage >= pageCount - 1}
-          onClick={() => setPage((p) => Math.min(pageCount - 1, p + 1))}
-          aria-label="Nästa sida"
-        >
-          ›
-        </button>
+        {nextButton}
       </div>
 
       <div className="book-footer">
-        Sida {clampedPage + 1} av {pageCount}
+        {prevButton}
+        <span>
+          Sida {clampedPage + 1} av {pageCount}
+        </span>
+        {nextButton}
       </div>
 
       <DetailOverlay

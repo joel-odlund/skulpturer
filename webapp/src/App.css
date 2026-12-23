@@ -4,6 +4,13 @@
   flex-direction: column;
 }
 
+/* @supports, since the build drops a plain 100vh fallback */
+@supports (height: 100dvh) {
+  .app {
+    height: 100dvh;
+  }
+}
+
 .topbar {
   display: flex;
   align-items: center;
@@ -49,9 +56,9 @@
 }
 
 .unplaced-toggle {
-  border: 1px solid var(--paper);
+  border: 1px solid var(--ink);
   background: transparent;
-  color: var(--paper);
+  color: var(--ink);
   border-radius: 999px;
   padding: 0.25rem 0.7rem;
   cursor: pointer;
@@ -60,8 +67,8 @@
 }
 
 .unplaced-toggle:hover {
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
 }
 
 .main {
@@ -95,7 +102,8 @@
   transition: transform 0.1s ease;
 }
 
-.sculpture-pin-photo img {
+/* Leaflet sets width: auto on images in the marker pane, so these two need higher specificity */
+.leaflet-marker-pane .sculpture-pin .sculpture-pin-photo img {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -180,7 +188,7 @@
   box-shadow: 0 0 0 1.5px var(--accent-dark), 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
-.sculpture-cluster-photo img {
+.leaflet-marker-pane .sculpture-cluster .sculpture-cluster-photo img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -431,7 +439,7 @@
   min-height: 0;
   overflow-y: auto;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(var(--tile-size, 140px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--tile-size, 140px), 100%), 1fr));
   grid-auto-rows: var(--tile-size, 140px);
   gap: 4px;
   padding: 4px;
@@ -520,14 +528,14 @@
 }
 
 .book-card {
+  position: relative;
   display: flex;
   flex-direction: column;
-  text-align: left;
+  font-family: Arial, sans-serif;
+  color: #000;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: #fff;
-  padding: 0;
-  cursor: pointer;
   overflow: hidden;
   min-height: 0;
   min-width: 0;
@@ -536,6 +544,22 @@
 .book-card:hover {
   border-color: var(--accent);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* covers the whole card; the artist link lies on top of it */
+.book-card-open {
+  position: absolute;
+  inset: 0;
+  border: none;
+  border-radius: 7px;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  outline-offset: -3px;
+}
+
+.book-card .artist-link {
+  position: relative;
 }
 
 .book-card-image {
@@ -587,11 +611,8 @@
   flex-shrink: 0;
 }
 
-@media (max-width: 900px) {
-  .book-grid {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(5, 1fr);
-  }
+.book-footer .gallery-nav {
+  display: none;
 }
 
 /* full-screen detail overlay */
@@ -635,26 +656,11 @@
   cursor: default;
 }
 
-@media (max-width: 700px) {
-  .gallery-nav {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    margin: 0;
-    z-index: 1;
-  }
-  .gallery-nav-prev {
-    left: 0.5rem;
-  }
-  .gallery-nav-next {
-    right: 0.5rem;
-  }
-}
-
 .gallery-detail {
   position: relative;
   width: min(1100px, 94vw);
   height: 90vh;
+  max-height: 100%;
   background: #111;
   border-radius: 12px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
@@ -710,11 +716,265 @@
   border-top-color: rgba(246, 241, 231, 0.25);
 }
 
-@media (max-width: 800px) {
-  .gallery-detail {
-    height: 92vh;
+/* ---- touch and small screens ----
+   phone:  max-width 500px, or up to 600px when tall
+   short:  max-height 500px (a phone on its side)
+   The two never apply at the same time. */
+
+@media (pointer: coarse), (max-width: 600px) {
+  .topbar {
+    padding-block: 0.35rem;
   }
+
+  .gallery-toolbar {
+    padding-block: 0.25rem;
+  }
+
+  .search {
+    font-size: 1rem;
+  }
+
+  .search,
+  .view-switch button,
+  .unplaced-toggle,
+  .zoom-control input[type='range'] {
+    min-height: 44px;
+  }
+
+  .detail-close,
+  .unplaced-header button {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+  }
+
+  .unplaced-header {
+    padding-block: 0;
+  }
+
+  .map .leaflet-control-zoom a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+  }
+
+  .sculpture-pin::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+  }
+}
+
+@media (pointer: coarse) {
+  /* sideways swipes turn pages here, not the browser's history */
+  html,
+  body {
+    overscroll-behavior-x: none;
+  }
+}
+
+/* Bok scrolls instead of squeezing nine cards into the screen */
+@media (max-width: 900px), (max-height: 500px) {
+  .book-page-wrap {
+    display: block;
+    padding: 0.75rem;
+    overflow-y: auto;
+  }
+
+  .book-page-wrap .gallery-nav {
+    display: none;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: none;
+  }
+
+  .book-card:last-child:nth-child(odd) {
+    justify-self: center;
+    width: calc(50% - 0.375rem);
+    grid-column: 1 / -1;
+  }
+
+  .book-card-image {
+    position: relative;
+    flex: none;
+    aspect-ratio: 1;
+  }
+
+  .book-card-image img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .book-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem;
+    border-top: 1px solid var(--line);
+    opacity: 1;
+  }
+
+  .book-footer .gallery-nav {
+    display: flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    min-width: 2.75rem;
+  }
+}
+
+/* phone and short: the overlay fills the screen, small text grows */
+@media (max-width: 600px), (max-height: 500px) {
+  .gallery-overlay {
+    padding: 0;
+  }
+
+  .gallery-detail {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    outline: none;
+  }
+
+  .gallery-overlay .gallery-nav {
+    position: absolute;
+    top: 30%;
+    margin: 0;
+    z-index: 1;
+  }
+
+  .gallery-overlay .gallery-nav-prev {
+    left: 0.5rem;
+  }
+
+  .gallery-overlay .gallery-nav-next {
+    right: 0.5rem;
+  }
+
   .gallery-detail-info {
     max-height: 50%;
+    padding: 0.9rem 1.1rem 1.1rem;
+  }
+
+  .detail-raw {
+    font-size: 0.9rem;
+  }
+
+  .gallery-tile-label,
+  .book-card-info .detail-meta,
+  .book-card-info .detail-location,
+  .unplaced-panel .muted {
+    font-size: 0.8125rem;
+  }
+}
+
+/* phone */
+@media (max-width: 500px), (max-width: 600px) and (min-height: 501px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding-inline: 0.75rem;
+  }
+
+  .topbar h1,
+  .view-switch {
+    width: 100%;
+  }
+
+  .view-switch button {
+    flex: 1;
+  }
+
+  .gallery-toolbar {
+    gap: 0 0.75rem;
+    padding-inline: 0.75rem;
+  }
+
+  .search {
+    min-width: 0;
+    max-width: none;
+    text-overflow: ellipsis;
+  }
+
+  .zoom-control {
+    order: 1;
+    width: 100%;
+  }
+
+  .zoom-control input[type='range'] {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* leaves room for the search field */
+  .counts span {
+    display: none;
+  }
+
+  .unplaced-panel {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 60%;
+    border-width: 1px 0 0;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .book-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .book-card:last-child:nth-child(odd) {
+    width: 100%;
+  }
+}
+
+/* short */
+@media (min-width: 501px) and (max-height: 500px) {
+  .topbar {
+    padding-block: 0.15rem;
+  }
+
+  .gallery-toolbar {
+    padding-block: 0.1rem;
+  }
+
+  .search {
+    min-width: 0;
+  }
+
+  .book-card-image {
+    aspect-ratio: 2;
+  }
+
+  /* to the right of the zoom buttons */
+  .unplaced-panel {
+    top: 0.5rem;
+    bottom: 0.5rem;
+    left: 4.25rem;
+    max-height: none;
+  }
+
+  .gallery-detail {
+    flex-direction: row;
+  }
+
+  .gallery-detail-image {
+    min-width: 0;
+  }
+
+  .gallery-detail-info {
+    width: 42%;
+    max-height: none;
+    padding-right: 3.75rem;
+  }
+
+  .gallery-overlay .gallery-nav {
+    top: calc(50% - 1.5rem);
+  }
+
+  .gallery-overlay .gallery-nav-next {
+    right: calc(42% + 0.5rem);
   }
 }

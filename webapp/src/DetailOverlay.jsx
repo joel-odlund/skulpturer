@@ -1,7 +1,11 @@
 import { useEffect, useRef } from 'react'
+import { useSwipe } from './touch.js'
+import { useBackToClose } from './useBackToClose.js'
 
 export default function DetailOverlay({ item, onClose, onPrev, onNext }) {
   const ref = useRef(null)
+  const swipe = useSwipe(onPrev, onNext)
+  useBackToClose(Boolean(item), onClose)
 
   useEffect(() => {
     if (!item) return
@@ -11,14 +15,14 @@ export default function DetailOverlay({ item, onClose, onPrev, onNext }) {
       if (e.key === 'ArrowRight') onNext()
     }
     window.addEventListener('keydown', onKey)
-    ref.current?.focus()
+    ref.current?.focus({ preventScroll: true })
     return () => window.removeEventListener('keydown', onKey)
   }, [item, onClose, onPrev, onNext])
 
   if (!item) return null
 
   return (
-    <div className="gallery-overlay" onClick={onClose}>
+    <div className="gallery-overlay" onClick={onClose} {...swipe}>
       <button
         className="gallery-nav gallery-nav-prev"
         onClick={(e) => {
@@ -43,7 +47,7 @@ export default function DetailOverlay({ item, onClose, onPrev, onNext }) {
         <div className="gallery-detail-image">
           <img src={item.image} alt={item.title || 'Skulptur'} />
         </div>
-        <div className="gallery-detail-info">
+        <div className="gallery-detail-info" key={item.id}>
           <h2>{item.title || 'Namnlös'}</h2>
           <p className="detail-meta">
             {item.artist &&
