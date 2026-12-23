@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Picks up edits in the Google Sheet every morning
+  schedule:
+    - cron: "23 4 * * *"
+      timezone: "Europe/Stockholm"
 
 permissions:
   contents: read
@@ -27,9 +31,18 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: webapp/package-lock.json
+      # Fails on errors in the sheet, which leaves the published version up
+      - name: Fetch data from the Google Sheet
+        run: python3 scripts/sync_sheet.py
+        working-directory: webapp
+        env:
+          SKULPTURER_SHEET_URL: ${{ secrets.SKULPTURER_SHEET_URL }}
       - run: npm ci
         working-directory: webapp
       - run: npm run build
+        working-directory: webapp
+      - name: Remove photos of hidden sculptures
+        run: python3 scripts/sync_sheet.py --prune-dist dist
         working-directory: webapp
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
